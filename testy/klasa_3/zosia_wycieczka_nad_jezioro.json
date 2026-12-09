@@ -1,0 +1,194 @@
+{
+  "title": "Zosia's Jungle Day",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where is Zosia from?",
+      "options": ["Germany", "Poland", "the UK"],
+      "answer": "Poland",
+      "explanation": "W pierwszym zdaniu historyjki czytamy: 'Zosia is from Poland.'"
+    },
+    {
+      "type": "choice",
+      "question": "What is her aunt’s job?",
+      "options": ["doctor", "teacher", "vet"],
+      "answer": "vet",
+      "explanation": "W tekście pojawia się zdanie: 'Her aunt is a vet' (Jej ciocia jest weterynarzem)."
+    },
+    {
+      "type": "choice",
+      "question": "Who sits quietly in a tree?",
+      "options": ["A gorilla", "A tiger", "A lizard"],
+      "answer": "A gorilla",
+      "explanation": "W drugiej części opowiadania czytamy: 'A gorilla is strong and sits quietly in a tree.'"
+    },
+    {
+      "type": "choice",
+      "question": "What does Zosia do near the crocodile?",
+      "options": ["She sings loudly.", "She takes a shower.", "She goes to school."],
+      "answer": "She sings loudly.",
+      "explanation": "Gdy widzą krokodyla, Zosia głośno śpiewa ('Zosia sings loudly, and the crocodile swims away')."
+    },
+    {
+      "type": "choice",
+      "question": "Where do they have dinner?",
+      "options": ["At a picnic", "In a hotel", "At school"],
+      "answer": "In a hotel",
+      "explanation": "Wieczorem jedzą kolację w małym hotelu: 'In the evening they have dinner in a small hotel.'"
+    },
+    {
+      "type": "choice",
+      "question": "Zosia speaks ___ and she learns English.",
+      "options": ["Italian", "Polish", "French"],
+      "answer": "Polish",
+      "explanation": "Zosia pochodzi z Polski i mówi po polsku ('She speaks Polish')."
+    },
+    {
+      "type": "choice",
+      "question": "The tiger has sharp ___.",
+      "options": ["wings", "whiskers", "claws"],
+      "answer": "claws",
+      "explanation": "Tygrys ma ostre pazury – 'sharp claws'."
+    },
+    {
+      "type": "choice",
+      "question": "The crocodile has long ___.",
+      "options": ["teeth", "tails", "paws"],
+      "answer": "teeth",
+      "explanation": "Krokodyl ma długie zęby – 'long teeth'."
+    },
+    {
+      "type": "choice",
+      "question": "At lunch they have a ___ near the lake.",
+      "options": ["shower", "picnic", "lesson"],
+      "answer": "picnic",
+      "explanation": "W porze lunchu urządzają piknik nad jeziorem: 'At lunch they have a picnic near the lake.'"
+    },
+    {
+      "type": "choice",
+      "question": "“Don’t swim ___!”",
+      "options": ["high", "alone", "thin"],
+      "answer": "alone",
+      "explanation": "Ciocia ostrzega Zosię, aby nie pływała sama: 'Don’t swim alone.'"
+    },
+    {
+      "type": "choice",
+      "question": "In the evening they have ___ in a small hotel.",
+      "options": ["breakfast", "lunch", "dinner"],
+      "answer": "dinner",
+      "explanation": "Wieczorny posiłek to kolacja – 'dinner'."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia sings ___.",
+      "options": ["loudly", "long", "strong"],
+      "answer": "loudly",
+      "explanation": "Zosia śpiewa głośno – 'loudly'."
+    },
+    {
+      "type": "choice",
+      "question": "I live in the sea. I am very, very big. Who am I?",
+      "options": ["a shark", "a whale", "a lizard"],
+      "answer": "a whale",
+      "explanation": "Wieloryb ('a whale') mieszka w morzu i jest ogromny."
+    },
+    {
+      "type": "choice",
+      "question": "I am the fastest animal on the grasslands. I have spots. Who am I?",
+      "options": ["a cheetah", "a rhino", "a kangaroo"],
+      "answer": "a cheetah",
+      "explanation": "Gepard ('a cheetah') jest najszybszym zwierzęciem lądowym i ma cętki ('spots')."
+    },
+    {
+      "type": "choice",
+      "question": "I am big and grey. I have a horn on my nose. Who am I?",
+      "options": ["a crocodile", "a gorilla", "a rhino"],
+      "answer": "a rhino",
+      "explanation": "Nosorożec ('a rhino') jest duży, szary i ma róg na nosie ('a horn on my nose')."
+    },
+    {
+      "type": "choice",
+      "question": "I jump high. I have a long tail and I live in the desert and grasslands of Australia. Who am I?",
+      "options": ["a tiger", "a kangaroo", "a shark"],
+      "answer": "a kangaroo",
+      "explanation": "Kangur ('a kangaroo') wysoko skacze, ma długi ogon i żyje w Australii."
+    },
+    {
+      "type": "choice",
+      "question": "I am small. I have a long tail and I like hot rocks. Who am I?",
+      "options": ["a lizard", "a whale", "a gorilla"],
+      "answer": "a lizard",
+      "explanation": "Jaszczurka ('a lizard') jest mała, ma długi ogon i lubi wygrzewać się na gorących skałach."
+    },
+    {
+      "type": "input",
+      "question": "Zosia gets ___ in the morning.",
+      "hint": "u_",
+      "answer": "up",
+      "explanation": "Czasownik frazowy 'get up' oznacza 'wstawać (z łóżka)'."
+    },
+    {
+      "type": "input",
+      "question": "She brushes her ___.",
+      "hint": "t____ (zęby)",
+      "answer": "teeth",
+      "explanation": "Zęby po angielsku to 'teeth' (liczba mnoga od 'tooth')."
+    },
+    {
+      "type": "input",
+      "question": "A tiger has sharp ___.",
+      "hint": "c____ (pazury)",
+      "answer": "claws",
+      "explanation": "Pazury po angielsku to 'claws'."
+    },
+    {
+      "type": "input",
+      "question": "Zosia takes ___ of animals.",
+      "hint": "p_____ (zdjęcia)",
+      "answer": "photos",
+      "explanation": "Robić zdjęcia to 'take photos'."
+    },
+    {
+      "type": "input",
+      "question": "Her aunt is a ___.",
+      "hint": "v__ (weterynarz)",
+      "answer": "vet",
+      "explanation": "Weterynarz po angielsku to 'vet'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rano ona wstaje.",
+      "words": ["In", "the", "morning", "she", "gets", "up."],
+      "answer": "In the morning she gets up.",
+      "explanation": "Poprawny szyk zdania: In the morning (okolicznik czasu) + she (podmiot) + gets up (orzeczenie)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jadą pociągiem z miasta.",
+      "words": ["They", "go", "by", "train", "from", "the", "city."],
+      "answer": "They go by train from the city.",
+      "explanation": "Środek transportu poprzedzamy przyimkiem 'by' ('by train')."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W porze lunchu mają piknik nad jeziorem.",
+      "words": ["At", "lunch", "they", "have", "a", "picnic", "near", "the", "lake."],
+      "answer": "At lunch they have a picnic near the lake.",
+      "explanation": "Poprawna kolejność wyrazów: At lunch they have a picnic near the lake."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zosia głośno śpiewa, a krokodyl odpływa.",
+      "words": ["Zosia", "sings", "loudly", "and", "the", "crocodile", "swims", "away."],
+      "answer": "Zosia sings loudly and the crocodile swims away.",
+      "explanation": "Zdanie złożone połączone spójnikiem 'and': Zosia sings loudly and the crocodile swims away."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Potem bierze prysznic i idzie spać.",
+      "words": ["Then", "she", "has", "a", "shower", "and", "goes", "to", "bed."],
+      "answer": "Then she has a shower and goes to bed.",
+      "explanation": "W 3. osobie liczby pojedynczej ('she') oba czasowniki przyjmują końcówkę -s/-es: 'has' oraz 'goes'."
+    }
+  ]
+}

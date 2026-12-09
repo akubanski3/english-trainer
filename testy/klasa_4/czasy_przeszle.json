@@ -1,0 +1,39 @@
+{
+  "title": "Past Simple i Past Continuous",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "While I ___ to work, it suddenly started to rain.",
+      "hint": "Jedna czynność stanowiła tło (trwała dłużej), a druga ją przerwała.",
+      "options": ["walked", "was walking", "were walking", "am walking"],
+      "answer": "was walking",
+      "explanation": "Dłuższą czynność w tle opisujemy czasem Past Continuous (was/were + -ing), a nagłe zdarzenie czasem Past Simple (started)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę przeszłą (Past Simple) czasownika 'catch': The goalkeeper ___ the ball.",
+      "answer": "caught",
+      "explanation": "Czasownik 'catch' (łapać) jest nieregularny – jego II i III forma to 'caught'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: O której godzinie wróciliście wczoraj do domu?",
+      "words": ["What", "time", "did", "you", "come", "home", "yesterday?", "came"],
+      "answer": "What time did you come home yesterday?",
+      "explanation": "W pytaniach w czasie Past Simple po operatorze 'did' czasownik wraca do formy podstawowej (come)."
+    },
+    {
+      "type": "choice",
+      "question": "Wybierz poprawną formę: They ___ at home last night because they went to the cinema.",
+      "options": ["wasn't", "weren't", "didn't be", "not were"],
+      "answer": "weren't",
+      "explanation": "Czasownik 'to be' tworzy przeczenia samodzielnie (bez 'didn't'), a dla 'they' właściwą formą jest 'weren't'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę (write): Shakespeare ___ many famous plays.",
+      "answer": "wrote",
+      "explanation": "Forma Past Simple nieregularnego czasownika 'write' to 'wrote'."
+    }
+  ]
+}

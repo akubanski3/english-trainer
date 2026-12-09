@@ -1,0 +1,45 @@
+{
+  "title": "Czasowniki to be oraz have got",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "My brother and I ___ at school right now.",
+      "hint": "Podmiot to liczba mnoga (my brother and I = we).",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Dla liczby mnogiej (we, you, they) czasownik 'to be' przyjmuje formę 'are'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij przeczenie (krótka forma): She ___ got a blue bicycle.",
+      "hint": "Dla trzeciej osoby liczby pojedynczej (she) używamy has + not.",
+      "answer": "hasn't",
+      "explanation": "W trzeciej osobie liczby pojedynczej (he, she, it) przeczenie tworzymy za pomocą 'hasn't got'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż poprawne pytanie: Czy oni mają dużego psa?",
+      "words": ["Have", "they", "got", "a", "big", "dog?", "has"],
+      "answer": "Have they got a big dog?",
+      "explanation": "Pytania z konstrukcją 'have got' tworzymy przez inwersję: Have + podmiot + got + reszta zdania."
+    },
+    {
+      "type": "choice",
+      "question": "Wybierz poprawną odpowiedź: 'Czy jesteś zmęczony? – Tak, jestem.'",
+      "options": [
+        "Are you tired? – Yes, I are.",
+        "Is you tired? – Yes, I am.",
+        "Are you tired? – Yes, I am.",
+        "Am you tired? – Yes, you are."
+      ],
+      "answer": "Are you tired? – Yes, I am.",
+      "explanation": "W krótkich odpowiedziach twierdzących po 'Yes' nie stosujemy skrótów – poprawna forma to 'Yes, I am'."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz właściwą formę czasownika 'to be': Where ___ your parents from?",
+      "answer": "are",
+      "explanation": "Słowo 'parents' (rodzice) to liczba mnoga, dlatego pytamy 'Where are your parents from?'."
+    }
+  ]
+}

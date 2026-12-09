@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nauczyciel angielskiego</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .tile-btn { transition: transform 0.1s ease, background-color 0.15s ease; }
+    .tile-btn:active { transform: scale(0.96); }
+    .story-word {
+      border-bottom: 2px dotted #0d9488;
+      padding: 0 2px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .story-word:hover, .story-word.active-word {
+      background-color: #ccfbf1;
+      color: #115e59;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen font-sans">
+
+  <div class="max-w-4xl mx-auto p-4 md:p-6 space-y-6">
+    <!-- PASEK GÓRNY -->
+    <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+      <button id="home-logo-btn" type="button" class="flex items-center gap-3 text-left group">
+        <div class="w-10 h-10 rounded-xl bg-indigo-600 group-hover:bg-indigo-700 text-white flex items-center justify-center font-bold text-lg transition">NA</div>
+        <div>
+          <h1 class="font-bold text-lg leading-tight group-hover:text-indigo-700 transition">Nauczyciel angielskiego</h1>
+          <p class="text-xs text-slate-500">Wybierz klasę, a następnie lekcję do przećwiczenia</p>
+        </div>
+      </button>
+      <span id="source-badge" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600"></span>
+    </header>
+
+    <!-- KROK 1: WYBÓR KLASY / GRUPY -->
+    <main id="classes-view" class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-xl font-bold">Krok 1: Wybierz klasę</h2>
+        <button id="home-review-btn" class="hidden text-xs font-bold bg-amber-500 hover:bg-amber-600 text-white px-3.5 py-2 rounded-xl shadow-sm transition">
+          Trenuj błędne odpowiedzi (<span id="home-mistakes-count">0</span>)
+        </button>
+      </div>
+      <div id="sets-status" class="text-sm text-slate-500 py-4">Wczytywanie klas z folderu testy/...</div>
+      <div id="classes-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </main>
+
+    <!-- KROK 2: WYBÓR LEKCJI W WYBRANEJ KLASIE -->
+    <section id="lessons-view" class="hidden space-y-5">
+      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-2xl">📁</span>
+          <div>
+            <span class="text-xs font-bold uppercase text-indigo-600">Krok 2: Wybierz lekcję</span>
+            <h2 id="selected-class-title" class="text-2xl font-extrabold text-slate-900 leading-tight"></h2>
+          </div>
+        </div>
+        <button id="back-to-classes-btn" class="text-sm font-semibold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-4 py-2 rounded-xl transition">
+          ← Wróć do wyboru klasy
+        </button>
+      </div>
+
+      <div id="lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- KROK 3: OKNO ROZWIĄZYWANIA TESTU -->
+    <section id="quiz-runner" class="hidden max-w-2xl mx-auto space-y-5">
+
+      <!-- PANEL HISTORYJKI (WIDOCZNY TYLKO GDY TEST ZAWIERA OPOWIADANIE) -->
+      <div id="story-card" class="hidden bg-teal-50/70 p-5 md:p-6 rounded-2xl border-2 border-teal-200 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">📖</span>
+            <div>
+              <h3 class="font-bold text-base text-teal-950">Historyjka do przeczytania</h3>
+              <p class="text-xs text-teal-700">Dotknij podkreślonego słowa, aby zobaczyć tłumaczenie</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="story-speak-btn" type="button" class="text-xs font-bold bg-white hover:bg-teal-100 text-teal-800 border border-teal-300 px-3 py-1.5 rounded-xl transition">
+              ▶ Posłuchaj
+            </button>
+            <button id="story-toggle-btn" type="button" class="text-xs font-semibold bg-teal-700 hover:bg-teal-800 text-white px-3 py-1.5 rounded-xl transition">
+              Zwiń tekst
+            </button>
+          </div>
+        </div>
+
+        <div id="story-body-wrapper" class="space-y-3 pt-1">
+          <div id="story-paragraphs" translate="no" class="notranslate bg-white p-4 md:p-5 rounded-xl border border-teal-100 text-slate-800 text-base md:text-lg leading-relaxed space-y-3"></div>
+          <div id="story-translation-bar" class="bg-teal-100/80 text-teal-950 px-4 py-2.5 rounded-xl text-sm font-medium">
+            Kliknij podkreślone słowo w tekście powyżej, aby poznać jego znaczenie.
+          </div>
+        </div>
+      </div>
+
+      <!-- KARTA PYTANIA -->
+      <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-md space-y-6">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+          <div>
+            <span id="quiz-folder-badge" class="text-xs font-bold uppercase text-indigo-600"></span>
+            <h3 id="quiz-title" class="font-bold text-base text-slate-800"></h3>
+            <p id="quiz-progress" class="text-xs text-slate-500 font-medium mt-0.5">Pytanie 1 z 6</p>
+          </div>
+          <button id="quit-quiz-btn" class="text-sm text-slate-500 hover:text-slate-800 px-3 py-1 rounded-lg border border-slate-200">
+            ← Wróć do lekcji
+          </button>
+        </div>
+
+        <div class="space-y-2">
+          <span id="question-type-badge" class="inline-block text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-medium"></span>
+          <h3 id="question-text" translate="no" class="notranslate text-xl md:text-2xl font-bold text-slate-900 leading-snug"></h3>
+          <p id="question-hint" class="text-sm text-slate-500 italic hidden"></p>
+        </div>
+
+        <div id="answer-area" translate="no" class="notranslate space-y-3"></div>
+
+        <div id="feedback-box" class="hidden p-4 rounded-xl border text-sm space-y-1.5">
+          <p id="feedback-header" class="font-bold text-base"></p>
+          <p id="feedback-correct-answer" translate="no" class="notranslate font-medium"></p>
+          <p id="feedback-explanation" class="text-slate-700 pt-1 hidden"></p>
+        </div>
+
+        <div class="pt-2 flex justify-end gap-3">
+          <button id="check-answer-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl shadow transition">
+            Sprawdź odpowiedź
+          </button>
+          <button id="next-question-btn" class="hidden bg-slate-800 hover:bg-slate-900 text-white font-bold px-6 py-3 rounded-xl shadow transition">
+            Następne pytanie →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KROK 4: EKRAN PODSUMOWANIA I STATYSTYK PO ROZWIĄZANIU ZADANIA -->
+    <section id="summary-view" class="hidden bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-md max-w-2xl mx-auto space-y-6">
+      <div class="text-center space-y-2 border-b border-slate-100 pb-6">
+        <span class="inline-block text-xs font-bold uppercase px-3 py-1 rounded-full bg-indigo-50 text-indigo-700">Podsumowanie testu</span>
+        <h2 id="summary-quiz-title" class="text-2xl font-extrabold text-slate-900"></h2>
+        <div class="pt-2">
+          <span id="summary-score-main" class="text-4xl font-black text-indigo-600">0 / 0</span>
+          <span id="summary-score-percent" class="ml-2 text-lg font-bold text-slate-500">(0%)</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-center">
+          <p class="text-xs uppercase font-bold text-slate-400">Ukończone testy</p>
+          <p id="stat-sessions" class="text-3xl font-extrabold text-slate-800 mt-1">0</p>
+        </div>
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-center">
+          <p class="text-xs uppercase font-bold text-slate-400">Skuteczność w sesji</p>
+          <p id="stat-accuracy" class="text-3xl font-extrabold text-emerald-600 mt-1">0%</p>
+        </div>
+        <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 text-center">
+          <p class="text-xs uppercase font-bold text-amber-700">Błędy do poprawy</p>
+          <p id="stat-mistakes" class="text-2xl font-extrabold text-amber-900 mt-1">0 zadań</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 pt-2">
+        <button id="summary-review-btn" disabled
+          class="flex-1 bg-amber-500 hover:bg-amber-600 disabled:opacity-40 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-sm transition">
+          Trenuj błędne odpowiedzi
+        </button>
+        <button id="summary-retry-btn"
+          class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-sm transition">
+          Powtórz ten test
+        </button>
+        <button id="summary-back-btn"
+          class="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-sm transition">
+          Wróć do lekcji →
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const GITHUB_CONFIG = {
+      owner: "TWOJA_NAZWA_UZYTKOWNIKA",
+      repo: "nauczyciel-angielskiego",
+      branch: "main"
+    };
+
+    let allSets = [];
+    let currentClassKey = null;
+    let completedSessions = 0;
+    let totalCorrect = 0;
+    let totalAnswered = 0;
+    let mistakePool = [];
+
+    let activeQuiz = {
+      folderLabel: "",
+      title: "",
+      story: null,
+      questions: [],
+      index: 0,
+      score: 0,
+      selectedChoice: null,
+      scrambleChosen: []
+    };
+
+    function formatLabel(rawName) {
+      const cleaned = rawName.replace(/\.json$/i, "").replace(/[-_]+/g, " ").trim();
+      if (!cleaned) return "Ogólne";
+      return cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+    }
+
+    function getRepoInfo() {
+      const host = window.location.hostname;
+      if (host.endsWith(".github.io")) {
+        const owner = host.split(".")[0];
+        const pathParts = window.location.pathname.split("/").filter(Boolean);
+        const repo = pathParts[0] || GITHUB_CONFIG.repo;
+        return { owner, repo, branch: GITHUB_CONFIG.branch, isGithubPages: true };
+      }
+      return { ...GITHUB_CONFIG, isGithubPages: false };
+    }
+
+    async function discoverTestPaths() {
+      const repoInfo = getRepoInfo();
+      const badge = document.getElementById("source-badge");
+
+      if (repoInfo.isGithubPages || (repoInfo.owner && repoInfo.owner !== "TWOJA_NAZWA_UZYTKOWNIKA")) {
+        badge.textContent = "GitHub: " + repoInfo.owner + "/" + repoInfo.repo;
+        const apiUrl = "https://api.github.com/repos/" + repoInfo.owner + "/" + repoInfo.repo + "/git/trees/" + repoInfo.branch + "?recursive=1";
+        const res = await fetch(apiUrl);
+        if (!res.ok) {
+          throw new Error("Nie udało się pobrać drzewa plików z GitHuba (HTTP " + res.status + ").");
+        }
+        const treeData = await res.json();
+        return (treeData.tree || [])
+          .filter(function(item) {
+            return item.type === "blob" && item.path.startsWith("testy/") && item.path.endsWith(".json") && !item.path.endsWith("tree.json");
+          })
+          .map(function(item) { return item.path; });
+      }
+
+      badge.textContent = "Tryb lokalny (localhost)";
+      const localRes = await fetch("./testy/tree.json?t=" + Date.now());
+      if (!localRes.ok) {
+        throw new Error("Brak pliku ./testy/tree.json (HTTP " + localRes.status + ").");
+      }
+      return await localRes.json();
+    }
+
+    async function initApp() {
+      const statusEl = document.getElementById("sets-status");
+      try {
+        const paths = await discoverTestPaths();
+        if (!Array.isArray(paths) || paths.length === 0) {
+          statusEl.textContent = "Nie znaleziono żadnych plików .json w folderze testy/.";
+          return;
+        }
+
+        const loaded = await Promise.all(
+          paths.map(async function(relPath) {
+            const parts = relPath.split("/");
+            const fileName = parts[parts.length - 1];
+            const folderRaw = parts.length > 2 ? parts.slice(1, -1).join("/") : "pozostale";
+            const folderLabel = parts.length > 2 ? parts.slice(1, -1).map(formatLabel).join(" → ") : "Pozostałe";
+
+            const res = await fetch("./" + relPath + "?t=" + Date.now());
+            if (!res.ok) throw new Error("Nie można otworzyć pliku: " + relPath);
+            const data = await res.json();
+
+            const questions = Array.isArray(data) ? data : (data.questions || []);
+            const story = (!Array.isArray(data) && data.story) ? data.story : null;
+
+            return {
+              id: relPath,
+              folderKey: folderRaw,
+              folderLabel: folderLabel,
+              title: (!Array.isArray(data) && data.title) ? data.title : formatLabel(fileName),
+              story: story,
+              questions: questions
+            };
+          })
+        );
+
+        allSets = loaded.filter(function(s) { return s.questions.length > 0; });
+        if (allSets.length === 0) {
+          statusEl.textContent = "Pliki JSON zostały wczytane, ale nie zawierają tablicy 'questions'.";
+          return;
+        }
+        statusEl.classList.add("hidden");
+        showClassesView();
+      } catch (err) {
+        statusEl.className = "p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm space-y-1";
+        statusEl.innerHTML = "<strong>Błąd wczytywania struktury testów:</strong><br>" + err.message;
+      }
+    }
+
+    function stopSpeech() {
+      if ("speechSynthesis" in window && window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+      }
+      const spBtn = document.getElementById("story-speak-btn");
+      if (spBtn) spBtn.textContent = "▶ Posłuchaj";
+    }
+
+    function getUniqueMistakes() {
+      return Array.from(new Map(mistakePool.map(function(q) { return [q.question, q]; })).values());
+    }
+
+    function showClassesView() {
+      stopSpeech();
+      currentClassKey = null;
+      document.getElementById("classes-view").classList.remove("hidden");
+      document.getElementById("lessons-view").classList.add("hidden");
+      document.getElementById("quiz-runner").classList.add("hidden");
+      document.getElementById("summary-view").classList.add("hidden");
+
+      const uniqueMistakes = getUniqueMistakes();
+      const homeReviewBtn = document.getElementById("home-review-btn");
+      if (uniqueMistakes.length > 0) {
+        document.getElementById("home-mistakes-count").textContent = uniqueMistakes.length;
+        homeReviewBtn.classList.remove("hidden");
+        homeReviewBtn.onclick = function() { startQuiz("Powtórka", "Błędne odpowiedzi z sesji", uniqueMistakes, null); };
+      } else {
+        homeReviewBtn.classList.add("hidden");
+      }
+
+      const classesMap = new Map();
+      allSets.forEach(function(set) {
+        if (!classesMap.has(set.folderKey)) {
+          classesMap.set(set.folderKey, {
+            key: set.folderKey,
+            label: set.folderLabel,
+            lessonsCount: 0,
+            questionsCount: 0
+          });
+        }
+        const entry = classesMap.get(set.folderKey);
+        entry.lessonsCount += 1;
+        entry.questionsCount += set.questions.length;
+      });
+
+      const grid = document.getElementById("classes-grid");
+      grid.innerHTML = "";
+
+      classesMap.forEach(function(cls) {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "text-left bg-white p-6 rounded-2xl border-2 border-slate-200 hover:border-indigo-500 hover:shadow-md transition flex flex-col justify-between group";
+        card.innerHTML =
+          '<div>' +
+            '<div class="w-12 h-12 rounded-xl bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white flex items-center justify-center text-2xl transition mb-4">📁</div>' +
+            '<h3 class="font-extrabold text-xl text-slate-900 group-hover:text-indigo-700 transition">' + cls.label + '</h3>' +
+            '<p class="text-sm text-slate-500 mt-1">Lekcji: <strong>' + cls.lessonsCount + '</strong> • Zadań: <strong>' + cls.questionsCount + '</strong></p>' +
+          '</div>' +
+          '<div class="mt-5 text-xs font-bold text-indigo-600 flex items-center gap-1">' +
+            '<span>Otwórz lekcje</span>' +
+            '<span class="group-hover:translate-x-1 transition-transform">→</span>' +
+          '</div>';
+        card.onclick = function() { showLessonsView(cls.key); };
+        grid.appendChild(card);
+      });
+    }
+
+    function showLessonsView(classKey) {
+      stopSpeech();
+      currentClassKey = classKey;
+      const classSets = allSets.filter(function(s) { return s.folderKey === classKey; });
+      if (classSets.length === 0) return showClassesView();
+
+      document.getElementById("classes-view").classList.add("hidden");
+      document.getElementById("lessons-view").classList.remove("hidden");
+      document.getElementById("quiz-runner").classList.add("hidden");
+      document.getElementById("summary-view").classList.add("hidden");
+
+      document.getElementById("selected-class-title").textContent = classSets[0].folderLabel;
+
+      const grid = document.getElementById("lessons-grid");
+      grid.innerHTML = "";
+
+      classSets.forEach(function(set, idx) {
+        const card = document.createElement("div");
+        card.className = "bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-indigo-300 transition";
+        const storyBadge = set.story
+          ? '<span class="ml-2 text-xs font-bold px-2 py-0.5 rounded bg-teal-50 text-teal-700">📖 Z opowiadaniem</span>'
+          : '';
+        card.innerHTML =
+          '<div>' +
+            '<div class="flex items-center flex-wrap">' +
+              '<span class="text-xs font-bold px-2.5 py-0.5 rounded bg-indigo-50 text-indigo-700">Lekcja ' + (idx + 1) + '</span>' +
+              storyBadge +
+            '</div>' +
+            '<h3 class="font-bold text-lg text-slate-900 mt-2">' + set.title + '</h3>' +
+            '<p class="text-xs text-slate-500 mt-1">Liczba zadań: ' + set.questions.length + '</p>' +
+          '</div>' +
+          '<button class="start-btn mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-xl transition">Rozpocznij test</button>';
+        card.querySelector(".start-btn").onclick = function() { startQuiz(set.folderLabel, set.title, set.questions, set.story); };
+        grid.appendChild(card);
+      });
+    }
+
+    function renderStoryPanel(storyData) {
+      const card = document.getElementById("story-card");
+      if (!storyData) {
+        card.classList.add("hidden");
+        return;
+      }
+
+      card.classList.remove("hidden");
+      const bodyWrapper = document.getElementById("story-body-wrapper");
+      const toggleBtn = document.getElementById("story-toggle-btn");
+      bodyWrapper.classList.remove("hidden");
+      toggleBtn.textContent = "Zwiń tekst";
+
+      toggleBtn.onclick = function() {
+        const isHidden = bodyWrapper.classList.toggle("hidden");
+        toggleBtn.textContent = isHidden ? "Pokaż tekst" : "Zwiń tekst";
+      };
+
+      const paragraphs = Array.isArray(storyData) ? storyData : [String(storyData)];
+      const container = document.getElementById("story-paragraphs");
+      const trBar = document.getElementById("story-translation-bar");
+      container.innerHTML = "";
+      trBar.textContent = "Kliknij podkreślone słowo w tekście powyżej, aby poznać jego znaczenie.";
+
+      paragraphs.forEach(function(rawPara) {
+        const p = document.createElement("p");
+        // Parsowanie znaczników [słówko|tłumaczenie]
+        const regex = /\[([^|\]]+)\|([^\]]+)\]/g;
+        let lastIndex = 0;
+        let match;
+
+        while ((match = regex.exec(rawPara)) !== null) {
+          if (match.index > lastIndex) {
+            p.appendChild(document.createTextNode(rawPara.slice(lastIndex, match.index)));
+          }
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "story-word font-semibold";
+          btn.textContent = match[1];
+          const translation = match[2];
+          btn.onclick = function() {
+            container.querySelectorAll(".story-word").forEach(function(w) { w.classList.remove("active-word"); });
+            btn.classList.add("active-word");
+            trBar.innerHTML = "<strong>" + btn.textContent + "</strong> = " + translation;
+          };
+          p.appendChild(btn);
+          lastIndex = regex.lastIndex;
+        }
+
+        if (lastIndex < rawPara.length) {
+          p.appendChild(document.createTextNode(rawPara.slice(lastIndex)));
+        }
+        container.appendChild(p);
+      });
+
+      const speakBtn = document.getElementById("story-speak-btn");
+      if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+        speakBtn.classList.add("hidden");
+      } else {
+        speakBtn.classList.remove("hidden");
+        speakBtn.onclick = function() {
+          const synth = window.speechSynthesis;
+          if (synth.speaking) {
+            stopSpeech();
+            return;
+          }
+          const plainText = container.textContent.replace(/\s+/g, " ").trim();
+          const utter = new SpeechSynthesisUtterance(plainText);
+          utter.lang = "en-GB";
+          utter.rate = 0.85;
+          utter.onend = function() { speakBtn.textContent = "▶ Posłuchaj"; };
+          synth.speak(utter);
+          speakBtn.textContent = "■ Stop";
+        };
+      }
+    }
+
+    function startQuiz(folderLabel, title, questions, storyData) {
+      stopSpeech();
+      activeQuiz = {
+        folderLabel: folderLabel,
+        title: title,
+        story: storyData || null,
+        questions: questions.slice(),
+        index: 0,
+        score: 0,
+        selectedChoice: null,
+        scrambleChosen: []
+      };
+      document.getElementById("classes-view").classList.add("hidden");
+      document.getElementById("lessons-view").classList.add("hidden");
+      document.getElementById("summary-view").classList.add("hidden");
+      document.getElementById("quiz-runner").classList.remove("hidden");
+      document.getElementById("quiz-folder-badge").textContent = folderLabel;
+      document.getElementById("quiz-title").textContent = title;
+
+      renderStoryPanel(activeQuiz.story);
+      renderQuestion();
+    }
+
+    function showSummaryView() {
+      stopSpeech();
+      document.getElementById("classes-view").classList.add("hidden");
+      document.getElementById("lessons-view").classList.add("hidden");
+      document.getElementById("quiz-runner").classList.add("hidden");
+      document.getElementById("summary-view").classList.remove("hidden");
+
+      const totalQ = activeQuiz.questions.length;
+      const pct = totalQ ? Math.round((activeQuiz.score / totalQ) * 100) : 0;
+
+      document.getElementById("summary-quiz-title").textContent = activeQuiz.title;
+      document.getElementById("summary-score-main").textContent = activeQuiz.score + " / " + totalQ;
+      document.getElementById("summary-score-percent").textContent = "(" + pct + "%)";
+
+      document.getElementById("stat-sessions").textContent = completedSessions;
+      document.getElementById("stat-accuracy").textContent = totalAnswered ? Math.round((totalCorrect / totalAnswered) * 100) + "%" : "0%";
+
+      const uniqueMistakes = getUniqueMistakes();
+      document.getElementById("stat-mistakes").textContent = uniqueMistakes.length + " zadań";
+
+      const reviewBtn = document.getElementById("summary-review-btn");
+      reviewBtn.disabled = uniqueMistakes.length === 0;
+      reviewBtn.onclick = function() { startQuiz("Powtórka", "Błędne odpowiedzi z sesji", uniqueMistakes, null); };
+
+      document.getElementById("summary-retry-btn").onclick = function() {
+        startQuiz(activeQuiz.folderLabel, activeQuiz.title, activeQuiz.questions, activeQuiz.story);
+      };
+
+      document.getElementById("summary-back-btn").onclick = returnFromQuiz;
+    }
+
+    function returnFromQuiz() {
+      stopSpeech();
+      if (currentClassKey) {
+        showLessonsView(currentClassKey);
+      } else {
+        showClassesView();
+      }
+    }
+
+    function renderQuestion() {
+      const q = activeQuiz.questions[activeQuiz.index];
+      activeQuiz.selectedChoice = null;
+      activeQuiz.scrambleChosen = [];
+
+      document.getElementById("quiz-progress").textContent = "Pytanie " + (activeQuiz.index + 1) + " z " + activeQuiz.questions.length;
+      document.getElementById("question-text").textContent = q.question;
+
+      const hintEl = document.getElementById("question-hint");
+      if (q.hint) {
+        hintEl.textContent = "Wskazówka: " + q.hint;
+        hintEl.classList.remove("hidden");
+      } else {
+        hintEl.classList.add("hidden");
+      }
+
+      const fb = document.getElementById("feedback-box");
+      fb.classList.add("hidden");
+      fb.className = "hidden p-4 rounded-xl border text-sm space-y-1.5";
+      document.getElementById("feedback-explanation").classList.add("hidden");
+      document.getElementById("check-answer-btn").classList.remove("hidden");
+      document.getElementById("next-question-btn").classList.add("hidden");
+
+      const area = document.getElementById("answer-area");
+      area.innerHTML = "";
+
+      if (q.type === "choice") {
+        document.getElementById("question-type-badge").textContent = "Wybór odpowiedzi (" + q.options.length + " opcje)";
+        const letters = ["A", "B", "C", "D", "E"];
+        q.options.forEach(function(opt, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "choice-opt-btn w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-indigo-400 font-medium flex items-center gap-3 transition";
+          btn.innerHTML = '<span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">' + (letters[idx] || idx + 1) + '</span> <span>' + opt + '</span>';
+          btn.onclick = function() {
+            document.querySelectorAll(".choice-opt-btn").forEach(function(b) { b.classList.remove("border-indigo-600", "bg-indigo-50"); });
+            btn.classList.add("border-indigo-600", "bg-indigo-50");
+            activeQuiz.selectedChoice = opt;
+          };
+          area.appendChild(btn);
+        });
+      } else if (q.type === "input") {
+        document.getElementById("question-type-badge").textContent = "Wpisz odpowiedź";
+        area.innerHTML = '<input type="text" id="user-text-answer" autocomplete="off" placeholder="Wpisz brakujące słowo lub zdanie..." class="w-full p-4 text-lg rounded-xl border-2 border-slate-300 focus:border-indigo-600 focus:outline-none" />';
+        setTimeout(function() {
+          const inp = document.getElementById("user-text-answer");
+          if (inp) inp.focus();
+        }, 50);
+      } else if (q.type === "scramble") {
+        document.getElementById("question-type-badge").textContent = "Ułóż zdanie z rozsypanki";
+        area.innerHTML =
+          '<div id="scramble-result-box" class="min-h-[56px] p-3 rounded-xl bg-slate-50 border-2 border-dashed border-slate-300 flex flex-wrap gap-2 items-center">' +
+            '<span class="text-xs text-slate-400">Klikaj słowa poniżej, aby ułożyć zdanie...</span>' +
+          '</div>' +
+          '<div id="scramble-bank-box" class="flex flex-wrap gap-2 pt-2"></div>';
+        renderScramble(q.words);
+      }
+    }
+
+    function renderScramble(allWords) {
+      const resBox = document.getElementById("scramble-result-box");
+      const bankBox = document.getElementById("scramble-bank-box");
+
+      resBox.innerHTML = activeQuiz.scrambleChosen.length === 0
+        ? '<span class="text-xs text-slate-400">Klikaj słowa poniżej, aby ułożyć zdanie...</span>'
+        : "";
+
+      activeQuiz.scrambleChosen.forEach(function(item, idx) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "tile-btn bg-indigo-600 text-white px-3 py-1.5 rounded-lg font-medium text-sm shadow-sm";
+        chip.textContent = item.word;
+        chip.onclick = function() {
+          activeQuiz.scrambleChosen.splice(idx, 1);
+          renderScramble(allWords);
+        };
+        resBox.appendChild(chip);
+      });
+
+      bankBox.innerHTML = "";
+      allWords.forEach(function(word, originalIdx) {
+        const isUsed = activeQuiz.scrambleChosen.some(function(c) { return c.originalIdx === originalIdx; });
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.disabled = isUsed;
+        chip.className = "tile-btn px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 disabled:opacity-30 font-medium text-sm shadow-sm";
+        chip.textContent = word;
+        chip.onclick = function() {
+          activeQuiz.scrambleChosen.push({ word: word, originalIdx: originalIdx });
+          renderScramble(allWords);
+        };
+        bankBox.appendChild(chip);
+      });
+    }
+
+    document.getElementById("check-answer-btn").onclick = function() {
+      const q = activeQuiz.questions[activeQuiz.index];
+      let userAnswer = "";
+
+      if (q.type === "choice") {
+        if (!activeQuiz.selectedChoice) return alert("Wybierz jedną z opcji.");
+        userAnswer = activeQuiz.selectedChoice;
+      } else if (q.type === "input") {
+        userAnswer = document.getElementById("user-text-answer").value.trim();
+        if (!userAnswer) return alert("Wpisz odpowiedź przed sprawdzeniem.");
+      } else if (q.type === "scramble") {
+        if (activeQuiz.scrambleChosen.length === 0) return alert("Ułóż zdanie z kafelków.");
+        userAnswer = activeQuiz.scrambleChosen.map(function(c) { return c.word; }).join(" ");
+      }
+
+      const normalize = function(s) { return s.toLowerCase().replace(/\s+/g, " ").trim(); };
+      const isCorrect = normalize(userAnswer) === normalize(q.answer);
+
+      const fb = document.getElementById("feedback-box");
+      const fbHeader = document.getElementById("feedback-header");
+      const fbCorrect = document.getElementById("feedback-correct-answer");
+      const fbExp = document.getElementById("feedback-explanation");
+      fb.classList.remove("hidden");
+
+      totalAnswered++;
+      if (isCorrect) {
+        activeQuiz.score++;
+        totalCorrect++;
+        mistakePool = mistakePool.filter(function(m) { return m.question !== q.question; });
+        fb.classList.add("bg-emerald-50", "border-emerald-300", "text-emerald-900");
+        fbHeader.textContent = "✓ Świetnie! Poprawna odpowiedź.";
+        fbCorrect.textContent = "";
+      } else {
+        mistakePool.push(q);
+        fb.classList.add("bg-red-50", "border-red-300", "text-red-900");
+        fbHeader.textContent = "✗ Niepoprawna odpowiedź.";
+        fbCorrect.textContent = "Poprawna forma: " + q.answer + " (Twoja odpowiedź: " + userAnswer + ")";
+        if (q.explanation) {
+          fbExp.textContent = "Wyjaśnienie: " + q.explanation;
+          fbExp.classList.remove("hidden");
+        }
+      }
+
+      document.getElementById("check-answer-btn").classList.add("hidden");
+      document.getElementById("next-question-btn").classList.remove("hidden");
+    };
+
+    document.getElementById("next-question-btn").onclick = function() {
+      activeQuiz.index++;
+      if (activeQuiz.index < activeQuiz.questions.length) {
+        renderQuestion();
+      } else {
+        completedSessions++;
+        showSummaryView();
+      }
+    };
+
+    document.getElementById("quit-quiz-btn").onclick = returnFromQuiz;
+    document.getElementById("back-to-classes-btn").onclick = showClassesView;
+    document.getElementById("home-logo-btn").onclick = showClassesView;
+
+    initApp();
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,44 @@
+{
+  "title": "Present Perfect: doświadczenia i skutki",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I can't open the door because I ___ my keys.",
+      "hint": "Czynność miała miejsce w przeszłości, ale jej skutek odczuwamy teraz.",
+      "options": ["lost", "have lost", "lose", "am losing"],
+      "answer": "have lost",
+      "explanation": "Gdy mówimy o czynności z przeszłości mającej wyraźny skutek w teraźniejszości (nie mogę teraz otworzyć drzwi), używamy Present Perfect."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz 'for' lub 'since': We have known each other ___ ten years.",
+      "answer": "for",
+      "explanation": "'For' używamy przed określeniem długości trwania okresu (ten years), natomiast 'since' przed konkretnym punktem w czasie (np. since 2016)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ona jeszcze nie skończyła swojej pracy domowej.",
+      "words": ["She", "hasn't", "finished", "her", "homework", "yet.", "already"],
+      "answer": "She hasn't finished her homework yet.",
+      "explanation": "Słówko 'yet' (jeszcze) stawiamy na samym końcu zdań przeczących oraz pytających w czasie Present Perfect."
+    },
+    {
+      "type": "choice",
+      "question": "Które zdanie oznacza 'On pojechał do Włoch (i nadal tam jest)'?",
+      "options": [
+        "He has been to Italy.",
+        "He has gone to Italy.",
+        "He went to Italy yesterday.",
+        "He was in Italy."
+      ],
+      "answer": "He has gone to Italy.",
+      "explanation": "'Has gone to' oznacza, że ktoś wyjechał i wciąż przebywa w tamtym miejscu, natomiast 'has been to' oznacza, że był i już wrócił."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij III formą czasownika (see): Have you ever ___ a shooting star?",
+      "answer": "seen",
+      "explanation": "Trzecia forma (Past Participle) czasownika 'see' to 'seen'."
+    }
+  ]
+}

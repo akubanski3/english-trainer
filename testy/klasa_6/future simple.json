@@ -1,0 +1,104 @@
+{
+  "title": "Future Simple (will / won't)",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I ___ a famous photographer one day.",
+      "hint": "Twierdzenie w czasie Future Simple tworzymy za pomocą 'will' oraz czasownika w bezokoliczniku.",
+      "options": ["will become", "becomes", "will became", "am become"],
+      "answer": "will become",
+      "explanation": "Po słówku 'will' zawsze używamy podstawowej formy czasownika (bezokolicznika bez 'to'), niezależnie od osoby."
+    },
+    {
+      "type": "choice",
+      "question": "In 2040, people ___ to work in flying cars.",
+      "hint": "Przewidywanie przyszłości (in 2040) wymaga użycia operatora 'will'.",
+      "options": ["will fly", "fly", "will flying", "won't to fly"],
+      "answer": "will fly",
+      "explanation": "W czasie Future Simple dla wszystkich osób używamy 'will' + czasownik w formie podstawowej ('fly')."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij przeczenie (krótka forma): I ___ write emails in the future.",
+      "hint": "Skrócona forma od 'will not' to wyraz z apostrofem zaczynający się na 'w'.",
+      "answer": "won't",
+      "explanation": "Przeczenie w czasie Future Simple tworzymy za pomocą 'will not', co w skrócie zapisujemy jako 'won't'."
+    },
+    {
+      "type": "choice",
+      "question": "There ___ any printed books in 2050.",
+      "hint": "Przewidujemy, że czegoś nie będzie w przyszłości (forma przecząca).",
+      "options": ["won't be", "not will be", "won't are", "isn't will"],
+      "answer": "won't be",
+      "explanation": "Konstrukcja 'there will be' (będzie / będą) w przeczeniu przyjmuje formę 'there won't be' (nie będzie)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż poprawne pytanie: Co będziesz studiować na uniwersytecie?",
+      "words": ["What", "will", "you", "study", "at", "university?", "do"],
+      "answer": "What will you study at university?",
+      "explanation": "Pytania szczegółowe zaczynamy od słówka pytającego (What), po którym następuje inwersja: will + podmiot + bezokolicznik."
+    },
+    {
+      "type": "choice",
+      "question": "Wybierz poprawną odpowiedź: 'Czy będziesz używać AI w pracy? – Tak, będę.'",
+      "hint": "Pytanie ogólne zaczynamy od 'Will', a w krótkiej odpowiedzi twierdzącej nie stosujemy skrótów.",
+      "options": [
+        "Will you use AI at work? – Yes, I will.",
+        "Do you will use AI at work? – Yes, I will.",
+        "Will you use AI at work? – Yes, I'll.",
+        "Will you using AI at work? – Yes, I do."
+      ],
+      "answer": "Will you use AI at work? – Yes, I will.",
+      "explanation": "W krótkich odpowiedziach twierdzących po 'Yes' nie używamy skrótu 'I'll' – poprawna forma to pełne 'Yes, I will'."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz brakujące słówko pytające: ___ will people stop eating meat? (Kiedy ludzie przestaną jeść mięso?)",
+      "hint": "Chodzi o słówko pytające o czas ('kiedy').",
+      "answer": "When",
+      "explanation": "Pytając o czas w przyszłości, używamy słówka 'When' na samym początku pytania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż poprawne pytanie: Gdzie ludzie będą mieszkać w 2040 roku?",
+      "words": ["Where", "will", "people", "live", "in", "2040?", "lives"],
+      "answer": "Where will people live in 2040?",
+      "explanation": "Szyk pytania szczegółowego: słówko pytające (Where) + will + podmiot (people) + bezokolicznik (live) + reszta zdania."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij przeczenie (krótka forma): We ___ need a computer mouse soon.",
+      "hint": "Zastosuj skróconą formę przeczenia dla czasu Future Simple.",
+      "answer": "won't",
+      "explanation": "Dla każdej osoby przeczenie w czasie Future Simple wygląda tak samo: 'won't' (will not) + czasownik w bezokoliczniku."
+    },
+    {
+      "type": "choice",
+      "question": "Wybierz poprawną odpowiedź: 'Czy ona zamieszka za granicą w 2035 roku? – Nie, nie zamieszka.'",
+      "hint": "W krótkiej odpowiedzi przeczącej używamy formy 'won't'.",
+      "options": [
+        "Will she live abroad in 2035? – No, she won't.",
+        "Will she lives abroad in 2035? – No, she willn't.",
+        "Does she will live abroad in 2035? – No, she doesn't.",
+        "Will she live abroad in 2035? – No, she not."
+      ],
+      "answer": "Will she live abroad in 2035? – No, she won't.",
+      "explanation": "Pytanie zaczynamy od 'Will', czasownik 'live' zostaje w bezokoliczniku, a krótka odpowiedź przecząca to 'No, she won't'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż poprawne zdanie twierdzące: Pewnego dnia wynajdę latającą deskorolkę.",
+      "words": ["I", "will", "invent", "a", "flying", "skateboard", "one", "day."],
+      "answer": "I will invent a flying skateboard one day.",
+      "explanation": "Zdanie twierdzące z przykładu w podręczniku: podmiot (I) + will + czasownik (invent) + dopełnienie + określenie czasu (one day)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz brakujące słówko pytające: ___ will your brother study? (Co będzie studiować twój brat?)",
+      "hint": "Chodzi o słówko pytające o rzecz lub kierunek studiów ('co').",
+      "answer": "What",
+      "explanation": "Pytając o przedmiot lub czynność, na początku pytania stawiamy słówko 'What'."
+    }
+  ]
+}

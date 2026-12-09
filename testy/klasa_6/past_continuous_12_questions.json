@@ -1,0 +1,137 @@
+{
+  "title": "Past Continuous – 12 questions",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I ___ TV at 8 o'clock yesterday.",
+      "options": [
+        "were watching",
+        "was watching",
+        "watched"
+      ],
+      "answer": "was watching",
+      "explanation": "Use was + verb-ing with I."
+    },
+    {
+      "type": "choice",
+      "question": "They ___ football in the park.",
+      "options": [
+        "was playing",
+        "were playing",
+        "played"
+      ],
+      "answer": "were playing",
+      "explanation": "Use were + verb-ing with they."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ a book last night.",
+      "options": [
+        "was reading",
+        "were reading",
+        "read"
+      ],
+      "answer": "was reading",
+      "explanation": "Use was + verb-ing with she."
+    },
+    {
+      "type": "choice",
+      "question": "We ___ dinner at 6 o'clock.",
+      "options": [
+        "was eating",
+        "ate",
+        "were eating"
+      ],
+      "answer": "were eating",
+      "explanation": "Use were + verb-ing with we."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ sleeping at midnight.",
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't"
+      ],
+      "answer": "wasn't",
+      "explanation": "Use wasn't + verb-ing with he."
+    },
+    {
+      "type": "choice",
+      "question": "They ___ listening to music.",
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't"
+      ],
+      "answer": "weren't",
+      "explanation": "Use weren't + verb-ing with they."
+    },
+    {
+      "type": "choice",
+      "question": "I ___ doing my homework.",
+      "options": [
+        "weren't",
+        "didn't",
+        "wasn't"
+      ],
+      "answer": "wasn't",
+      "explanation": "Use wasn't + verb-ing with I."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ cooking dinner.",
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't"
+      ],
+      "answer": "wasn't",
+      "explanation": "Use wasn't + verb-ing with she."
+    },
+    {
+      "type": "choice",
+      "question": "___ you watching TV?",
+      "options": [
+        "Was",
+        "Did",
+        "Were"
+      ],
+      "answer": "Were",
+      "explanation": "In Past Continuous questions, use were before you."
+    },
+    {
+      "type": "choice",
+      "question": "___ he playing computer games?",
+      "options": [
+        "Were",
+        "Was",
+        "Did"
+      ],
+      "answer": "Was",
+      "explanation": "In Past Continuous questions, use was before he."
+    },
+    {
+      "type": "choice",
+      "question": "___ they running in the park?",
+      "options": [
+        "Did",
+        "Were",
+        "Was"
+      ],
+      "answer": "Were",
+      "explanation": "In Past Continuous questions, use were before they."
+    },
+    {
+      "type": "choice",
+      "question": "___ we learning English?",
+      "options": [
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "answer": "Were",
+      "explanation": "In Past Continuous questions, use were before we."
+    }
+  ]
+}
