@@ -1,0 +1,159 @@
+{
+  "title": "Rozsypanka wyrazowa: Czasownik TO BE",
+  "story": [
+    "Hello! My name [is|jest] Antek and I [am|jestem] from [Warsaw|Warszawa]. I [am|jestem] a [pupil|uczeń] and my school [is|jest] very [big|duża].",
+    "In my backpack, there [is|jest] a [red|czerwony] [pencil case|piórnik] and a [new|nowy] [notebook|zeszyt]. My books [aren't|nie są] [heavy|ciężkie] today.",
+    "My friends Zuzia and Kacper [are|są] in the [classroom|klasa]. [Are|Czy] they [ready|gotowi] for the English lesson? Yes, they [are|są]!",
+    "Our English teacher [is|jest] Miss Anna. She [isn't|nie jest] [strict|surowa] – she [is|jest] always [helpful|pomocna] and [kind|miła]."
+  ],
+  "questions": [
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jestem uczniem.",
+      "words": [
+        "I",
+        "am",
+        "a",
+        "student."
+      ],
+      "answer": "I am a student.",
+      "explanation": "Zdanie twierdzące: podmiot (I) + czasownik (am) + reszta zdania (a student)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ona jest moją siostrą.",
+      "words": [
+        "She",
+        "is",
+        "my",
+        "sister."
+      ],
+      "answer": "She is my sister.",
+      "explanation": "Dla zaimka 'She' używamy formy 'is': She is my sister."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jesteśmy szczęśliwi.",
+      "words": [
+        "We",
+        "are",
+        "happy."
+      ],
+      "answer": "We are happy.",
+      "explanation": "Dla liczby mnogiej 'We' wybieramy formę 'are': We are happy."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ten kot jest czarny.",
+      "words": [
+        "The",
+        "cat",
+        "is",
+        "black."
+      ],
+      "answer": "The cat is black.",
+      "explanation": "Podmiot w liczbie pojedynczej ('The cat') łączy się z formą 'is'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: On nie jest zmęczony.",
+      "words": [
+        "He",
+        "isn't",
+        "tired."
+      ],
+      "answer": "He isn't tired.",
+      "explanation": "Przeczenie dla 'he' tworzymy przy pomocy 'isn't': He isn't tired."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Nie jestem głodny.",
+      "words": [
+        "I",
+        "am",
+        "not",
+        "hungry."
+      ],
+      "answer": "I am not hungry.",
+      "explanation": "Przeczenie dla osoby 'I' to 'am not': I am not hungry."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Oni nie są spóźnieni.",
+      "words": [
+        "They",
+        "aren't",
+        "late."
+      ],
+      "answer": "They aren't late.",
+      "explanation": "Dla liczby mnogiej 'They' przeczenie brzmi 'aren't'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy ona ma dziewięć lat?",
+      "words": [
+        "Is",
+        "she",
+        "nine",
+        "years",
+        "old?"
+      ],
+      "answer": "Is she nine years old?",
+      "explanation": "Pytanie zaczynamy od czasownika 'Is' przed zaimkiem 'she'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy oni są z Polski?",
+      "words": [
+        "Are",
+        "they",
+        "from",
+        "Poland?"
+      ],
+      "answer": "Are they from Poland?",
+      "explanation": "Pytanie dla 'they' rozpoczynamy formą 'Are'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy to jest nowa książka?",
+      "words": [
+        "Is",
+        "it",
+        "a",
+        "new",
+        "book?"
+      ],
+      "answer": "Is it a new book?",
+      "explanation": "Szyk pytania: Is (czasownik) + it (podmiot) + a new book?"
+    },
+    {
+      "type": "choice",
+      "question": "Where is Antek from?",
+      "options": [
+        "Kraków",
+        "Warsaw",
+        "Gdańsk"
+      ],
+      "answer": "Warsaw",
+      "explanation": "W pierwszym zdaniu czytamy: 'My name is Antek and I am from Warsaw.'"
+    },
+    {
+      "type": "choice",
+      "question": "What colour is Antek's pencil case?",
+      "options": [
+        "blue",
+        "black",
+        "red"
+      ],
+      "answer": "red",
+      "explanation": "W tekście pojawia się informacja: 'there is a red pencil case'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę na podstawie tekstu: Miss Anna isn't ___ (surowa).",
+      "hint": "s_____",
+      "answer": "strict",
+      "explanation": "W ostatnim zdaniu czytamy: 'She isn't strict – she is always helpful and kind.'"
+    }
+  ]
+}

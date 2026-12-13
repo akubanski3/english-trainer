@@ -1,0 +1,251 @@
+{
+  "title": "Czasownik TO BE – Powtórka przed sprawdzianem",
+  "story": [
+    "Hi! I [am|jestem] Kuba and I [am|jestem] ten years old. I am a [student|uczeń] from [Poland|Polska]. My sister Ola [is|jest] nine years old. She [isn't|nie jest] a student yet, but she is very [happy|szczęśliwa] and smart.",
+    "We have a small [cat|kot] at home. The cat [is|jest] black and white. In the morning, I [am|jestem] never [hungry|głodny], because I eat a big breakfast.",
+    "Today we [are|jesteśmy] at [school|szkoła]. My friend Tomek and his brother [are|są] in my class. They [aren't|nie są] [late|spóźnieni] today! Tomek is my [best friend|najlepszy przyjaciel].",
+    "Our teacher, Mr Nowak, is in the classroom. He [is|jest] a bit [tired|zmęczony], because he works a lot. On his desk there is a [new book|nowa książka].",
+    "In the afternoon, we [aren't|nie jesteśmy] at school. We are at the park! Are we happy? Yes, we [are|jesteśmy]!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem osobowym 'I' (ja) łączymy wyłącznie formę 'am' ('I am a student')."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ my sister.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "Dla 3. osoby liczby pojedynczej ('she' – ona) używamy formy 'is'."
+    },
+    {
+      "type": "choice",
+      "question": "We ___ happy.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "W liczbie mnogiej dla zaimka 'we' (my) stosujemy formę 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "The cat ___ black.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "'The cat' (ten kot) to liczba pojedyncza (zaimek 'it'), więc poprawna forma to 'is'."
+    },
+    {
+      "type": "choice",
+      "question": "They ___ at school.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Dla liczby mnogiej ('they' – oni/one) używamy formy 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "You ___ my best friend.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Zaimek 'you' (ty / wy) zawsze łączy się z formą 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "___ she nine years old? – Yes, she ___.",
+      "options": [
+        "Is / is",
+        "Are / are",
+        "Am / am"
+      ],
+      "answer": "Is / is",
+      "explanation": "Pytanie dla 'she' zaczynamy od 'Is', a w krótkiej odpowiedzi twierdzącej powtarzamy 'is' ('Yes, she is')."
+    },
+    {
+      "type": "choice",
+      "question": "___ they from Poland? – No, they ___.",
+      "options": [
+        "Is / isn't",
+        "Are / aren't",
+        "Am / am not"
+      ],
+      "answer": "Are / aren't",
+      "explanation": "Pytanie dla 'they' zaczynamy od 'Are', a krótka odpowiedź przecząca brzmi 'No, they aren't'."
+    },
+    {
+      "type": "choice",
+      "question": "___ it a new book? – No, it ___.",
+      "options": [
+        "Are / aren't",
+        "Am / am not",
+        "Is / isn't"
+      ],
+      "answer": "Is / isn't",
+      "explanation": "Pytanie dla 'it' tworzymy przez inwersję z 'Is', a przecząca odpowiedź to 'No, it isn't'."
+    },
+    {
+      "type": "choice",
+      "question": "Zamień na przeczenie: He is tired. → He ___ tired.",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "isn't",
+      "explanation": "Przeczenie od 'is' to 'is not', czyli w formie skróconej 'isn't'."
+    },
+    {
+      "type": "choice",
+      "question": "Zamień na przeczenie: They are late. → They ___ late.",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "aren't",
+      "explanation": "Przeczenie od 'are' to 'are not', czyli w formie skróconej 'aren't'."
+    },
+    {
+      "type": "choice",
+      "question": "Where is Kuba from?",
+      "options": [
+        "Germany",
+        "Poland",
+        "the UK"
+      ],
+      "answer": "Poland",
+      "explanation": "W tekście czytamy: 'I am a student from Poland.'"
+    },
+    {
+      "type": "choice",
+      "question": "How old is Ola?",
+      "options": [
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "answer": "nine",
+      "explanation": "W historyjce pojawia się zdanie: 'My sister Ola is nine years old.'"
+    },
+    {
+      "type": "input",
+      "question": "Zamień na przeczenie: I am hungry. → I ___ ___ hungry.",
+      "hint": "a_ n__",
+      "answer": "am not",
+      "explanation": "Dla osoby 'I' przeczenie tworzymy poprzez dodanie 'not' po 'am' ('I am not hungry'). Forma 'am not' nie ma skrótu w standardowym zapisie."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę: She ___ my sister.",
+      "hint": "i_ (jest)",
+      "answer": "is",
+      "explanation": "Dla zaimka 'she' poprawna forma czasownika 'to be' to 'is'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę: The cat ___ black.",
+      "hint": "i_ (jest)",
+      "answer": "is",
+      "explanation": "Rzeczownik w liczbie pojedynczej ('the cat') wymaga formy 'is'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij pytanie: ___ they from Poland?",
+      "hint": "A__ (Czy oni są...)",
+      "answer": "Are",
+      "explanation": "Pytanie dla 'they' rozpoczynamy wielką literą od formy 'Are'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij krótką odpowiedź: Is it a new book? – No, it ___.",
+      "hint": "i___'t",
+      "answer": "isn't",
+      "explanation": "Krótka odpowiedź przecząca dla 'it' brzmi 'No, it isn't'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jestem uczniem.",
+      "words": [
+        "I",
+        "am",
+        "a",
+        "student."
+      ],
+      "answer": "I am a student.",
+      "explanation": "Poprawny szyk zdania twierdzącego: podmiot (I) + czasownik (am) + reszta zdania (a student)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Nie jestem głodny.",
+      "words": [
+        "I",
+        "am",
+        "not",
+        "hungry."
+      ],
+      "answer": "I am not hungry.",
+      "explanation": "Przeczenie tworzymy przez dodanie 'not' bezpośrednio po czasowniku 'am'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Oni nie są spóźnieni.",
+      "words": [
+        "They",
+        "aren't",
+        "late."
+      ],
+      "answer": "They aren't late.",
+      "explanation": "Podmiot 'They' + przeczenie 'aren't' + przymiotnik 'late'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy ona ma dziewięć lat?",
+      "words": [
+        "Is",
+        "she",
+        "nine",
+        "years",
+        "old?"
+      ],
+      "answer": "Is she nine years old?",
+      "explanation": "Pytanie z czasownikiem 'to be' zaczynamy od 'Is' przed podmiotem 'she'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy to jest nowa książka?",
+      "words": [
+        "Is",
+        "it",
+        "a",
+        "new",
+        "book?"
+      ],
+      "answer": "Is it a new book?",
+      "explanation": "Szyk pytania: Is (czasownik) + it (podmiot) + a new book? (reszta zdania)."
+    }
+  ]
+}

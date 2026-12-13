@@ -1,0 +1,204 @@
+{
+  "title": "The Dog from the Title",
+  "story": [
+    "In Polish, when people say that the [weather|pogoda] or a dinner is “[under the dog|pod psem]”, they [mean|mają na myśli] it is very bad. The [author|autor] says right at the start that this [has nothing to do with|nie ma nic wspólnego z] real dogs. He loves dogs. In this book, “under the dog” means something else: like the name of an old [inn|gospoda], “Under the [Golden Lion|Złoty Lew]”, the [journey|podróż] in this story [takes place|odbywa się] [under the protection of|pod opieką] a dog.",
+    "The dog is called Apasz. He is seven years old, black, [shaggy|kudłaty] and [not at all|wcale nie] beautiful. Nobody knows where he came from. One day he walked into Warsaw, dirty and [hurt|poraniony], with a [torn ear|naderwane ucho]. He had lost a fight with a [pack|sfora] of village dogs.",
+    "In the city Apasz became a [thief|złodziej]. He was [clever|sprytny], quiet and very, very hungry. He took [bones|kości] from other dogs by [pretending|udając] to have [rabies|wścieklizna]. He [crept into|zakradał się na] [yards|podwórka] at night and killed more [hens|kury] and [ducks|kaczki] than any dog in history. He never [stole|kradł] twice in the same place, and in the day he [vanished|znikał] so well that nobody could find him. The [honest|uczciwe] dogs of the city [barked in anger|szczekały ze złości], but people did not understand them. People only knew that a black [ghost|duch] of a dog was in the [neighborhood|okolica], and they [promised|obiecali] to [hang|powiesić] him.",
+    "One dark night Apasz [decided|postanowił] to [cross|przekroczyć] the river to the other side of the city. He ran onto the [iron bridge|żelazny most]. The bridge [began to shake|zaczął się trząść], and [suddenly|nagle] something [huge|ogromnego] and loud [rushed out|wypadło] of the dark and [threw him down|zrzuciło go] the [slope|zbocze]. It was a train. Apasz [lay still|leżał bez ruchu]. His [back leg|tylna łapa] was broken.",
+    "At [dawn|świt] he began to [crawl|czołgać się] toward the river, because he was [burning with thirst|palony pragnieniem]. His head was full of terrible dreams: a [crowd|tłum] of [silent|milczących] dogs danced around him and [laughed|śmiały się], and when he [bit at them|próbował je ugryźć], he only bit the air. He [reached|dotarł do] the water and drank and drank. Then he heard [voices|głosy] and knew that his end was near. People would find him and hang him for all the hens he had killed. He decided to wait for [death|śmierć] quietly.",
+    "But the one who came was only a boy, walking along the [riverbank|brzeg rzeki] and [whistling|gwiżdżąc]. The boy heard a soft [growl|warczenie] and found the dog. “[Why|O!], it's a dog!” he said. Apasz [showed his teeth|wyszczerzył zęby] and waited. But the boy had clear, [kind|dobre, życzliwe] eyes, and he did not carry a [stick|kij] or a gun. He put his hand on the dog's head. It was the first friendly hand that had ever [touched|dotknęła] that head.",
+    "Something [strange|dziwnego] happened to Apasz. The [pain|ból] seemed to [fade away|ustępować]. The boy [lifted|uniósł] the dog's head and [held|przytulił] it against his [chest|pierś]. Apasz, who had never [trusted|ufał] anyone, [gently|delikatnie] touched the boy's face with his [tongue|język], which is the oldest dog sign for “I will never hurt you.” From that moment Apasz [belonged to|należał do] the boy forever. If the boy had told him to jump into the river, he would have done it.",
+    "The boy took him home and [nursed him|opiekował się nim]. He called him “Apasz,” after the [fierce|groźni, waleczni] Apache Indians from [adventure books|książki przygodowe]. For the dog, the name was the sweetest [sound|dźwięk] in the world. Later, when people [shouted|krzyczeli], “Is it a dog or a [devil|diabeł]?”, the boy would answer: “He is neither. He is my brother, and his name is Apasz.”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What do people in Polish mean when they say the weather is “under the dog”?",
+      "options": ["It is very bad.", "It is very cold for dogs.", "It is perfect for a walk."],
+      "answer": "It is very bad.",
+      "explanation": "W pierwszym akapicie czytamy, że gdy pogoda lub obiad są „pod psem”, to znaczy, że są bardzo złe."
+    },
+    {
+      "type": "choice",
+      "question": "What did Apasz look like when he walked into Warsaw?",
+      "options": ["Clean and beautiful", "Dirty and hurt, with a torn ear", "Small and white, with a broken tail"],
+      "answer": "Dirty and hurt, with a torn ear",
+      "explanation": "Apasz przyszedł do Warszawy brudny i poraniony, z naderwanym uchem („dirty and hurt, with a torn ear”)."
+    },
+    {
+      "type": "choice",
+      "question": "How did Apasz take bones from other dogs?",
+      "options": ["He fought with them.", "He pretended to have rabies.", "He waited until they fell asleep."],
+      "answer": "He pretended to have rabies.",
+      "explanation": "Apasz udawał, że ma wściekliznę („by pretending to have rabies”)."
+    },
+    {
+      "type": "choice",
+      "question": "What threw Apasz down the slope?",
+      "options": ["A car", "A man with a stick", "A train"],
+      "answer": "A train",
+      "explanation": "Z ciemności wypadło coś wielkiego i głośnego. To był pociąg („It was a train”)."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Apasz crawl to the river?",
+      "options": ["He was very thirsty.", "He wanted to catch a duck.", "He was looking for the boy."],
+      "answer": "He was very thirsty.",
+      "explanation": "Apasza paliło pragnienie („he was burning with thirst”)."
+    },
+    {
+      "type": "choice",
+      "question": "Where did the name “Apasz” come from?",
+      "options": ["From the name of an old inn", "From the Apache Indians in adventure books", "From the boy's older brother"],
+      "answer": "From the Apache Indians in adventure books",
+      "explanation": "Chłopiec nazwał psa na cześć Apaczów z książek przygodowych."
+    },
+    {
+      "type": "choice",
+      "question": "Apasz ___ a fight with a pack of village dogs.",
+      "options": ["had lost", "had won", "had watched"],
+      "answer": "had lost",
+      "explanation": "Apasz przegrał walkę. „Had lost” to czas Past Perfect od czasownika „lose” (przegrać)."
+    },
+    {
+      "type": "choice",
+      "question": "He never ___ twice in the same place.",
+      "options": ["stealed", "stole", "stolen"],
+      "answer": "stole",
+      "explanation": "„Steal” (kraść) to czasownik nieregularny: steal – stole – stolen. W Past Simple używamy „stole”."
+    },
+    {
+      "type": "choice",
+      "question": "The bridge began to ___.",
+      "options": ["shake", "bark", "whistle"],
+      "answer": "shake",
+      "explanation": "Most zaczął się trząść: „began to shake”."
+    },
+    {
+      "type": "choice",
+      "question": "The boy put his hand ___ the dog's head.",
+      "options": ["on", "at", "into"],
+      "answer": "on",
+      "explanation": "Położyć rękę na czymś to „put your hand on something”."
+    },
+    {
+      "type": "choice",
+      "question": "From that moment Apasz ___ to the boy forever.",
+      "options": ["belonged", "listened", "barked"],
+      "answer": "belonged",
+      "explanation": "„Belong to” znaczy „należeć do”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a serious illness that a dog can give to people when it bites them. What is it?",
+      "options": ["rabies", "thirst", "a growl"],
+      "answer": "rabies",
+      "explanation": "Wścieklizna to po angielsku „rabies”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a group of dogs or wolves. What is it?",
+      "options": ["a crowd", "a pack", "a yard"],
+      "answer": "a pack",
+      "explanation": "Sfora psów lub wataha wilków to „a pack”. „Crowd” oznacza tłum, zwykle ludzi."
+    },
+    {
+      "type": "choice",
+      "question": "This is the time of day when the sun comes up. What is it?",
+      "options": ["dusk", "noon", "dawn"],
+      "answer": "dawn",
+      "explanation": "Świt to „dawn”. „Dusk” to zmierzch, a „noon” to południe."
+    },
+    {
+      "type": "choice",
+      "question": "This is the low, angry sound that a dog makes in its throat. What is it?",
+      "options": ["a growl", "a whistle", "a shout"],
+      "answer": "a growl",
+      "explanation": "Warczenie psa to „a growl”."
+    },
+    {
+      "type": "choice",
+      "question": "Which sentence about Apasz is TRUE?",
+      "options": ["He trusted many people before he met the boy.", "He was seven years old and shaggy.", "He was born in the boy's house."],
+      "answer": "He was seven years old and shaggy.",
+      "explanation": "Apasz ma siedem lat, jest czarny i kudłaty. Przed spotkaniem z chłopcem nie ufał nikomu."
+    },
+    {
+      "type": "choice",
+      "question": "What did the dog mean when he touched the boy's face with his tongue?",
+      "options": ["“I am hungry.”", "“I will never hurt you.”", "“Go away.”"],
+      "answer": "“I will never hurt you.”",
+      "explanation": "To najstarszy psi znak oznaczający „nigdy cię nie skrzywdzę”."
+    },
+    {
+      "type": "input",
+      "question": "In the city Apasz became a ___.",
+      "hint": "t____ (złodziej)",
+      "answer": "thief",
+      "explanation": "Złodziej to po angielsku „thief”."
+    },
+    {
+      "type": "input",
+      "question": "His back leg was ___.",
+      "hint": "b_____ (złamana – trzecia forma od break)",
+      "answer": "broken",
+      "explanation": "„Break” to czasownik nieregularny: break – broke – broken."
+    },
+    {
+      "type": "input",
+      "question": "The boy was walking along the riverbank and ___.",
+      "hint": "w________ (gwiżdżąc)",
+      "answer": "whistling",
+      "explanation": "Gwizdać to „whistle”. W formie z końcówką -ing gubimy „e”: „whistling”."
+    },
+    {
+      "type": "input",
+      "question": "The boy had clear, ___ eyes.",
+      "hint": "k___ (dobre, życzliwe)",
+      "answer": "kind",
+      "explanation": "„Kind” znaczy „życzliwy, dobry”."
+    },
+    {
+      "type": "input",
+      "question": "“He is neither. He is my ___, and his name is Apasz.”",
+      "hint": "b______ (brat)",
+      "answer": "brother",
+      "explanation": "Chłopiec nazywa psa swoim bratem: „brother”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Nikt nie wie, skąd się wziął.",
+      "words": ["Nobody", "knows", "where", "he", "came", "from."],
+      "answer": "Nobody knows where he came from.",
+      "explanation": "W zdaniu podrzędnym po „where” zachowujemy szyk oznajmujący: podmiot + czasownik („he came”)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pewnej ciemnej nocy Apasz postanowił przejść przez rzekę.",
+      "words": ["One", "dark", "night", "Apasz", "decided", "to", "cross", "the", "river."],
+      "answer": "One dark night Apasz decided to cross the river.",
+      "explanation": "Po czasowniku „decide” używamy bezokolicznika z „to”: „decided to cross”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Postanowił spokojnie czekać na śmierć.",
+      "words": ["He", "decided", "to", "wait", "for", "death", "quietly."],
+      "answer": "He decided to wait for death quietly.",
+      "explanation": "Czekać na coś to „wait for something”. Przysłówek „quietly” stoi tu na końcu zdania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec usłyszał ciche warczenie i znalazł psa.",
+      "words": ["The", "boy", "heard", "a", "soft", "growl", "and", "found", "the", "dog."],
+      "answer": "The boy heard a soft growl and found the dog.",
+      "explanation": "Oba czasowniki są w Past Simple i są nieregularne: hear – heard, find – found."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec zabrał go do domu i opiekował się nim.",
+      "words": ["The", "boy", "took", "him", "home", "and", "nursed", "him."],
+      "answer": "The boy took him home and nursed him.",
+      "explanation": "Mówimy „take someone home” (bez „to” przed „home”)."
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "title": "Irregular Verbs Trainer (19 czasowników nieregularnych)",
+  "story": [
+    "Yesterday was a very busy day! In the morning I [was|byłem / byłam] hungry, so I [ate|zjadłem / zjadłam] a big breakfast and [drank|wypiłem / wypiłam] hot tea. Then I [made|zrobiłem / zrobiłam] a sandwich for lunch and [did|zrobiłem / zrobiłam] my homework.",
+    "At ten o'clock I [went|poszedłem / pojechałem] out and [rode|pojechałem] my bike to the bus stop. I [caught|złapałem / złapałam] the bus to the city centre. On the bus I [saw|zobaczyłem / zobaczyłam] my friend Tom and we [had|mieliśmy] a nice chat.",
+    "In the city centre we [met|spotkaliśmy] our cousin Oliwia. She [came|przyszła] from a clothes swap and [gave|dała] me a cool T-shirt! Then we [went|poszliśmy] to a shop and I [bought|kupiłem / kupiłam] a new book.",
+    "In the afternoon we [ran|biegliśmy] in the park and played a game. I [won|wygrałem / wygrałam] the match and [got|dostałem / dostałam] a small prize! Later, I [became|stałem się / stałam się] very tired.",
+    "In the evening I [came|wróciłem / wróciłam] home and [wrote|napisałem / napisałam] a short message to my parents about my day. It [was|był] a great Saturday!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): być",
+      "options": [
+        "be",
+        "become",
+        "buy",
+        "begin"
+      ],
+      "answer": "be",
+      "explanation": "Polskie 'być' to po angielsku 'be' (w czasie Past Simple: was / were)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): be – ___",
+      "options": [
+        "was / were",
+        "went",
+        "been",
+        "beed"
+      ],
+      "answer": "was / were",
+      "explanation": "Czasownik 'be' ma dwie formy w Past Simple: 'was' (dla I/he/she/it) oraz 'were' (dla you/we/they)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): zostać, stać się",
+      "options": [
+        "become",
+        "come",
+        "bring",
+        "build"
+      ],
+      "answer": "become",
+      "explanation": "Zostać, stać się to 'become'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): become – ___",
+      "options": [
+        "became",
+        "becomed",
+        "become",
+        "came"
+      ],
+      "answer": "became",
+      "explanation": "Czasownik 'become' zmienia 'o' na 'a' w czasie Past Simple: 'became' (podobnie jak come → came)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): kupić",
+      "options": [
+        "buy",
+        "bring",
+        "pay",
+        "sell"
+      ],
+      "answer": "buy",
+      "explanation": "Kupić to po angielsku 'buy'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): buy – ___",
+      "options": [
+        "bought",
+        "buyed",
+        "brought",
+        "caught"
+      ],
+      "answer": "bought",
+      "explanation": "Czasownik 'buy' należy do rodziny -ought / -aught: 'bought' (czytamy /bɔːt/)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): złapać (np. autobus)",
+      "options": [
+        "catch",
+        "teach",
+        "take",
+        "get"
+      ],
+      "answer": "catch",
+      "explanation": "Złapać to po angielsku 'catch'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): catch – ___",
+      "options": [
+        "caught",
+        "catched",
+        "bought",
+        "taught"
+      ],
+      "answer": "caught",
+      "explanation": "Czasownik 'catch' rymuje się z 'bought': forma Past Simple to 'caught'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): przyjść, przyjechać",
+      "options": [
+        "come",
+        "go",
+        "arrive",
+        "become"
+      ],
+      "answer": "come",
+      "explanation": "Przyjść, przyjechać to 'come'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): come – ___",
+      "options": [
+        "came",
+        "comed",
+        "come",
+        "became"
+      ],
+      "answer": "came",
+      "explanation": "Forma Past Simple od 'come' to 'came'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): robić",
+      "options": [
+        "do",
+        "make",
+        "go",
+        "have"
+      ],
+      "answer": "do",
+      "explanation": "Robić (np. lekcje, obowiązki) to 'do'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): do – ___",
+      "options": [
+        "did",
+        "doed",
+        "done",
+        "does"
+      ],
+      "answer": "did",
+      "explanation": "Forma Past Simple od 'do' to 'did' (służy też jako operator w pytaniach w Past Simple)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): pić",
+      "options": [
+        "drink",
+        "eat",
+        "drive",
+        "draw"
+      ],
+      "answer": "drink",
+      "explanation": "Pić to po angielsku 'drink'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): drink – ___",
+      "options": [
+        "drank",
+        "drinked",
+        "drunk",
+        "drove"
+      ],
+      "answer": "drank",
+      "explanation": "Czasownik 'drink' zmienia 'i' na 'a': 'drank' (podobnie jak run → ran)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): jeść",
+      "options": [
+        "eat",
+        "drink",
+        "feed",
+        "bite"
+      ],
+      "answer": "eat",
+      "explanation": "Jeść to po angielsku 'eat'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): eat – ___",
+      "options": [
+        "ate",
+        "eated",
+        "eaten",
+        "eat"
+      ],
+      "answer": "ate",
+      "explanation": "Forma Past Simple od 'eat' to 'ate' (wymowa: /et/ lub /eɪt/)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): dostać, dotrzeć",
+      "options": [
+        "get",
+        "give",
+        "go",
+        "take"
+      ],
+      "answer": "get",
+      "explanation": "Dostać, dotrzeć to 'get'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): get – ___",
+      "options": [
+        "got",
+        "getted",
+        "gotten",
+        "gave"
+      ],
+      "answer": "got",
+      "explanation": "Forma Past Simple od 'get' to 'got'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): dać",
+      "options": [
+        "give",
+        "get",
+        "take",
+        "send"
+      ],
+      "answer": "give",
+      "explanation": "Dać to po angielsku 'give'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): give – ___",
+      "options": [
+        "gave",
+        "gived",
+        "given",
+        "got"
+      ],
+      "answer": "gave",
+      "explanation": "Czasownik 'give' zmienia 'i' na 'a' w czasie Past Simple: 'gave'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): iść, jechać",
+      "options": [
+        "go",
+        "come",
+        "walk",
+        "run"
+      ],
+      "answer": "go",
+      "explanation": "Iść, jechać to 'go'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): go – ___",
+      "options": [
+        "went",
+        "goed",
+        "gone",
+        "was"
+      ],
+      "answer": "went",
+      "explanation": "Forma Past Simple od 'go' to zupełnie inne słowo: 'went'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): mieć",
+      "options": [
+        "have",
+        "has",
+        "do",
+        "be"
+      ],
+      "answer": "have",
+      "explanation": "Mieć to po angielsku 'have'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): have – ___",
+      "options": [
+        "had",
+        "haved",
+        "has",
+        "did"
+      ],
+      "answer": "had",
+      "explanation": "Forma Past Simple od 'have' to 'had' (dla wszystkich osób)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): robić, tworzyć",
+      "options": [
+        "make",
+        "do",
+        "build",
+        "create"
+      ],
+      "answer": "make",
+      "explanation": "Robić, tworzyć (np. kanapkę, model) to 'make'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): make – ___",
+      "options": [
+        "made",
+        "maked",
+        "make",
+        "did"
+      ],
+      "answer": "made",
+      "explanation": "Forma Past Simple od 'make' to 'made'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): spotkać",
+      "options": [
+        "meet",
+        "see",
+        "look",
+        "find"
+      ],
+      "answer": "meet",
+      "explanation": "Spotkać to po angielsku 'meet'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): meet – ___",
+      "options": [
+        "met",
+        "meeted",
+        "meet",
+        "saw"
+      ],
+      "answer": "met",
+      "explanation": "Czasownik 'meet' skraca podwójne 'ee' do jednego 'e': 'met'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): jeździć (np. na rowerze)",
+      "options": [
+        "ride",
+        "drive",
+        "run",
+        "fly"
+      ],
+      "answer": "ride",
+      "explanation": "Jeździć (np. na rowerze, konno) to 'ride'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): ride – ___",
+      "options": [
+        "rode",
+        "rided",
+        "ridden",
+        "wrote"
+      ],
+      "answer": "rode",
+      "explanation": "Czasownik 'ride' zmienia 'i' na 'o': 'rode' (podobnie jak write → wrote)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): biec",
+      "options": [
+        "run",
+        "walk",
+        "jump",
+        "swim"
+      ],
+      "answer": "run",
+      "explanation": "Biec to po angielsku 'run'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): run – ___",
+      "options": [
+        "ran",
+        "runned",
+        "run",
+        "rode"
+      ],
+      "answer": "ran",
+      "explanation": "Czasownik 'run' zmienia 'u' na 'a': 'ran' (podobnie jak drink → drank)."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): widzieć",
+      "options": [
+        "see",
+        "look",
+        "watch",
+        "meet"
+      ],
+      "answer": "see",
+      "explanation": "Widzieć to po angielsku 'see'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): see – ___",
+      "options": [
+        "saw",
+        "seed",
+        "seen",
+        "met"
+      ],
+      "answer": "saw",
+      "explanation": "Forma Past Simple od 'see' to 'saw'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): wygrać",
+      "options": [
+        "win",
+        "lose",
+        "play",
+        "beat"
+      ],
+      "answer": "win",
+      "explanation": "Wygrać to po angielsku 'win'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): win – ___",
+      "options": [
+        "won",
+        "winned",
+        "win",
+        "went"
+      ],
+      "answer": "won",
+      "explanation": "Forma Past Simple od 'win' to 'won' (czytamy tak samo jak 'one')."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1 (forma podstawowa): pisać",
+      "options": [
+        "write",
+        "read",
+        "draw",
+        "type"
+      ],
+      "answer": "write",
+      "explanation": "Pisać to po angielsku 'write'."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2 (Past Simple): write – ___",
+      "options": [
+        "wrote",
+        "writed",
+        "written",
+        "rode"
+      ],
+      "answer": "wrote",
+      "explanation": "Czasownik 'write' zmienia 'i' na 'o': 'wrote' (rym do 'rode')."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: buy → ___",
+      "hint": "b_____ (rodzina -ought / -aught)",
+      "answer": "bought",
+      "explanation": "buy → bought (kupić – kupił)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: catch → ___",
+      "hint": "c_____ (rodzina -ought / -aught)",
+      "answer": "caught",
+      "explanation": "catch → caught (złapać – złapał)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: drink → ___",
+      "hint": "d____ (zmiana samogłoski na -a-)",
+      "answer": "drank",
+      "explanation": "drink → drank (pić – pił)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: eat → ___",
+      "hint": "a__ (3 litery)",
+      "answer": "ate",
+      "explanation": "eat → ate (jeść – jadł)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: go → ___",
+      "hint": "w___ (całkowicie inne słowo)",
+      "answer": "went",
+      "explanation": "go → went (iść/jechać – poszedł/pojechał)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: ride → ___",
+      "hint": "r___ (zmiana samogłoski na -o-)",
+      "answer": "rode",
+      "explanation": "ride → rode (jeździć – jeździł)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: see → ___",
+      "hint": "s__ (3 litery)",
+      "answer": "saw",
+      "explanation": "see → saw (widzieć – widział)."
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple: write → ___",
+      "hint": "w____ (zmiana samogłoski na -o-)",
+      "answer": "wrote",
+      "explanation": "write → wrote (pisać – pisał)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rano zjadłem duże śniadanie i wypiłem gorącą herbatę.",
+      "words": [
+        "In",
+        "the",
+        "morning",
+        "I",
+        "ate",
+        "a",
+        "big",
+        "breakfast",
+        "and",
+        "drank",
+        "hot",
+        "tea."
+      ],
+      "answer": "In the morning I ate a big breakfast and drank hot tea.",
+      "explanation": "Oba czasowniki są nieregularne w czasie Past Simple: eat → ate oraz drink → drank."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Złapałem autobus do centrum miasta.",
+      "words": [
+        "I",
+        "caught",
+        "the",
+        "bus",
+        "to",
+        "the",
+        "city",
+        "centre."
+      ],
+      "answer": "I caught the bus to the city centre.",
+      "explanation": "Złapać autobus w czasie przeszłym to 'caught the bus' (catch → caught)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Poszliśmy do sklepu i kupiłem nową książkę.",
+      "words": [
+        "We",
+        "went",
+        "to",
+        "a",
+        "shop",
+        "and",
+        "I",
+        "bought",
+        "a",
+        "new",
+        "book."
+      ],
+      "answer": "We went to a shop and I bought a new book.",
+      "explanation": "Formy Past Simple: go → went oraz buy → bought."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wygrałem mecz i dostałem małą nagrodę.",
+      "words": [
+        "I",
+        "won",
+        "the",
+        "match",
+        "and",
+        "got",
+        "a",
+        "small",
+        "prize."
+      ],
+      "answer": "I won the match and got a small prize.",
+      "explanation": "Formy Past Simple: win → won oraz get → got."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wróciłem do domu i napisałem krótką wiadomość.",
+      "words": [
+        "I",
+        "came",
+        "home",
+        "and",
+        "wrote",
+        "a",
+        "short",
+        "message."
+      ],
+      "answer": "I came home and wrote a short message.",
+      "explanation": "Formy Past Simple: come → came oraz write → wrote."
+    }
+  ]
+}

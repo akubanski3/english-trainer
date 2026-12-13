@@ -1,0 +1,154 @@
+{
+  "title": "Fill the gap: Uzupełnij luki (TO BE – wybór A/B/C)",
+  "story": [
+    "Today [is|jest] Saturday and we [aren't|nie jesteśmy] at [school|szkoła]. I [am|jestem] at home with my [family|rodzina].",
+    "My mum [is|jest] in the [kitchen|kuchnia]. She [is|jest] [happy|szczęśliwa], because the [breakfast|śniadanie] [is|jest] delicious.",
+    "My dad and my grandpa [are|są] in the [garden|ogród]. [Are|Czy] they [cold|zmarznięci]? No, they [aren't|nie są]! The sun [is|jest] warm.",
+    "My little dog Rex [is|jest] under the [table|stół]. He [isn't|nie jest] [hungry|głodny], because his bowl [is|jest] full of food."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem osobowym 'I' łączymy formę 'am'."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ my sister.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "Dla zaimka 'she' poprawną formą czasownika 'to be' jest 'is'."
+    },
+    {
+      "type": "choice",
+      "question": "We ___ happy.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Dla liczby mnogiej 'we' stosujemy formę 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "The cat ___ black.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "'The cat' (liczba pojedyncza) wymaga formy 'is'."
+    },
+    {
+      "type": "choice",
+      "question": "They ___ at school.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Zaimek 'they' (liczba mnoga) zawsze łączy się z 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "You ___ my best friend.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Dla zaimka 'you' (ty / wy) używamy formy 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ tired. (przeczenie)",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "isn't",
+      "explanation": "Przeczenie dla 3. osoby liczby pojedynczej ('he') to 'isn't'."
+    },
+    {
+      "type": "choice",
+      "question": "I ___ hungry. (przeczenie)",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "am not",
+      "explanation": "Przeczenie dla osoby 'I' to 'am not'."
+    },
+    {
+      "type": "choice",
+      "question": "___ she nine years old? – Yes, she is.",
+      "options": [
+        "Am",
+        "Is",
+        "Are"
+      ],
+      "answer": "Is",
+      "explanation": "Pytanie dla 'she' zaczynamy od 'Is'."
+    },
+    {
+      "type": "choice",
+      "question": "Are they from Poland? – No, they ___.",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "aren't",
+      "explanation": "Krótka odpowiedź przecząca dla 'they' brzmi 'No, they aren't'."
+    },
+    {
+      "type": "choice",
+      "question": "Where are dad and grandpa?",
+      "options": [
+        "In the kitchen",
+        "In the garden",
+        "At school"
+      ],
+      "answer": "In the garden",
+      "explanation": "W tekście czytamy: 'My dad and my grandpa are in the garden.'"
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę: Today ___ Saturday.",
+      "hint": "i_ (jest)",
+      "answer": "is",
+      "explanation": "'Today' (dzisiaj) to liczba pojedyncza ('it'), więc używamy 'is'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Mój mały pies jest pod stołem.",
+      "words": [
+        "My",
+        "little",
+        "dog",
+        "is",
+        "under",
+        "the",
+        "table."
+      ],
+      "answer": "My little dog is under the table.",
+      "explanation": "Poprawny szyk: My little dog (podmiot) + is (czasownik) + under the table (okolicznik miejsca)."
+    }
+  ]
+}

@@ -9,109 +9,112 @@
     .tile-btn { transition: transform 0.1s ease, background-color 0.15s ease; }
     .tile-btn:active { transform: scale(0.96); }
     .story-word {
-      border-bottom: 2px dotted #0d9488;
+      border-bottom: 2px dotted #2563eb;
       padding: 0 2px;
       border-radius: 4px;
       cursor: pointer;
-      transition: background-color 0.15s ease;
+      transition: background-color 0.15s ease, color 0.15s ease;
     }
     .story-word:hover, .story-word.active-word {
-      background-color: #ccfbf1;
-      color: #115e59;
+      background-color: #dbeafe;
+      color: #1d4ed8;
+    }
+    #word-tooltip {
+      transition: opacity 0.12s ease, transform 0.12s ease;
     }
   </style>
 </head>
 <body class="bg-slate-100 text-slate-800 min-h-screen font-sans">
 
+  <!-- PŁYWAJĄCY TOOLTIP NAD KLIKNIĘTYM SŁOWEM -->
+  <div id="word-tooltip" role="tooltip"
+    class="fixed z-50 hidden pointer-events-none px-3 py-1.5 rounded-xl bg-blue-700 text-white text-sm font-bold shadow-lg whitespace-nowrap -translate-x-1/2 -translate-y-full">
+    <span id="word-tooltip-text"></span>
+    <span id="word-tooltip-arrow" class="absolute left-1/2 -translate-x-1/2 top-full w-0 h-0 border-x-[6px] border-x-transparent border-t-[6px] border-t-blue-700"></span>
+  </div>
+
+  <!-- PRZYKLEJONY GÓRNY HEADER BIAŁO-SZARY -->
+  <header id="main-header" class="sticky top-0 z-30 bg-gradient-to-r from-white via-slate-50 to-slate-100 text-slate-800 border-b-2 border-slate-300 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 sm:gap-4 min-w-0">
+        <!-- WYRAŹNY PRZYCISK WSTECZ -->
+        <button id="header-back-btn" type="button"
+          class="hidden shrink-0 inline-flex items-center gap-2 text-sm sm:text-base font-extrabold text-blue-700 bg-blue-50 hover:bg-blue-100 active:scale-95 px-3.5 py-2 rounded-xl shadow-sm border border-blue-200 transition">
+          <span class="text-lg leading-none">←</span>
+          <span id="header-back-label">Wróć</span>
+        </button>
+
+        <!-- LOGO + AKTUALNY KONTEKST -->
+        <button id="home-logo-btn" type="button" class="flex items-center gap-3 text-left group min-w-0">
+          <div class="w-10 h-10 shrink-0 rounded-xl bg-blue-600 group-hover:bg-blue-700 text-white flex items-center justify-center font-extrabold text-base shadow-sm transition">NA</div>
+          <div class="min-w-0">
+            <h1 id="header-title" class="font-extrabold text-base sm:text-lg leading-tight text-slate-900 group-hover:text-blue-700 transition truncate">
+              Nauczyciel angielskiego
+            </h1>
+            <p id="header-subtitle" class="text-xs sm:text-sm font-medium text-slate-500 truncate">Wybierz klasę</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="home-review-btn" type="button"
+          class="hidden text-xs sm:text-sm font-extrabold bg-amber-500 hover:bg-amber-600 text-white px-3.5 py-2 rounded-xl shadow-sm transition">
+          Błędy (<span id="home-mistakes-count">0</span>)
+        </button>
+        <span id="source-badge" class="hidden sm:inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-600 border border-slate-300"></span>
+      </div>
+    </div>
+  </header>
+
   <div class="max-w-4xl mx-auto p-4 md:p-6 space-y-6">
-    <!-- PASEK GÓRNY -->
-    <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
-      <button id="home-logo-btn" type="button" class="flex items-center gap-3 text-left group">
-        <div class="w-10 h-10 rounded-xl bg-indigo-600 group-hover:bg-indigo-700 text-white flex items-center justify-center font-bold text-lg transition">NA</div>
-        <div>
-          <h1 class="font-bold text-lg leading-tight group-hover:text-indigo-700 transition">Nauczyciel angielskiego</h1>
-          <p class="text-xs text-slate-500">Wybierz klasę, a następnie lekcję do przećwiczenia</p>
-        </div>
-      </button>
-      <span id="source-badge" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600"></span>
-    </header>
 
     <!-- KROK 1: WYBÓR KLASY / GRUPY -->
     <main id="classes-view" class="space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 class="text-xl font-bold">Krok 1: Wybierz klasę</h2>
-        <button id="home-review-btn" class="hidden text-xs font-bold bg-amber-500 hover:bg-amber-600 text-white px-3.5 py-2 rounded-xl shadow-sm transition">
-          Trenuj błędne odpowiedzi (<span id="home-mistakes-count">0</span>)
-        </button>
-      </div>
-      <div id="sets-status" class="text-sm text-slate-500 py-4">Wczytywanie klas z folderu testy/...</div>
+      <div id="sets-status" class="text-sm text-slate-600 py-4">Wczytywanie klas z folderu testy/...</div>
       <div id="classes-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
     </main>
 
     <!-- KROK 2: WYBÓR LEKCJI W WYBRANEJ KLASIE -->
-    <section id="lessons-view" class="hidden space-y-5">
-      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <span class="text-2xl">📁</span>
-          <div>
-            <span class="text-xs font-bold uppercase text-indigo-600">Krok 2: Wybierz lekcję</span>
-            <h2 id="selected-class-title" class="text-2xl font-extrabold text-slate-900 leading-tight"></h2>
-          </div>
-        </div>
-        <button id="back-to-classes-btn" class="text-sm font-semibold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-4 py-2 rounded-xl transition">
-          ← Wróć do wyboru klasy
-        </button>
-      </div>
-
+    <section id="lessons-view" class="hidden space-y-4">
       <div id="lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
     <!-- KROK 3: OKNO ROZWIĄZYWANIA TESTU -->
     <section id="quiz-runner" class="hidden max-w-2xl mx-auto space-y-5">
 
-      <!-- PANEL HISTORYJKI (WIDOCZNY TYLKO GDY TEST ZAWIERA OPOWIADANIE) -->
-      <div id="story-card" class="hidden bg-teal-50/70 p-5 md:p-6 rounded-2xl border-2 border-teal-200 shadow-sm space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-2">
+      <!-- PANEL HISTORYJKI ZE STICKY HEADEREM -->
+      <div id="story-card" class="hidden bg-white rounded-2xl border-2 border-blue-200 shadow-sm">
+        <div id="story-sticky-bar" class="sticky top-[68px] z-20 bg-slate-50/95 backdrop-blur px-5 py-3.5 rounded-t-2xl border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
             <span class="text-xl">📖</span>
             <div>
-              <h3 class="font-bold text-base text-teal-950">Historyjka do przeczytania</h3>
-              <p class="text-xs text-teal-700">Dotknij podkreślonego słowa, aby zobaczyć tłumaczenie</p>
+              <h3 class="font-bold text-base text-slate-900">Historyjka do przeczytania</h3>
+              <p class="text-sm font-normal text-slate-600">Dotknij podkreślonego słowa, aby zobaczyć tłumaczenie</p>
             </div>
           </div>
           <div class="flex items-center gap-2">
-            <button id="story-speak-btn" type="button" class="text-xs font-bold bg-white hover:bg-teal-100 text-teal-800 border border-teal-300 px-3 py-1.5 rounded-xl transition">
+            <button id="story-speak-btn" type="button" class="text-xs font-bold bg-white hover:bg-blue-50 text-blue-700 border border-blue-300 px-3 py-1.5 rounded-xl transition">
               ▶ Posłuchaj
             </button>
-            <button id="story-toggle-btn" type="button" class="text-xs font-semibold bg-teal-700 hover:bg-teal-800 text-white px-3 py-1.5 rounded-xl transition">
+            <button id="story-toggle-btn" type="button" class="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-3 py-1.5 rounded-xl transition">
               Zwiń tekst
             </button>
           </div>
         </div>
 
-        <div id="story-body-wrapper" class="space-y-3 pt-1">
-          <div id="story-paragraphs" translate="no" class="notranslate bg-white p-4 md:p-5 rounded-xl border border-teal-100 text-slate-800 text-base md:text-lg leading-relaxed space-y-3"></div>
-          <div id="story-translation-bar" class="bg-teal-100/80 text-teal-950 px-4 py-2.5 rounded-xl text-sm font-medium">
-            Kliknij podkreślone słowo w tekście powyżej, aby poznać jego znaczenie.
-          </div>
+        <div id="story-body-wrapper" class="p-5 md:p-6">
+          <div id="story-paragraphs" translate="no" class="notranslate bg-slate-50/60 p-4 md:p-5 rounded-xl border border-slate-200 text-slate-800 text-base md:text-lg leading-relaxed space-y-3"></div>
         </div>
       </div>
 
       <!-- KARTA PYTANIA -->
       <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-md space-y-6">
-        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-          <div>
-            <span id="quiz-folder-badge" class="text-xs font-bold uppercase text-indigo-600"></span>
-            <h3 id="quiz-title" class="font-bold text-base text-slate-800"></h3>
-            <p id="quiz-progress" class="text-xs text-slate-500 font-medium mt-0.5">Pytanie 1 z 6</p>
-          </div>
-          <button id="quit-quiz-btn" class="text-sm text-slate-500 hover:text-slate-800 px-3 py-1 rounded-lg border border-slate-200">
-            ← Wróć do lekcji
-          </button>
+        <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+          <span id="question-type-badge" class="inline-block text-xs bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md font-semibold"></span>
+          <p id="quiz-progress" class="text-xs text-slate-500 font-bold">Pytanie 1 z 6</p>
         </div>
 
         <div class="space-y-2">
-          <span id="question-type-badge" class="inline-block text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-md font-medium"></span>
           <h3 id="question-text" translate="no" class="notranslate text-xl md:text-2xl font-bold text-slate-900 leading-snug"></h3>
           <p id="question-hint" class="text-sm text-slate-500 italic hidden"></p>
         </div>
@@ -125,10 +128,10 @@
         </div>
 
         <div class="pt-2 flex justify-end gap-3">
-          <button id="check-answer-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl shadow transition">
+          <button id="check-answer-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3 rounded-xl shadow transition">
             Sprawdź odpowiedź
           </button>
-          <button id="next-question-btn" class="hidden bg-slate-800 hover:bg-slate-900 text-white font-bold px-6 py-3 rounded-xl shadow transition">
+          <button id="next-question-btn" class="hidden bg-blue-700 hover:bg-blue-800 text-white font-bold px-6 py-3 rounded-xl shadow transition">
             Następne pytanie →
           </button>
         </div>
@@ -138,10 +141,10 @@
     <!-- KROK 4: EKRAN PODSUMOWANIA I STATYSTYK PO ROZWIĄZANIU ZADANIA -->
     <section id="summary-view" class="hidden bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-md max-w-2xl mx-auto space-y-6">
       <div class="text-center space-y-2 border-b border-slate-100 pb-6">
-        <span class="inline-block text-xs font-bold uppercase px-3 py-1 rounded-full bg-indigo-50 text-indigo-700">Podsumowanie testu</span>
+        <span class="inline-block text-xs font-bold uppercase px-3 py-1 rounded-full bg-blue-50 text-blue-700">Podsumowanie testu</span>
         <h2 id="summary-quiz-title" class="text-2xl font-extrabold text-slate-900"></h2>
         <div class="pt-2">
-          <span id="summary-score-main" class="text-4xl font-black text-indigo-600">0 / 0</span>
+          <span id="summary-score-main" class="text-4xl font-black text-blue-600">0 / 0</span>
           <span id="summary-score-percent" class="ml-2 text-lg font-bold text-slate-500">(0%)</span>
         </div>
       </div>
@@ -171,7 +174,7 @@
           Powtórz ten test
         </button>
         <button id="summary-back-btn"
-          class="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-sm transition">
+          class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl text-sm shadow-sm transition">
           Wróć do lekcji →
         </button>
       </div>
@@ -191,6 +194,7 @@
     let totalCorrect = 0;
     let totalAnswered = 0;
     let mistakePool = [];
+    let activeTooltipWordEl = null;
 
     let activeQuiz = {
       folderLabel: "",
@@ -220,6 +224,86 @@
       return { ...GITHUB_CONFIG, isGithubPages: false };
     }
 
+    // Dopasowanie pozycji sticky header historyjki dokładnie pod głównym headerem
+    function syncStoryStickyOffset() {
+      const mainHeader = document.getElementById("main-header");
+      const storyBar = document.getElementById("story-sticky-bar");
+      if (mainHeader && storyBar) {
+        storyBar.style.top = mainHeader.offsetHeight + "px";
+      }
+    }
+
+    // Zarządzanie dymkiem (tooltipem) nad klikniętym słówkiem
+    function hideWordTooltip() {
+      const tip = document.getElementById("word-tooltip");
+      if (tip) tip.classList.add("hidden");
+      if (activeTooltipWordEl) {
+        activeTooltipWordEl.classList.remove("active-word");
+        activeTooltipWordEl = null;
+      }
+    }
+
+    function showWordTooltip(wordEl, translation) {
+      if (activeTooltipWordEl === wordEl) {
+        hideWordTooltip();
+        return;
+      }
+      hideWordTooltip();
+
+      activeTooltipWordEl = wordEl;
+      wordEl.classList.add("active-word");
+
+      const tip = document.getElementById("word-tooltip");
+      const tipText = document.getElementById("word-tooltip-text");
+      tipText.textContent = translation;
+      tip.classList.remove("hidden");
+
+      const rect = wordEl.getBoundingClientRect();
+      const tipRect = tip.getBoundingClientRect();
+
+      let left = rect.left + rect.width / 2;
+      const margin = 12;
+      const halfW = tipRect.width / 2;
+      if (left - halfW < margin) left = margin + halfW;
+      if (left + halfW > window.innerWidth - margin) left = window.innerWidth - margin - halfW;
+
+      const top = rect.top - 8;
+      tip.style.left = left + "px";
+      tip.style.top = top + "px";
+    }
+
+    document.addEventListener("click", function(e) {
+      if (!e.target.closest(".story-word")) {
+        hideWordTooltip();
+      }
+    });
+    window.addEventListener("scroll", hideWordTooltip, { passive: true });
+    window.addEventListener("resize", function() {
+      hideWordTooltip();
+      syncStoryStickyOffset();
+    });
+
+    // Zarządzanie przyklejonym nagłówkiem (krok + wstecz)
+    function updateHeaderNav(config) {
+      const backBtn = document.getElementById("header-back-btn");
+      const backLabel = document.getElementById("header-back-label");
+      const titleEl = document.getElementById("header-title");
+      const subtitleEl = document.getElementById("header-subtitle");
+
+      titleEl.textContent = config.title || "Nauczyciel angielskiego";
+      subtitleEl.textContent = config.subtitle || "";
+
+      if (config.onBack) {
+        backBtn.classList.remove("hidden");
+        backLabel.textContent = config.backLabel || "Wróć";
+        backBtn.onclick = config.onBack;
+      } else {
+        backBtn.classList.add("hidden");
+        backBtn.onclick = null;
+      }
+      syncStoryStickyOffset();
+    }
+
     async function discoverTestPaths() {
       const repoInfo = getRepoInfo();
       const badge = document.getElementById("source-badge");
@@ -239,7 +323,7 @@
           .map(function(item) { return item.path; });
       }
 
-      badge.textContent = "Tryb lokalny (localhost)";
+      badge.textContent = "Tryb lokalny";
       const localRes = await fetch("./testy/tree.json?t=" + Date.now());
       if (!localRes.ok) {
         throw new Error("Brak pliku ./testy/tree.json (HTTP " + localRes.status + ").");
@@ -308,11 +392,18 @@
 
     function showClassesView() {
       stopSpeech();
+      hideWordTooltip();
       currentClassKey = null;
       document.getElementById("classes-view").classList.remove("hidden");
       document.getElementById("lessons-view").classList.add("hidden");
       document.getElementById("quiz-runner").classList.add("hidden");
       document.getElementById("summary-view").classList.add("hidden");
+
+      updateHeaderNav({
+        title: "Nauczyciel angielskiego",
+        subtitle: "Krok 1 · Wybierz klasę",
+        onBack: null
+      });
 
       const uniqueMistakes = getUniqueMistakes();
       const homeReviewBtn = document.getElementById("home-review-btn");
@@ -345,14 +436,14 @@
       classesMap.forEach(function(cls) {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "text-left bg-white p-6 rounded-2xl border-2 border-slate-200 hover:border-indigo-500 hover:shadow-md transition flex flex-col justify-between group";
+        card.className = "text-left bg-white p-6 rounded-2xl border-2 border-slate-200 hover:border-blue-500 hover:shadow-md transition flex flex-col justify-between group";
         card.innerHTML =
           '<div>' +
-            '<div class="w-12 h-12 rounded-xl bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white flex items-center justify-center text-2xl transition mb-4">📁</div>' +
-            '<h3 class="font-extrabold text-xl text-slate-900 group-hover:text-indigo-700 transition">' + cls.label + '</h3>' +
-            '<p class="text-sm text-slate-500 mt-1">Lekcji: <strong>' + cls.lessonsCount + '</strong> • Zadań: <strong>' + cls.questionsCount + '</strong></p>' +
+            '<div class="w-12 h-12 rounded-xl bg-blue-50 group-hover:bg-blue-600 text-blue-600 group-hover:text-white flex items-center justify-center text-2xl transition mb-4">📁</div>' +
+            '<h3 class="font-extrabold text-xl text-slate-900 group-hover:text-blue-700 transition">' + cls.label + '</h3>' +
+            '<p class="text-sm text-slate-600 mt-1">Lekcji: <strong>' + cls.lessonsCount + '</strong> • Zadań: <strong>' + cls.questionsCount + '</strong></p>' +
           '</div>' +
-          '<div class="mt-5 text-xs font-bold text-indigo-600 flex items-center gap-1">' +
+          '<div class="mt-5 text-xs font-bold text-blue-600 flex items-center gap-1">' +
             '<span>Otwórz lekcje</span>' +
             '<span class="group-hover:translate-x-1 transition-transform">→</span>' +
           '</div>';
@@ -363,6 +454,7 @@
 
     function showLessonsView(classKey) {
       stopSpeech();
+      hideWordTooltip();
       currentClassKey = classKey;
       const classSets = allSets.filter(function(s) { return s.folderKey === classKey; });
       if (classSets.length === 0) return showClassesView();
@@ -372,27 +464,33 @@
       document.getElementById("quiz-runner").classList.add("hidden");
       document.getElementById("summary-view").classList.add("hidden");
 
-      document.getElementById("selected-class-title").textContent = classSets[0].folderLabel;
+      const classLabel = classSets[0].folderLabel;
+      updateHeaderNav({
+        title: classLabel,
+        subtitle: "Krok 2 · Wybierz lekcję",
+        backLabel: "Klasy",
+        onBack: showClassesView
+      });
 
       const grid = document.getElementById("lessons-grid");
       grid.innerHTML = "";
 
       classSets.forEach(function(set, idx) {
         const card = document.createElement("div");
-        card.className = "bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-indigo-300 transition";
+        card.className = "bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-blue-400 transition";
         const storyBadge = set.story
-          ? '<span class="ml-2 text-xs font-bold px-2 py-0.5 rounded bg-teal-50 text-teal-700">📖 Z opowiadaniem</span>'
+          ? '<span class="ml-2 text-xs font-bold px-2 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">📖 Z opowiadaniem</span>'
           : '';
         card.innerHTML =
           '<div>' +
             '<div class="flex items-center flex-wrap">' +
-              '<span class="text-xs font-bold px-2.5 py-0.5 rounded bg-indigo-50 text-indigo-700">Lekcja ' + (idx + 1) + '</span>' +
+              '<span class="text-xs font-bold px-2.5 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-100">Lekcja ' + (idx + 1) + '</span>' +
               storyBadge +
             '</div>' +
             '<h3 class="font-bold text-lg text-slate-900 mt-2">' + set.title + '</h3>' +
             '<p class="text-xs text-slate-500 mt-1">Liczba zadań: ' + set.questions.length + '</p>' +
           '</div>' +
-          '<button class="start-btn mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-xl transition">Rozpocznij test</button>';
+          '<button class="start-btn mt-4 w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-xl shadow-sm transition">Rozpocznij test</button>';
         card.querySelector(".start-btn").onclick = function() { startQuiz(set.folderLabel, set.title, set.questions, set.story); };
         grid.appendChild(card);
       });
@@ -400,31 +498,42 @@
 
     function renderStoryPanel(storyData) {
       const card = document.getElementById("story-card");
+      hideWordTooltip();
       if (!storyData) {
         card.classList.add("hidden");
         return;
       }
 
       card.classList.remove("hidden");
+      syncStoryStickyOffset();
+
       const bodyWrapper = document.getElementById("story-body-wrapper");
+      const stickyBar = document.getElementById("story-sticky-bar");
       const toggleBtn = document.getElementById("story-toggle-btn");
       bodyWrapper.classList.remove("hidden");
+      stickyBar.classList.remove("rounded-2xl");
+      stickyBar.classList.add("rounded-t-2xl");
       toggleBtn.textContent = "Zwiń tekst";
 
       toggleBtn.onclick = function() {
+        hideWordTooltip();
         const isHidden = bodyWrapper.classList.toggle("hidden");
         toggleBtn.textContent = isHidden ? "Pokaż tekst" : "Zwiń tekst";
+        if (isHidden) {
+          stickyBar.classList.remove("rounded-t-2xl");
+          stickyBar.classList.add("rounded-2xl");
+        } else {
+          stickyBar.classList.remove("rounded-2xl");
+          stickyBar.classList.add("rounded-t-2xl");
+        }
       };
 
       const paragraphs = Array.isArray(storyData) ? storyData : [String(storyData)];
       const container = document.getElementById("story-paragraphs");
-      const trBar = document.getElementById("story-translation-bar");
       container.innerHTML = "";
-      trBar.textContent = "Kliknij podkreślone słowo w tekście powyżej, aby poznać jego znaczenie.";
 
       paragraphs.forEach(function(rawPara) {
         const p = document.createElement("p");
-        // Parsowanie znaczników [słówko|tłumaczenie]
         const regex = /\[([^|\]]+)\|([^\]]+)\]/g;
         let lastIndex = 0;
         let match;
@@ -438,10 +547,9 @@
           btn.className = "story-word font-semibold";
           btn.textContent = match[1];
           const translation = match[2];
-          btn.onclick = function() {
-            container.querySelectorAll(".story-word").forEach(function(w) { w.classList.remove("active-word"); });
-            btn.classList.add("active-word");
-            trBar.innerHTML = "<strong>" + btn.textContent + "</strong> = " + translation;
+          btn.onclick = function(e) {
+            e.stopPropagation();
+            showWordTooltip(btn, translation);
           };
           p.appendChild(btn);
           lastIndex = regex.lastIndex;
@@ -477,6 +585,7 @@
 
     function startQuiz(folderLabel, title, questions, storyData) {
       stopSpeech();
+      hideWordTooltip();
       activeQuiz = {
         folderLabel: folderLabel,
         title: title,
@@ -491,8 +600,13 @@
       document.getElementById("lessons-view").classList.add("hidden");
       document.getElementById("summary-view").classList.add("hidden");
       document.getElementById("quiz-runner").classList.remove("hidden");
-      document.getElementById("quiz-folder-badge").textContent = folderLabel;
-      document.getElementById("quiz-title").textContent = title;
+
+      updateHeaderNav({
+        title: title,
+        subtitle: folderLabel + " · Rozwiązywanie testu",
+        backLabel: currentClassKey ? "Lekcje" : "Klasy",
+        onBack: returnFromQuiz
+      });
 
       renderStoryPanel(activeQuiz.story);
       renderQuestion();
@@ -500,10 +614,18 @@
 
     function showSummaryView() {
       stopSpeech();
+      hideWordTooltip();
       document.getElementById("classes-view").classList.add("hidden");
       document.getElementById("lessons-view").classList.add("hidden");
       document.getElementById("quiz-runner").classList.add("hidden");
       document.getElementById("summary-view").classList.remove("hidden");
+
+      updateHeaderNav({
+        title: activeQuiz.title,
+        subtitle: activeQuiz.folderLabel + " · Wyniki",
+        backLabel: currentClassKey ? "Lekcje" : "Klasy",
+        onBack: returnFromQuiz
+      });
 
       const totalQ = activeQuiz.questions.length;
       const pct = totalQ ? Math.round((activeQuiz.score / totalQ) * 100) : 0;
@@ -531,6 +653,7 @@
 
     function returnFromQuiz() {
       stopSpeech();
+      hideWordTooltip();
       if (currentClassKey) {
         showLessonsView(currentClassKey);
       } else {
@@ -570,18 +693,18 @@
         q.options.forEach(function(opt, idx) {
           const btn = document.createElement("button");
           btn.type = "button";
-          btn.className = "choice-opt-btn w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-indigo-400 font-medium flex items-center gap-3 transition";
+          btn.className = "choice-opt-btn w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-blue-400 font-medium flex items-center gap-3 transition";
           btn.innerHTML = '<span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">' + (letters[idx] || idx + 1) + '</span> <span>' + opt + '</span>';
           btn.onclick = function() {
-            document.querySelectorAll(".choice-opt-btn").forEach(function(b) { b.classList.remove("border-indigo-600", "bg-indigo-50"); });
-            btn.classList.add("border-indigo-600", "bg-indigo-50");
+            document.querySelectorAll(".choice-opt-btn").forEach(function(b) { b.classList.remove("border-blue-600", "bg-blue-50"); });
+            btn.classList.add("border-blue-600", "bg-blue-50");
             activeQuiz.selectedChoice = opt;
           };
           area.appendChild(btn);
         });
       } else if (q.type === "input") {
         document.getElementById("question-type-badge").textContent = "Wpisz odpowiedź";
-        area.innerHTML = '<input type="text" id="user-text-answer" autocomplete="off" placeholder="Wpisz brakujące słowo lub zdanie..." class="w-full p-4 text-lg rounded-xl border-2 border-slate-300 focus:border-indigo-600 focus:outline-none" />';
+        area.innerHTML = '<input type="text" id="user-text-answer" autocomplete="off" placeholder="Wpisz brakujące słowo lub zdanie..." class="w-full p-4 text-lg rounded-xl border-2 border-slate-300 focus:border-blue-600 focus:outline-none" />';
         setTimeout(function() {
           const inp = document.getElementById("user-text-answer");
           if (inp) inp.focus();
@@ -608,7 +731,7 @@
       activeQuiz.scrambleChosen.forEach(function(item, idx) {
         const chip = document.createElement("button");
         chip.type = "button";
-        chip.className = "tile-btn bg-indigo-600 text-white px-3 py-1.5 rounded-lg font-medium text-sm shadow-sm";
+        chip.className = "tile-btn bg-blue-600 text-white px-3 py-1.5 rounded-lg font-medium text-sm shadow-sm";
         chip.textContent = item.word;
         chip.onclick = function() {
           activeQuiz.scrambleChosen.splice(idx, 1);
@@ -623,7 +746,7 @@
         const chip = document.createElement("button");
         chip.type = "button";
         chip.disabled = isUsed;
-        chip.className = "tile-btn px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 disabled:opacity-30 font-medium text-sm shadow-sm";
+        chip.className = "tile-btn px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-blue-50 disabled:opacity-30 font-medium text-sm shadow-sm";
         chip.textContent = word;
         chip.onclick = function() {
           activeQuiz.scrambleChosen.push({ word: word, originalIdx: originalIdx });
@@ -678,6 +801,13 @@
 
       document.getElementById("check-answer-btn").classList.add("hidden");
       document.getElementById("next-question-btn").classList.remove("hidden");
+
+      requestAnimationFrame(function() {
+        window.scrollTo({
+          top: document.documentElement.scrollHeight,
+          behavior: "smooth"
+        });
+      });
     };
 
     document.getElementById("next-question-btn").onclick = function() {
@@ -690,12 +820,9 @@
       }
     };
 
-    document.getElementById("quit-quiz-btn").onclick = returnFromQuiz;
-    document.getElementById("back-to-classes-btn").onclick = showClassesView;
     document.getElementById("home-logo-btn").onclick = showClassesView;
 
     initApp();
   </script>
 </body>
 </html>
-

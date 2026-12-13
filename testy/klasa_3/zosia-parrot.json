@@ -1,0 +1,362 @@
+{
+  "title": "Zosia and the Parrot",
+  "story": [
+    "It is morning in the [jungle|dżungla]. Zosia and her aunt have [breakfast|śniadanie] near the [river|rzeka]. Suddenly Zosia sees a little [parrot|papuga] on the ground. It is sad and it cannot fly. “Poor parrot!” says Zosia. “Its [wing|skrzydło] is hurt.”",
+    "Her aunt, the [vet|weterynarz], looks at the wing. “Don’t worry,” she says. “We can help, but we need a quiet place.” They wear [lifejackets|kamizelki ratunkowe] and go by [boat|łódź] across the river.",
+    "Then they walk [slowly|powoli] in the [forest|las]. “[Turn left|skręć w lewo], [go straight on|idź prosto] and [go past|miń] the big tree,” says the map. Soon they see a small [village|wieś].",
+    "In the evening they make a [fire|ognisko] and have [dinner|kolacja]. Zosia gives the parrot some water. The parrot is happy now. Zosia takes [photos|zdjęcia] of the fire and writes in her notebook: “Today I am a good helper.”",
+    "At night the parrot sleeps [well|dobrze]. In the morning its wing is [strong|silny]. “Fly [high|wysoko]!” says Zosia. The parrot says, “Thank you!” in English and flies away. Zosia is very, very happy. Hooray for Zosia!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where is the parrot?",
+      "options": [
+        "In a tree",
+        "On the ground",
+        "In the boat"
+      ],
+      "answer": "On the ground",
+      "explanation": "W tekście czytamy: 'Zosia sees a little parrot on the ground.' (Zosia widzi małą papugę na ziemi)."
+    },
+    {
+      "type": "choice",
+      "question": "What is wrong with the parrot?",
+      "options": [
+        "Its wing is hurt.",
+        "Its tail is thin.",
+        "Its beak is long."
+      ],
+      "answer": "Its wing is hurt.",
+      "explanation": "Zosia mówi: 'Its wing is hurt.' (Jego skrzydło jest ranne)."
+    },
+    {
+      "type": "choice",
+      "question": "How do they cross the river?",
+      "options": [
+        "By train",
+        "By bike",
+        "By boat"
+      ],
+      "answer": "By boat",
+      "explanation": "Przez rzekę płyną łodzią: 'go by boat across the river'. Środek transportu poprzedzamy przyimkiem 'by'."
+    },
+    {
+      "type": "choice",
+      "question": "What do they wear on the boat?",
+      "options": [
+        "Sun hats",
+        "Lifejackets",
+        "Rollerblades"
+      ],
+      "answer": "Lifejackets",
+      "explanation": "Na łodzi zakładają kamizelki ratunkowe: 'They wear lifejackets'. To ważna zasada bezpieczeństwa na wodzie."
+    },
+    {
+      "type": "choice",
+      "question": "What do they do in the evening?",
+      "options": [
+        "They make a fire and have dinner.",
+        "They play tennis.",
+        "They go to school."
+      ],
+      "answer": "They make a fire and have dinner.",
+      "explanation": "Wieczorem rozpalają ognisko i jedzą kolację: 'In the evening they make a fire and have dinner.'"
+    },
+    {
+      "type": "choice",
+      "question": "Zosia sees a little ___ on the ground.",
+      "options": [
+        "parrot",
+        "shark",
+        "rhino"
+      ],
+      "answer": "parrot",
+      "explanation": "Papuga ('parrot') ma skrzydła i leży na ziemi. Rekin żyje w morzu, a nosorożec jest duży."
+    },
+    {
+      "type": "choice",
+      "question": "Her aunt is a ___.",
+      "options": [
+        "teacher",
+        "vet",
+        "firefighter"
+      ],
+      "answer": "vet",
+      "explanation": "Ciocia pomaga rannej papudze, więc jest weterynarzem – 'vet'."
+    },
+    {
+      "type": "choice",
+      "question": "They wear ___ on the boat.",
+      "options": [
+        "lifejackets",
+        "sunscreen",
+        "hats"
+      ],
+      "answer": "lifejackets",
+      "explanation": "Na łodzi nosimy kamizelki ratunkowe – 'lifejackets'."
+    },
+    {
+      "type": "choice",
+      "question": "They walk ___ in the forest.",
+      "options": [
+        "loudly",
+        "fast",
+        "slowly"
+      ],
+      "answer": "slowly",
+      "explanation": "Idą powoli, bo niosą ranną papugę: 'walk slowly' (iść powoli)."
+    },
+    {
+      "type": "choice",
+      "question": "Turn left and go ___ on.",
+      "options": [
+        "straight",
+        "past",
+        "high"
+      ],
+      "answer": "straight",
+      "explanation": "'Go straight on' znaczy 'idź prosto'."
+    },
+    {
+      "type": "choice",
+      "question": "In the evening they make a ___.",
+      "options": [
+        "picnic",
+        "fire",
+        "shower"
+      ],
+      "answer": "fire",
+      "explanation": "Rozpalają ognisko: 'make a fire'."
+    },
+    {
+      "type": "choice",
+      "question": "The parrot sleeps ___.",
+      "options": [
+        "well",
+        "long",
+        "thin"
+      ],
+      "answer": "well",
+      "explanation": "'Sleep well' znaczy 'spać dobrze'. Przysłówek od 'good' to 'well'."
+    },
+    {
+      "type": "choice",
+      "question": "I have wings and a tail. I am green and red and I can speak. Who am I?",
+      "options": [
+        "a parrot",
+        "a whale",
+        "a lizard"
+      ],
+      "answer": "a parrot",
+      "explanation": "Papuga ('a parrot') ma skrzydła i ogon, jest kolorowa i potrafi mówić."
+    },
+    {
+      "type": "choice",
+      "question": "I have whiskers and sharp claws. I like milk. Who am I?",
+      "options": [
+        "a cat",
+        "a crocodile",
+        "a rhino"
+      ],
+      "answer": "a cat",
+      "explanation": "Kot ('a cat') ma wąsy ('whiskers') i ostre pazury ('sharp claws')."
+    },
+    {
+      "type": "choice",
+      "question": "I have a very long neck and long legs. I live on the grasslands. Who am I?",
+      "options": [
+        "a kangaroo",
+        "a giraffe",
+        "a shark"
+      ],
+      "answer": "a giraffe",
+      "explanation": "Żyrafa ('a giraffe') ma bardzo długą szyję i długie nogi."
+    },
+    {
+      "type": "choice",
+      "question": "I live in the river. I have a big mouth and sharp teeth. Who am I?",
+      "options": [
+        "a crocodile",
+        "a gorilla",
+        "a cheetah"
+      ],
+      "answer": "a crocodile",
+      "explanation": "Krokodyl ('a crocodile') żyje w rzece i ma wielką paszczę z ostrymi zębami."
+    },
+    {
+      "type": "choice",
+      "question": "I help animals when they are ill. Who am I?",
+      "options": [
+        "a teacher",
+        "a shop assistant",
+        "a vet"
+      ],
+      "answer": "a vet",
+      "explanation": "Zwierzętom, które chorują, pomaga weterynarz – 'a vet'."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia ___ in the jungle.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "Dla 'she' (Zosia) używamy 'is': Zosia is in the jungle."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia says: “I ___ happy!”",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem 'I' używamy 'am': I am happy."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia and her aunt ___ in a boat.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Podmiot jest w liczbie mnogiej (Zosia and her aunt = they), więc używamy 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "The parrot ___ got a hurt wing.",
+      "options": [
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": "has",
+      "explanation": "Dla 'it' (the parrot) używamy 'has got': The parrot has got a hurt wing."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia and her aunt ___ got a map.",
+      "options": [
+        "has",
+        "have",
+        "are"
+      ],
+      "answer": "have",
+      "explanation": "Podmiot w liczbie mnogiej (they) wymaga 'have got': Zosia and her aunt have got a map."
+    },
+    {
+      "type": "input",
+      "question": "Zosia and her aunt have breakfast near the ___.",
+      "hint": "r____ (rzeka)",
+      "answer": "river",
+      "explanation": "Rzeka po angielsku to 'river'."
+    },
+    {
+      "type": "input",
+      "question": "The parrot’s ___ is hurt.",
+      "hint": "w___ (skrzydło)",
+      "answer": "wing",
+      "explanation": "Skrzydło po angielsku to 'wing'."
+    },
+    {
+      "type": "input",
+      "question": "They go across the river by ___.",
+      "hint": "b___ (łódź)",
+      "answer": "boat",
+      "explanation": "Łódź po angielsku to 'boat'."
+    },
+    {
+      "type": "input",
+      "question": "They make a ___ in the evening.",
+      "hint": "f___ (ognisko)",
+      "answer": "fire",
+      "explanation": "Rozpalić ognisko to 'make a fire'."
+    },
+    {
+      "type": "input",
+      "question": "They walk in the ___.",
+      "hint": "f_____ (las)",
+      "answer": "forest",
+      "explanation": "Las po angielsku to 'forest'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zosia widzi małą papugę.",
+      "words": [
+        "Zosia",
+        "sees",
+        "a",
+        "little",
+        "parrot."
+      ],
+      "answer": "Zosia sees a little parrot.",
+      "explanation": "Podmiot (Zosia) + czasownik z końcówką -s (sees) + dopełnienie (a little parrot)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Płyną łodzią przez rzekę.",
+      "words": [
+        "They",
+        "go",
+        "by",
+        "boat",
+        "across",
+        "the",
+        "river."
+      ],
+      "answer": "They go by boat across the river.",
+      "explanation": "Środek transportu poprzedzamy przyimkiem 'by' ('by boat')."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Idą powoli przez las.",
+      "words": [
+        "They",
+        "walk",
+        "slowly",
+        "in",
+        "the",
+        "forest."
+      ],
+      "answer": "They walk slowly in the forest.",
+      "explanation": "Przysłówek 'slowly' stoi zaraz po czasowniku 'walk'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wieczorem rozpalają ognisko.",
+      "words": [
+        "In",
+        "the",
+        "evening",
+        "they",
+        "make",
+        "a",
+        "fire."
+      ],
+      "answer": "In the evening they make a fire.",
+      "explanation": "Okolicznik czasu ('In the evening') stawiamy na początku zdania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Papuga mówi dziękuję i odlatuje.",
+      "words": [
+        "The",
+        "parrot",
+        "says",
+        "thank",
+        "you",
+        "and",
+        "flies",
+        "away."
+      ],
+      "answer": "The parrot says thank you and flies away.",
+      "explanation": "Zdanie złożone połączone spójnikiem 'and'. Dla 'the parrot' (it) czasowniki mają końcówkę -s: 'says', 'flies'."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "Czasownik TO BE – Trening odmiany (Twierdzenia, Przeczenia, Pytania)",
+  "story": [
+    "My name [is|jest] Maja and I [am|jestem] ten years old. I [am|jestem] a [student|uczeń] in class 4. My brother Filip [is|jest] eight years old and he [is|jest] very [funny|zabawny].",
+    "We have two pets at home. Our dog [is|jest] big and [friendly|przyjazny], and our cat [is|jest] small and [black|czarny]. They [aren't|nie są] [noisy|głośni] at night.",
+    "In the morning, I [am|jestem] [ready|gotowa] for [school|szkoła] at 7:30. My parents [are|są] at work. [Are|Czy] we [late|spóźnieni]? No, we [aren't|nie jesteśmy]!",
+    "After lessons, Filip and I [are|jesteśmy] at the [playground|plac zabaw]. He [isn't|nie jest] [tired|zmęczony] at all, because he loves running and jumping!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "I ___ ten years old.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem 'I' (ja) zawsze łączymy formę 'am'."
+    },
+    {
+      "type": "choice",
+      "question": "My brother Filip ___ eight years old.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "'My brother Filip' to 3. osoba liczby pojedynczej ('he'), więc stosujemy 'is'."
+    },
+    {
+      "type": "choice",
+      "question": "Our dog and cat ___ noisy at night. (przeczenie)",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "aren't",
+      "explanation": "'Our dog and cat' to liczba mnoga ('they'), więc przeczenie brzmi 'aren't'."
+    },
+    {
+      "type": "choice",
+      "question": "___ we late? – No, we ___.",
+      "options": [
+        "Are / aren't",
+        "Is / isn't",
+        "Am / am not"
+      ],
+      "answer": "Are / aren't",
+      "explanation": "Pytanie dla 'we' zaczynamy od 'Are', a krótka odpowiedź przecząca to 'No, we aren't'."
+    },
+    {
+      "type": "choice",
+      "question": "Where are Maja and Filip after lessons?",
+      "options": [
+        "At school",
+        "At the playground",
+        "At work"
+      ],
+      "answer": "At the playground",
+      "explanation": "W ostatnim akapicie czytamy: 'After lessons, Filip and I are at the playground.'"
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę: She ___ my sister.",
+      "hint": "i_ (jest)",
+      "answer": "is",
+      "explanation": "Dla zaimka 'she' używamy formy 'is'."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij lukę: We ___ happy.",
+      "hint": "a__ (jesteśmy)",
+      "answer": "are",
+      "explanation": "Dla liczby mnogiej ('we') poprawna forma to 'are'."
+    },
+    {
+      "type": "input",
+      "question": "Zamień na przeczenie: He is tired. → He ___ tired.",
+      "hint": "i__'_ (nie jest)",
+      "answer": "isn't",
+      "explanation": "Przeczenie od 'is' w formie skróconej to 'isn't'."
+    },
+    {
+      "type": "input",
+      "question": "Zamień na przeczenie: I am hungry. → I ___ ___ hungry.",
+      "hint": "a_ n__",
+      "answer": "am not",
+      "explanation": "Przeczenie dla osoby 'I' tworzymy przez dodanie 'not' po 'am' ('am not')."
+    },
+    {
+      "type": "input",
+      "question": "Uzupełnij pytanie i odpowiedź: ___ she nine years old? – Yes, she ___.",
+      "hint": "Is / i_",
+      "answer": "Is / is",
+      "explanation": "Pytanie dla 'she' zaczyna się od 'Is', a krótka odpowiedź twierdząca to 'Yes, she is'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jesteś moim najlepszym przyjacielem.",
+      "words": [
+        "You",
+        "are",
+        "my",
+        "best",
+        "friend."
+      ],
+      "answer": "You are my best friend.",
+      "explanation": "Szyk zdania twierdzącego: You (podmiot) + are (czasownik) + my best friend (reszta zdania)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Oni są w szkole.",
+      "words": [
+        "They",
+        "are",
+        "at",
+        "school."
+      ],
+      "answer": "They are at school.",
+      "explanation": "Podmiot 'They' + czasownik 'are' + okolicznik miejsca 'at school'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Kot jest czarny.",
+      "words": [
+        "The",
+        "cat",
+        "is",
+        "black."
+      ],
+      "answer": "The cat is black.",
+      "explanation": "Rzeczownik w liczbie pojedynczej 'The cat' + czasownik 'is' + przymiotnik 'black'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż pytanie: Czy oni są z Polski?",
+      "words": [
+        "Are",
+        "they",
+        "from",
+        "Poland?"
+      ],
+      "answer": "Are they from Poland?",
+      "explanation": "Pytanie tworzymy przez inwersję: Are + they + from Poland?"
+    }
+  ]
+}

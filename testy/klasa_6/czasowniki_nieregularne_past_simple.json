@@ -1,0 +1,125 @@
+{
+  "title": "Czasowniki nieregularne – Past Simple (19 słówek)",
+  "questions": [
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'buy': We ___ a new board game yesterday.",
+      "answer": "bought",
+      "explanation": "Buy (kupić) ma nieregularną formę Past Simple: bought. Przykład: We bought a new board game yesterday. (Wczoraj kupiliśmy nową grę planszową.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'catch': She ___ the bus to the city centre.",
+      "answer": "caught",
+      "explanation": "Catch (złapać, np. autobus) ma formę Past Simple caught. Przykład: She caught the bus to the city centre. (Złapała autobus do centrum miasta.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'come': Alisha ___ to school by bike.",
+      "answer": "came",
+      "explanation": "Come (przyjść, przyjechać) zmienia się w came. Przykład: Alisha came to school by bike. (Alisha przyjechała do szkoły rowerem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'become': He ___ a famous photographer.",
+      "answer": "became",
+      "explanation": "Become (zostać, stać się) ma formę became. To ten sam wzór co come → came. Przykład: He became a famous photographer. (Został sławnym fotografem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'drink': I ___ orange juice for breakfast.",
+      "answer": "drank",
+      "explanation": "Drink (pić) zmienia i na a: drank. Przykład: I drank orange juice for breakfast. (Wypiłem sok pomarańczowy na śniadanie.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'run': They ___ fast to catch the train.",
+      "answer": "ran",
+      "explanation": "Run (biec) zmienia u na a: ran. Przykład: They ran fast to catch the train. (Biegli szybko, żeby zdążyć na pociąg.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'give': My aunt ___ me a cool T-shirt.",
+      "answer": "gave",
+      "explanation": "Give (dać) zmienia i na a: gave. Przykład: My aunt gave me a cool T-shirt. (Moja ciocia dała mi fajną koszulkę.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'win': They ___ a singing competition last week.",
+      "answer": "won",
+      "explanation": "Win (wygrać) ma formę Past Simple won. Przykład: They won a singing competition last week. (W zeszłym tygodniu wygrali konkurs śpiewu.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'write': Julia ___ a blog post about her weekend.",
+      "answer": "wrote",
+      "explanation": "Write (pisać) zmienia i na o: wrote. Przykład: Julia wrote a blog post about her weekend. (Julia napisała wpis na blogu o swoim weekendzie.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'ride': I ___ my bike to school today.",
+      "answer": "rode",
+      "explanation": "Ride (jeździć, np. na rowerze) ma formę Past Simple rode. Przykład: I rode my bike to school today. (Pojechałem dziś do szkoły rowerem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'get': We ___ around London on foot.",
+      "answer": "got",
+      "explanation": "Get (dostać, dotrzeć) ma formę Past Simple got. Przykład: We got around London on foot. (Zwiedzaliśmy Londyn pieszo.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'meet': I ___ my friends last Sunday.",
+      "answer": "met",
+      "explanation": "Meet (spotkać) skraca podwójne ee do jednego e: met. Przykład: I met my friends last Sunday. (Spotkałem się z przyjaciółmi w zeszłą niedzielę.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'eat': We ___ pizza after the theatre workshop.",
+      "answer": "ate",
+      "explanation": "Eat (jeść) ma formę Past Simple ate. Przykład: We ate pizza after the theatre workshop. (Zjedliśmy pizzę po warsztatach teatralnych.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'see': I ___ a great film last weekend.",
+      "answer": "saw",
+      "explanation": "See (widzieć) ma formę Past Simple saw. Przykład: I saw a great film last weekend. (Obejrzałem świetny film w zeszły weekend.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'make': Dad ___ a chocolate cake for my birthday.",
+      "answer": "made",
+      "explanation": "Make (robić, tworzyć) ma formę Past Simple made. Przykład: Dad made a chocolate cake for my birthday. (Tata zrobił ciasto czekoladowe na moje urodziny.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'have': They ___ a family meal last Sunday.",
+      "answer": "had",
+      "explanation": "Have (mieć) ma formę Past Simple had. Przykład: They had a family meal last Sunday. (W zeszłą niedzielę zjedli rodzinny posiłek.)"
+    },
+    {
+      "type": "choice",
+      "question": "Wybierz poprawne formy Past Simple czasownika 'be': I ___ born in 2013. We ___ excited!",
+      "options": [
+        "was / were",
+        "were / was",
+        "be / were",
+        "was / was"
+      ],
+      "answer": "was / were",
+      "explanation": "Czasownik be ma w Past Simple dwie formy: was dla I/he/she/it oraz were dla you/we/they. I was born in 2013. We were excited!"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'go': I ___ to the clothes swap last weekend.",
+      "answer": "went",
+      "explanation": "Go (iść, jechać) ma całkowicie nieregularną formę Past Simple: went. Przykład: I went to the clothes swap last weekend. (W zeszły weekend poszedłem na wymianę ubrań.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'do': She ___ her homework yesterday evening.",
+      "answer": "did",
+      "explanation": "Do (robić) ma formę Past Simple did. Przykład: She did her homework yesterday evening. (Odrobiła pracę domową wczoraj wieczorem.)"
+    }
+  ]
+}

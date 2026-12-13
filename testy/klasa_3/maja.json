@@ -1,0 +1,316 @@
+{
+  "title": "Maja's Tech & Weekend Adventure",
+  "story": [
+    "Last weekend was [amazing|niesamowity]! On Saturday morning Maja [caught|złapała] the [underground|metro] to the city centre with her [best friend|najlepsza przyjaciółka], Oliwia. They [went|poszły] to a [clothes swap|wymiana ubrań] and Maja [swapped|wymieniła] her old [hoodie|bluza z kapturem] for a cool [jacket|kurtka].",
+    "In the afternoon they [visited|odwiedziły] a technology [book fair|targi książki] at a [private school|szkoła prywatna]. There was an [immersive VR experience|immersyjne doświadczenie VR] and a modern [3D printer|drukarka 3D]. Maja [connected|podłączyła] her [tablet|tablet] to a [portable speaker|przenośny głośnik] and [downloaded|pobrała] a file onto her [memory stick|pendrive].",
+    "On Sunday morning they [decided|zdecydowały] to go on a [treasure hunt|poszukiwanie skarbów] in the park. They [walked|spacerowały] around and [looked for clues|szukały wskazówek]. Suddenly, Maja [found|znalazła] a [smartwatch|smartwatch] [under|pod] a [bench|ławka] [next to|obok] a big tree.",
+    "They [took|zaniosły] the watch to the [lifeguard|ratownik] near the lake, and soon a boy [came|przyszedł] and [said|powiedział], “Thanks! You [cheered me up|pocieszyłyście mnie]!” Then Maja [bought|kupiła] a new [charger|ładowarka] and [wireless headphones|słuchawki bezprzewodowe] at the [shopping centre|centrum handlowe].",
+    "In the evening Maja [stayed|została] at home. She [revised for a test|powtarzała materiał przed testem], [did her chores|wykonała obowiązki domowe] and [wrote an essay|napisała wypracowanie] on her [laptop|laptop] using a [virtual keyboard|klawiatura wirtualna].",
+    "Before bed, she [logged in|zalogowała się], [uploaded|przesłała] her [photos|zdjęcia] and [streamed|oglądała na żywo] an [esports tournament|turniej e-sportowy]. She [had|miała] a great weekend and [went to bed|poszła spać] happy!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "How did Maja and Oliwia travel to the city centre on Saturday?",
+      "options": [
+        "By bus",
+        "By underground",
+        "On foot"
+      ],
+      "answer": "By underground",
+      "explanation": "W pierwszym akapicie czytamy: 'Maja caught the underground to the city centre' (Maja złapała metro do centrum miasta)."
+    },
+    {
+      "type": "choice",
+      "question": "What did Maja swap at the clothes swap?",
+      "options": [
+        "Her old hoodie",
+        "Her sunglasses",
+        "Her trainers"
+      ],
+      "answer": "Her old hoodie",
+      "explanation": "Na wymianie ubrań Maja wymieniła swoją starą bluzę z kapturem ('her old hoodie') na kurtkę."
+    },
+    {
+      "type": "choice",
+      "question": "Where was the technology book fair?",
+      "options": [
+        "In a shopping centre",
+        "At a private school",
+        "In a museum"
+      ],
+      "answer": "At a private school",
+      "explanation": "W drugim akapicie czytamy: 'they visited a technology book fair at a private school'."
+    },
+    {
+      "type": "choice",
+      "question": "Where did Maja find the smartwatch?",
+      "options": [
+        "In a bookcase",
+        "Behind a wardrobe",
+        "Under a bench"
+      ],
+      "answer": "Under a bench",
+      "explanation": "Maja znalazła smartwatch pod ławką ('under a bench next to a big tree')."
+    },
+    {
+      "type": "choice",
+      "question": "What did Maja do in the evening on Sunday?",
+      "options": [
+        "She went to a theatre workshop.",
+        "She revised for a test and wrote an essay.",
+        "She went on a school trip."
+      ],
+      "answer": "She revised for a test and wrote an essay.",
+      "explanation": "Wieczorem Maja została w domu, powtarzała do testu, zrobiła obowiązki domowe i napisała wypracowanie."
+    },
+    {
+      "type": "choice",
+      "question": "Maja ___ her old hoodie for a cool jacket.",
+      "options": [
+        "swapped",
+        "cleaned",
+        "planted"
+      ],
+      "answer": "swapped",
+      "explanation": "Czasownik 'swap' (wymieniać się) w czasie Past Simple podwaja ostatnią literę: 'swapped'."
+    },
+    {
+      "type": "choice",
+      "question": "Maja ___ her tablet to a portable speaker.",
+      "options": [
+        "connected",
+        "repaired",
+        "varied"
+      ],
+      "answer": "connected",
+      "explanation": "Podłączyć urządzenie to 'connect' (w czasie przeszłym: 'connected')."
+    },
+    {
+      "type": "choice",
+      "question": "They walked around the park and ___ clues.",
+      "options": [
+        "looked for",
+        "logged out",
+        "gave up"
+      ],
+      "answer": "looked for",
+      "explanation": "Szukać wskazówek to 'look for clues' (w czasie przeszłym: 'looked for clues')."
+    },
+    {
+      "type": "choice",
+      "question": "Maja ___ a new charger at the shopping centre.",
+      "options": [
+        "buyed",
+        "bought",
+        "caught"
+      ],
+      "answer": "bought",
+      "explanation": "Czasownik 'buy' jest nieregularny – jego forma w czasie Past Simple to 'bought'."
+    },
+    {
+      "type": "choice",
+      "question": "Before bed, she ___ and uploaded her photos.",
+      "options": [
+        "logged in",
+        "missed school",
+        "failed a test"
+      ],
+      "answer": "logged in",
+      "explanation": "Zalogować się to 'log in' (w czasie przeszłym: 'logged in')."
+    },
+    {
+      "type": "choice",
+      "question": "In the evening she stayed at home and ___ for a test.",
+      "options": [
+        "revised",
+        "streamed",
+        "rode"
+      ],
+      "answer": "revised",
+      "explanation": "Powtarzać materiał przed testem to 'revise for a test' ('revised' w Past Simple)."
+    },
+    {
+      "type": "choice",
+      "question": "She streamed an ___ before going to bed.",
+      "options": [
+        "esports tournament",
+        "family meal",
+        "yoga class"
+      ],
+      "answer": "esports tournament",
+      "explanation": "Przed snem Maja oglądała transmisję turnieju e-sportowego ('streamed an esports tournament')."
+    },
+    {
+      "type": "choice",
+      "question": "You put this small device into a computer to save and carry files. What is it?",
+      "options": [
+        "a memory stick",
+        "a touchpad",
+        "a helmet"
+      ],
+      "answer": "a memory stick",
+      "explanation": "Przenośna pamięć (pendrive) to 'a memory stick'."
+    },
+    {
+      "type": "choice",
+      "question": "You wear these on your ears to listen to music without any cables. What are they?",
+      "options": [
+        "sunglasses",
+        "wireless headphones",
+        "virtual keyboards"
+      ],
+      "answer": "wireless headphones",
+      "explanation": "Słuchawki bezprzewodowe to 'wireless headphones'."
+    },
+    {
+      "type": "choice",
+      "question": "This machine makes real 3D objects from plastic. What is it?",
+      "options": [
+        "a 3D printer",
+        "a charger",
+        "a games console"
+      ],
+      "answer": "a 3D printer",
+      "explanation": "Drukarka 3D to 'a 3D printer'."
+    },
+    {
+      "type": "choice",
+      "question": "You use this to give power to your phone or tablet battery. What is it?",
+      "options": [
+        "a screen",
+        "a charger",
+        "a sketchbook"
+      ],
+      "answer": "a charger",
+      "explanation": "Ładowarka to 'a charger'."
+    },
+    {
+      "type": "choice",
+      "question": "This is a game where you walk around and look for hidden clues. What is it?",
+      "options": [
+        "a treasure hunt",
+        "a clothes swap",
+        "a book fair"
+      ],
+      "answer": "a treasure hunt",
+      "explanation": "Poszukiwanie skarbów ze wskazówkami to 'a treasure hunt'."
+    },
+    {
+      "type": "input",
+      "question": "On Saturday Maja ___ the underground to the city centre.",
+      "hint": "c_____ (złapała – czas przeszły od catch)",
+      "answer": "caught",
+      "explanation": "Forma Past Simple od nieregularnego czasownika 'catch' to 'caught'."
+    },
+    {
+      "type": "input",
+      "question": "Maja downloaded a file onto her memory ___.",
+      "hint": "s____ (pendrive / przenośna pamięć)",
+      "answer": "stick",
+      "explanation": "Przenośna pamięć to po angielsku 'memory stick'."
+    },
+    {
+      "type": "input",
+      "question": "They walked around the park and looked for ___.",
+      "hint": "c____ (wskazówek)",
+      "answer": "clues",
+      "explanation": "Wskazówki po angielsku to 'clues'."
+    },
+    {
+      "type": "input",
+      "question": "She wrote an ___ on her laptop.",
+      "hint": "e____ (wypracowanie)",
+      "answer": "essay",
+      "explanation": "Wypracowanie to po angielsku 'essay'."
+    },
+    {
+      "type": "input",
+      "question": "Before bed, Maja ___ her photos.",
+      "hint": "u_______ (przesłała / załadowała)",
+      "answer": "uploaded",
+      "explanation": "Przesłać plik do internetu to 'upload' (w czasie Past Simple: 'uploaded')."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W sobotę rano Maja złapała metro.",
+      "words": [
+        "On",
+        "Saturday",
+        "morning",
+        "Maja",
+        "caught",
+        "the",
+        "underground."
+      ],
+      "answer": "On Saturday morning Maja caught the underground.",
+      "explanation": "Poprawny szyk zdania: On Saturday morning (okolicznik czasu) + Maja (podmiot) + caught (czasownik) + the underground (dopełnienie)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Po południu odwiedziły targi książki.",
+      "words": [
+        "In",
+        "the",
+        "afternoon",
+        "they",
+        "visited",
+        "a",
+        "book",
+        "fair."
+      ],
+      "answer": "In the afternoon they visited a book fair.",
+      "explanation": "Poprawna kolejność wyrazów: In the afternoon they visited a book fair."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zdecydowały się wybrać na poszukiwanie skarbów.",
+      "words": [
+        "They",
+        "decided",
+        "to",
+        "go",
+        "on",
+        "a",
+        "treasure",
+        "hunt."
+      ],
+      "answer": "They decided to go on a treasure hunt.",
+      "explanation": "Po czasowniku 'decide' używamy bezokolicznika z 'to': 'decided to go on a treasure hunt'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Maja kupiła nową ładowarkę w centrum handlowym.",
+      "words": [
+        "Maja",
+        "bought",
+        "a",
+        "new",
+        "charger",
+        "at",
+        "the",
+        "shopping",
+        "centre."
+      ],
+      "answer": "Maja bought a new charger at the shopping centre.",
+      "explanation": "Poprawny szyk zdania: Maja bought a new charger at the shopping centre."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Przed snem zalogowała się i przesłała swoje zdjęcia.",
+      "words": [
+        "Before",
+        "bed",
+        "she",
+        "logged",
+        "in",
+        "and",
+        "uploaded",
+        "her",
+        "photos."
+      ],
+      "answer": "Before bed she logged in and uploaded her photos.",
+      "explanation": "Oba czasowniki są w czasie Past Simple: 'logged in' oraz 'uploaded'."
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "title": "Czasowniki Nieregularne – Past Simple (19 słówek z podręcznika)",
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Rodzina -ought / -aught): Znaczenie po polsku: „kupić”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „kupić”.",
+      "options": [
+        "buy",
+        "catch",
+        "give",
+        "eat"
+      ],
+      "answer": "buy",
+      "explanation": "Brawo! „kupić” to „buy”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Rodzina -ought / -aught): buy (kupić) → wybierz formę Past Simple:",
+      "hint": "wymowa: /bɔːt/ (rymuje się z caught)",
+      "options": [
+        "baught",
+        "brought",
+        "bought",
+        "buyed"
+      ],
+      "answer": "bought",
+      "explanation": "buy → bought (wymowa: /bɔːt/ (rymuje się z caught)). Przykład: „We bought a new board game yesterday.” (Wczoraj kupiliśmy nową grę planszową.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Rodzina -ought / -aught): Znaczenie po polsku: „złapać (np. autobus)”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „złapać (np. autobus)”.",
+      "options": [
+        "drink",
+        "ride",
+        "have",
+        "catch"
+      ],
+      "answer": "catch",
+      "explanation": "Brawo! „złapać (np. autobus)” to „catch”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Rodzina -ought / -aught): catch (złapać (np. autobus)) → wybierz formę Past Simple:",
+      "hint": "wymowa: /kɔːt/ (rymuje się z bought)",
+      "options": [
+        "taught",
+        "caught",
+        "catched",
+        "cought"
+      ],
+      "answer": "caught",
+      "explanation": "catch → caught (wymowa: /kɔːt/ (rymuje się z bought)). Przykład: „She caught the bus to the city centre.” (Złapała autobus do centrum miasta.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „przyjść, przyjechać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „przyjść, przyjechać”.",
+      "options": [
+        "eat",
+        "do",
+        "come",
+        "win"
+      ],
+      "answer": "come",
+      "explanation": "Brawo! „przyjść, przyjechać” to „come”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): come (przyjść, przyjechać) → wybierz formę Past Simple:",
+      "hint": "o zmienia się w a (come → came)",
+      "options": [
+        "came",
+        "comed",
+        "come",
+        "cam"
+      ],
+      "answer": "came",
+      "explanation": "come → came (o zmienia się w a (come → came)). Przykład: „Alisha came to school by bike.” (Alisha przyjechała do szkoły rowerem.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „zostać, stać się”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „zostać, stać się”.",
+      "options": [
+        "come",
+        "become",
+        "get",
+        "have"
+      ],
+      "answer": "become",
+      "explanation": "Brawo! „zostać, stać się” to „become”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): become (zostać, stać się) → wybierz formę Past Simple:",
+      "hint": "ten sam wzór co come → came",
+      "options": [
+        "becomed",
+        "become",
+        "becam",
+        "became"
+      ],
+      "answer": "became",
+      "explanation": "become → became (ten sam wzór co come → came). Przykład: „He became a famous photographer.” (Został sławnym fotografem.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „pić”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „pić”.",
+      "options": [
+        "drink",
+        "see",
+        "do",
+        "give"
+      ],
+      "answer": "drink",
+      "explanation": "Brawo! „pić” to „drink”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): drink (pić) → wybierz formę Past Simple:",
+      "hint": "i zmienia się w a (drink → drank)",
+      "options": [
+        "drunk",
+        "dronk",
+        "drank",
+        "drinked"
+      ],
+      "answer": "drank",
+      "explanation": "drink → drank (i zmienia się w a (drink → drank)). Przykład: „I drank orange juice for breakfast.” (Wypiłem sok pomarańczowy na śniadanie.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „biec”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „biec”.",
+      "options": [
+        "be",
+        "come",
+        "ride",
+        "run"
+      ],
+      "answer": "run",
+      "explanation": "Brawo! „biec” to „run”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): run (biec) → wybierz formę Past Simple:",
+      "hint": "u zmienia się w a (run → ran)",
+      "options": [
+        "ron",
+        "ran",
+        "runned",
+        "run"
+      ],
+      "answer": "ran",
+      "explanation": "run → ran (u zmienia się w a (run → ran)). Przykład: „They ran fast to catch the train.” (Biegli szybko, żeby zdążyć na pociąg.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „dać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „dać”.",
+      "options": [
+        "run",
+        "eat",
+        "give",
+        "buy"
+      ],
+      "answer": "give",
+      "explanation": "Brawo! „dać” to „give”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): give (dać) → wybierz formę Past Simple:",
+      "hint": "i zmienia się w a (give → gave)",
+      "options": [
+        "gave",
+        "gived",
+        "given",
+        "gove"
+      ],
+      "answer": "gave",
+      "explanation": "give → gave (i zmienia się w a (give → gave)). Przykład: „My aunt gave me a cool T-shirt.” (Moja ciocia dała mi fajną koszulkę.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „wygrać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „wygrać”.",
+      "options": [
+        "have",
+        "win",
+        "become",
+        "ride"
+      ],
+      "answer": "win",
+      "explanation": "Brawo! „wygrać” to „win”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): win (wygrać) → wybierz formę Past Simple:",
+      "hint": "i zmienia się w o (wymowa jak \"one\")",
+      "options": [
+        "winned",
+        "wan",
+        "win",
+        "won"
+      ],
+      "answer": "won",
+      "explanation": "win → won (i zmienia się w o (wymowa jak \"one\")). Przykład: „They won a singing competition last week.” (W zeszłym tygodniu wygrali konkurs śpiewu.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „pisać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „pisać”.",
+      "options": [
+        "write",
+        "give",
+        "eat",
+        "do"
+      ],
+      "answer": "write",
+      "explanation": "Brawo! „pisać” to „write”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): write (pisać) → wybierz formę Past Simple:",
+      "hint": "i zmienia się w o (write → wrote)",
+      "options": [
+        "written",
+        "wrate",
+        "wrote",
+        "writed"
+      ],
+      "answer": "wrote",
+      "explanation": "write → wrote (i zmienia się w o (write → wrote)). Przykład: „Julia wrote a blog post about her weekend.” (Julia napisała wpis na blogu o swoim weekendzie.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „jeździć (np. na rowerze)”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „jeździć (np. na rowerze)”.",
+      "options": [
+        "get",
+        "have",
+        "come",
+        "ride"
+      ],
+      "answer": "ride",
+      "explanation": "Brawo! „jeździć (np. na rowerze)” to „ride”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): ride (jeździć (np. na rowerze)) → wybierz formę Past Simple:",
+      "hint": "i zmienia się w o (rymuje się z wrote)",
+      "options": [
+        "rade",
+        "rode",
+        "rided",
+        "ridden"
+      ],
+      "answer": "rode",
+      "explanation": "ride → rode (i zmienia się w o (rymuje się z wrote)). Przykład: „I rode my bike to school today.” (Pojechałem dziś do szkoły rowerem.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -a- / -o-): Znaczenie po polsku: „dostać, dotrzeć”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „dostać, dotrzeć”.",
+      "options": [
+        "do",
+        "run",
+        "get",
+        "see"
+      ],
+      "answer": "get",
+      "explanation": "Brawo! „dostać, dotrzeć” to „get”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -a- / -o-): get (dostać, dotrzeć) → wybierz formę Past Simple:",
+      "hint": "e zmienia się w o (get → got)",
+      "options": [
+        "got",
+        "getted",
+        "gat",
+        "gotten"
+      ],
+      "answer": "got",
+      "explanation": "get → got (e zmienia się w o (get → got)). Przykład: „We got around London on foot.” (Zwiedzaliśmy Londyn pieszo.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -e- / inne): Znaczenie po polsku: „spotkać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „spotkać”.",
+      "options": [
+        "write",
+        "meet",
+        "be",
+        "come"
+      ],
+      "answer": "meet",
+      "explanation": "Brawo! „spotkać” to „meet”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -e- / inne): meet (spotkać) → wybierz formę Past Simple:",
+      "hint": "podwójne ee skraca się w jedno e",
+      "options": [
+        "meeted",
+        "meet",
+        "mat",
+        "met"
+      ],
+      "answer": "met",
+      "explanation": "meet → met (podwójne ee skraca się w jedno e). Przykład: „I met my friends last Sunday.” (Spotkałem się z przyjaciółmi w zeszłą niedzielę.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -e- / inne): Znaczenie po polsku: „jeść”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „jeść”.",
+      "options": [
+        "eat",
+        "buy",
+        "run",
+        "meet"
+      ],
+      "answer": "eat",
+      "explanation": "Brawo! „jeść” to „eat”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -e- / inne): eat (jeść) → wybierz formę Past Simple:",
+      "hint": "przestawienie liter: eat → ate",
+      "options": [
+        "eaten",
+        "et",
+        "ate",
+        "eated"
+      ],
+      "answer": "ate",
+      "explanation": "eat → ate (przestawienie liter: eat → ate). Przykład: „We ate pizza after the theatre workshop.” (Zjedliśmy pizzę po warsztatach teatralnych.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -e- / inne): Znaczenie po polsku: „widzieć”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „widzieć”.",
+      "options": [
+        "become",
+        "write",
+        "have",
+        "see"
+      ],
+      "answer": "see",
+      "explanation": "Brawo! „widzieć” to „see”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -e- / inne): see (widzieć) → wybierz formę Past Simple:",
+      "hint": "wymowa: /sɔː/",
+      "options": [
+        "sew",
+        "saw",
+        "seed",
+        "seen"
+      ],
+      "answer": "saw",
+      "explanation": "see → saw (wymowa: /sɔː/). Przykład: „I saw a great film last weekend.” (Obejrzałem świetny film w zeszły weekend.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -e- / inne): Znaczenie po polsku: „robić, tworzyć”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „robić, tworzyć”.",
+      "options": [
+        "meet",
+        "do",
+        "make",
+        "give"
+      ],
+      "answer": "make",
+      "explanation": "Brawo! „robić, tworzyć” to „make”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -e- / inne): make (robić, tworzyć) → wybierz formę Past Simple:",
+      "hint": "k zmienia się w d (make → made)",
+      "options": [
+        "made",
+        "maked",
+        "make",
+        "mad"
+      ],
+      "answer": "made",
+      "explanation": "make → made (k zmienia się w d (make → made)). Przykład: „Dad made a chocolate cake for my birthday.” (Tata zrobił ciasto czekoladowe na moje urodziny.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Zmiana na -e- / inne): Znaczenie po polsku: „mieć”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „mieć”.",
+      "options": [
+        "come",
+        "have",
+        "ride",
+        "make"
+      ],
+      "answer": "have",
+      "explanation": "Brawo! „mieć” to „have”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Zmiana na -e- / inne): have (mieć) → wybierz formę Past Simple:",
+      "hint": "ve zmienia się w d (have → had)",
+      "options": [
+        "haved",
+        "has",
+        "hav",
+        "had"
+      ],
+      "answer": "had",
+      "explanation": "have → had (ve zmienia się w d (have → had)). Przykład: „They had a family meal last Sunday.” (W zeszłą niedzielę zjedli rodzinny posiłek.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Całkowicie inne słowo): Znaczenie po polsku: „być”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „być”.",
+      "options": [
+        "be",
+        "eat",
+        "do",
+        "run"
+      ],
+      "answer": "be",
+      "explanation": "Brawo! „być” to „be”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Całkowicie inne słowo): be (być) → wybierz formę Past Simple:",
+      "hint": "l. poj. was, l. mn. were",
+      "options": [
+        "is / are",
+        "been",
+        "was / were",
+        "beed"
+      ],
+      "answer": "was / were",
+      "explanation": "be → was / were (l. poj. was, l. mn. were). Przykład: „I was born in 2013. We were excited!” (Urodziłem się w 2013 roku. Byliśmy podekscytowani!)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Całkowicie inne słowo): Znaczenie po polsku: „iść, jechać”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „iść, jechać”.",
+      "options": [
+        "have",
+        "come",
+        "write",
+        "go"
+      ],
+      "answer": "go",
+      "explanation": "Brawo! „iść, jechać” to „go”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Całkowicie inne słowo): go (iść, jechać) → wybierz formę Past Simple:",
+      "hint": "całkowita zmiana słowa: go → went",
+      "options": [
+        "want",
+        "went",
+        "goed",
+        "gone"
+      ],
+      "answer": "went",
+      "explanation": "go → went (całkowita zmiana słowa: go → went). Przykład: „I went to the clothes swap last weekend.” (W zeszły weekend poszedłem na wymianę ubrań.)"
+    },
+    {
+      "type": "choice",
+      "question": "Krok 1/2 (Całkowicie inne słowo): Znaczenie po polsku: „robić”. Wybierz formę podstawową:",
+      "hint": "Szukasz bezokolicznika oznaczającego „robić”.",
+      "options": [
+        "run",
+        "meet",
+        "do",
+        "buy"
+      ],
+      "answer": "do",
+      "explanation": "Brawo! „robić” to „do”."
+    },
+    {
+      "type": "choice",
+      "question": "Krok 2/2 (Całkowicie inne słowo): do (robić) → wybierz formę Past Simple:",
+      "hint": "do → did (tak jak operator w pytaniach)",
+      "options": [
+        "did",
+        "doed",
+        "done",
+        "does"
+      ],
+      "answer": "did",
+      "explanation": "do → did (do → did (tak jak operator w pytaniach)). Przykład: „She did her homework yesterday evening.” (Odrobiła pracę domową wczoraj wieczorem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'buy' (kupić): ___",
+      "answer": "bought",
+      "explanation": "Poprawna forma to: bought (wymowa: /bɔːt/ (rymuje się z caught)). Przykład: „We bought a new board game yesterday.” (Wczoraj kupiliśmy nową grę planszową.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'catch' (złapać (np. autobus)): ___",
+      "answer": "caught",
+      "explanation": "Poprawna forma to: caught (wymowa: /kɔːt/ (rymuje się z bought)). Przykład: „She caught the bus to the city centre.” (Złapała autobus do centrum miasta.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'come' (przyjść, przyjechać): ___",
+      "answer": "came",
+      "explanation": "Poprawna forma to: came (o zmienia się w a (come → came)). Przykład: „Alisha came to school by bike.” (Alisha przyjechała do szkoły rowerem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'become' (zostać, stać się): ___",
+      "answer": "became",
+      "explanation": "Poprawna forma to: became (ten sam wzór co come → came). Przykład: „He became a famous photographer.” (Został sławnym fotografem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'drink' (pić): ___",
+      "answer": "drank",
+      "explanation": "Poprawna forma to: drank (i zmienia się w a (drink → drank)). Przykład: „I drank orange juice for breakfast.” (Wypiłem sok pomarańczowy na śniadanie.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'run' (biec): ___",
+      "answer": "ran",
+      "explanation": "Poprawna forma to: ran (u zmienia się w a (run → ran)). Przykład: „They ran fast to catch the train.” (Biegli szybko, żeby zdążyć na pociąg.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'give' (dać): ___",
+      "answer": "gave",
+      "explanation": "Poprawna forma to: gave (i zmienia się w a (give → gave)). Przykład: „My aunt gave me a cool T-shirt.” (Moja ciocia dała mi fajną koszulkę.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'win' (wygrać): ___",
+      "answer": "won",
+      "explanation": "Poprawna forma to: won (i zmienia się w o (wymowa jak \"one\")). Przykład: „They won a singing competition last week.” (W zeszłym tygodniu wygrali konkurs śpiewu.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'write' (pisać): ___",
+      "answer": "wrote",
+      "explanation": "Poprawna forma to: wrote (i zmienia się w o (write → wrote)). Przykład: „Julia wrote a blog post about her weekend.” (Julia napisała wpis na blogu o swoim weekendzie.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'ride' (jeździć (np. na rowerze)): ___",
+      "answer": "rode",
+      "explanation": "Poprawna forma to: rode (i zmienia się w o (rymuje się z wrote)). Przykład: „I rode my bike to school today.” (Pojechałem dziś do szkoły rowerem.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'get' (dostać, dotrzeć): ___",
+      "answer": "got",
+      "explanation": "Poprawna forma to: got (e zmienia się w o (get → got)). Przykład: „We got around London on foot.” (Zwiedzaliśmy Londyn pieszo.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'meet' (spotkać): ___",
+      "answer": "met",
+      "explanation": "Poprawna forma to: met (podwójne ee skraca się w jedno e). Przykład: „I met my friends last Sunday.” (Spotkałem się z przyjaciółmi w zeszłą niedzielę.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'eat' (jeść): ___",
+      "answer": "ate",
+      "explanation": "Poprawna forma to: ate (przestawienie liter: eat → ate). Przykład: „We ate pizza after the theatre workshop.” (Zjedliśmy pizzę po warsztatach teatralnych.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'see' (widzieć): ___",
+      "answer": "saw",
+      "explanation": "Poprawna forma to: saw (wymowa: /sɔː/). Przykład: „I saw a great film last weekend.” (Obejrzałem świetny film w zeszły weekend.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'make' (robić, tworzyć): ___",
+      "answer": "made",
+      "explanation": "Poprawna forma to: made (k zmienia się w d (make → made)). Przykład: „Dad made a chocolate cake for my birthday.” (Tata zrobił ciasto czekoladowe na moje urodziny.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'have' (mieć): ___",
+      "answer": "had",
+      "explanation": "Poprawna forma to: had (ve zmienia się w d (have → had)). Przykład: „They had a family meal last Sunday.” (W zeszłą niedzielę zjedli rodzinny posiłek.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'be' (być): ___",
+      "answer": "was / were",
+      "explanation": "Poprawna forma to: was / were (l. poj. was, l. mn. were). Przykład: „I was born in 2013. We were excited!” (Urodziłem się w 2013 roku. Byliśmy podekscytowani!)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'go' (iść, jechać): ___",
+      "answer": "went",
+      "explanation": "Poprawna forma to: went (całkowita zmiana słowa: go → went). Przykład: „I went to the clothes swap last weekend.” (W zeszły weekend poszedłem na wymianę ubrań.)"
+    },
+    {
+      "type": "input",
+      "question": "Wpisz formę Past Simple czasownika 'do' (robić): ___",
+      "answer": "did",
+      "explanation": "Poprawna forma to: did (do → did (tak jak operator w pytaniach)). Przykład: „She did her homework yesterday evening.” (Odrobiła pracę domową wczoraj wieczorem.)"
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wczoraj kupiliśmy nową grę planszową.",
+      "words": [
+        "We",
+        "bought",
+        "a",
+        "new",
+        "board",
+        "game",
+        "yesterday.",
+        "buy"
+      ],
+      "answer": "We bought a new board game yesterday.",
+      "explanation": "Czasownik nieregularny: buy → bought (wymowa: /bɔːt/ (rymuje się z caught))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Złapała autobus do centrum miasta.",
+      "words": [
+        "She",
+        "caught",
+        "the",
+        "bus",
+        "to",
+        "the",
+        "city",
+        "centre.",
+        "catch"
+      ],
+      "answer": "She caught the bus to the city centre.",
+      "explanation": "Czasownik nieregularny: catch → caught (wymowa: /kɔːt/ (rymuje się z bought))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Alisha przyjechała do szkoły rowerem.",
+      "words": [
+        "Alisha",
+        "came",
+        "to",
+        "school",
+        "by",
+        "bike.",
+        "come"
+      ],
+      "answer": "Alisha came to school by bike.",
+      "explanation": "Czasownik nieregularny: come → came (o zmienia się w a (come → came))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wypiłem sok pomarańczowy na śniadanie.",
+      "words": [
+        "I",
+        "drank",
+        "orange",
+        "juice",
+        "for",
+        "breakfast.",
+        "drink"
+      ],
+      "answer": "I drank orange juice for breakfast.",
+      "explanation": "Czasownik nieregularny: drink → drank (i zmienia się w a (drink → drank))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Moja ciocia dała mi fajną koszulkę.",
+      "words": [
+        "My",
+        "aunt",
+        "gave",
+        "me",
+        "a",
+        "cool",
+        "T-shirt.",
+        "give"
+      ],
+      "answer": "My aunt gave me a cool T-shirt.",
+      "explanation": "Czasownik nieregularny: give → gave (i zmienia się w a (give → gave))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W zeszłym tygodniu wygrali konkurs śpiewu.",
+      "words": [
+        "They",
+        "won",
+        "a",
+        "singing",
+        "competition",
+        "last",
+        "week.",
+        "win"
+      ],
+      "answer": "They won a singing competition last week.",
+      "explanation": "Czasownik nieregularny: win → won (i zmienia się w o (wymowa jak \"one\"))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Julia napisała wpis na blogu o swoim weekendzie.",
+      "words": [
+        "Julia",
+        "wrote",
+        "a",
+        "blog",
+        "post",
+        "about",
+        "her",
+        "weekend.",
+        "write"
+      ],
+      "answer": "Julia wrote a blog post about her weekend.",
+      "explanation": "Czasownik nieregularny: write → wrote (i zmienia się w o (write → wrote))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pojechałem dziś do szkoły rowerem.",
+      "words": [
+        "I",
+        "rode",
+        "my",
+        "bike",
+        "to",
+        "school",
+        "today.",
+        "ride"
+      ],
+      "answer": "I rode my bike to school today.",
+      "explanation": "Czasownik nieregularny: ride → rode (i zmienia się w o (rymuje się z wrote))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Spotkałem się z przyjaciółmi w zeszłą niedzielę.",
+      "words": [
+        "I",
+        "met",
+        "my",
+        "friends",
+        "last",
+        "Sunday.",
+        "meet"
+      ],
+      "answer": "I met my friends last Sunday.",
+      "explanation": "Czasownik nieregularny: meet → met (podwójne ee skraca się w jedno e)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zjedliśmy pizzę po warsztatach teatralnych.",
+      "words": [
+        "We",
+        "ate",
+        "pizza",
+        "after",
+        "the",
+        "theatre",
+        "workshop.",
+        "eat"
+      ],
+      "answer": "We ate pizza after the theatre workshop.",
+      "explanation": "Czasownik nieregularny: eat → ate (przestawienie liter: eat → ate)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Tata zrobił ciasto czekoladowe na moje urodziny.",
+      "words": [
+        "Dad",
+        "made",
+        "a",
+        "chocolate",
+        "cake",
+        "for",
+        "my",
+        "birthday.",
+        "make"
+      ],
+      "answer": "Dad made a chocolate cake for my birthday.",
+      "explanation": "Czasownik nieregularny: make → made (k zmienia się w d (make → made))."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W zeszły weekend poszedłem na wymianę ubrań.",
+      "words": [
+        "I",
+        "went",
+        "to",
+        "the",
+        "clothes",
+        "swap",
+        "last",
+        "weekend.",
+        "go"
+      ],
+      "answer": "I went to the clothes swap last weekend.",
+      "explanation": "Czasownik nieregularny: go → went (całkowita zmiana słowa: go → went)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Odrobiła pracę domową wczoraj wieczorem.",
+      "words": [
+        "She",
+        "did",
+        "her",
+        "homework",
+        "yesterday",
+        "evening.",
+        "do"
+      ],
+      "answer": "She did her homework yesterday evening.",
+      "explanation": "Czasownik nieregularny: do → did (do → did (tak jak operator w pytaniach))."
+    }
+  ]
+}
