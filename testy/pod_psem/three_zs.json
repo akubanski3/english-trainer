@@ -1,0 +1,305 @@
+{
+  "title": "The Three Z's",
+  "story": [
+    "The boy's name was Zbyszek. He had two friends at his school in Warsaw, and the three of them became [famous|sławni] in the class as “the Three Z's”, because all their names began with the [letter|litera] Z.",
+    "Zdzislaw was [round|okrągły], strong and always laughing. He was sixteen and had been smiling since the day he was born. He read more than anybody, and he knew so many [quotations|cytaty] from famous writers that he could use them for everything. He also liked to say, “That [reminds me of|przypomina mi] a story...” and then [tell a joke|opowiedzieć dowcip]. He could sleep through a [thunderstorm|burza z piorunami]. Only two things could [wake him|go obudzić]: a [tickle|łaskotanie] on the [sole of his foot|podeszwa stopy], or the [smell|zapach] of breakfast. His father had been a [playwright|dramatopisarz] and was dead. He lived with his mother, who worked hard, and he made her laugh every day. When there was no money for dinner, she [pretended|udawała] she was not hungry, and he pretended he had eaten at a friend's house. [Each|Każde z nich] loved the other too much to say the [truth|prawda].",
+    "Zenobi was the son of a [railway conductor|konduktor kolejowy]. His home was like a little [railway station|stacja kolejowa], with his mother as the [stationmaster|zawiadowca stacji], so everybody there talked in train [timetables|rozkłady jazdy]. At breakfast his father said, “Krakow. Seven-thirty,” and Zenobi said, “[Return|Powrót]?” and his father said, “Sunday.” Zenobi was the best in [mathematics|matematyka], and he had a magic [gift|dar, talent]: he could [copy|naśladować] any [sound|dźwięk]. He could [roar|ryczeć] like a car, [hiss|syczeć] like a [steam pipe|rura parowa], [howl|wyć] like a ship's [horn|syrena], [bark|szczekać], [meow|miauczeć], and [grunt|chrząkać] like a pig. At the zoo he [drove the animals half mad|doprowadzał zwierzęta niemal do szału].",
+    "Zbyszek was the [poorest|najbiedniejszy]. His mother was dead. His father was a [shoemaker|szewc] who lived in a [damp|wilgotny] little room by the river on the other side of Warsaw. Zbyszek studied at night to the sound of his father's [hammer|młotek]. He spoke slowly and very little. He thought about each word as if it were a [nut|orzech] to [crack|rozłupać]. If you asked him a question on Monday, he might answer on Tuesday. His friends [joked|żartowali] that if his house [caught fire|zapalił się] on Monday, he would go to the [fire station|remiza strażacka] on Tuesday and say quietly, “Fire.”",
+    "Zbyszek had not been friends with the other two at first. Then one day a big, strong boy in the class [made fun of him|naśmiewał się z niego] for no reason and [punched him|uderzył go pięścią]. Zdzislaw and Zenobi each [grabbed|chwycili] one of the [bully's|łobuz, dręczyciel] arms. “[Calm down|Uspokój się],” said Zdzislaw, smiling. “You are strong like a [bull|byk] and he is [thin|chudy]. You [owe him an apology|jesteś mu winien przeprosiny].” The whole class [agreed|zgodziła się], and the bully, [helpless|bezradny], had to [bow his head|schylić głowę] and say sorry.",
+    "The next day Zbyszek walked home with the two friends in [silence|milczenie]. [At last|W końcu] he said one word: “Thank you.” After that he was always with them. Slowly, being [among|wśród] friends, he learned to talk more. One day Zenobi came running to Zdzislaw. “Zbyszek was singing!” he [whispered|szepnął]. “He was sitting by the river, looking at the water, and singing!” And the Three Z's became a true [friendship|przyjaźń]."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why were the boys called “the Three Z's”?",
+      "options": [
+        "All their names began with the letter Z.",
+        "They were always sleeping.",
+        "They lived in the same street."
+      ],
+      "answer": "All their names began with the letter Z.",
+      "explanation": "Imiona wszystkich trzech chłopców zaczynały się na literę Z."
+    },
+    {
+      "type": "choice",
+      "question": "Which two things could wake Zdzislaw?",
+      "options": [
+        "A thunderstorm and an alarm clock",
+        "A tickle on his foot and the smell of breakfast",
+        "A joke and a quotation"
+      ],
+      "answer": "A tickle on his foot and the smell of breakfast",
+      "explanation": "Zdzisława mogły obudzić tylko łaskotki w podeszwę stopy lub zapach śniadania."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw's mother do when there was no money for dinner?",
+      "options": [
+        "She pretended she was not hungry.",
+        "She asked a neighbour for food.",
+        "She told him the truth."
+      ],
+      "answer": "She pretended she was not hungry.",
+      "explanation": "Mama udawała, że nie jest głodna („she pretended she was not hungry”)."
+    },
+    {
+      "type": "choice",
+      "question": "What was Zenobi's magic gift?",
+      "options": [
+        "He could copy any sound.",
+        "He could remember any quotation.",
+        "He could repair any shoe."
+      ],
+      "answer": "He could copy any sound.",
+      "explanation": "Zenobi potrafił naśladować każdy dźwięk."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zbyszek's father do?",
+      "options": [
+        "He was a railway conductor.",
+        "He was a playwright.",
+        "He was a shoemaker."
+      ],
+      "answer": "He was a shoemaker.",
+      "explanation": "Ojciec Zbyszka był szewcem („shoemaker”)."
+    },
+    {
+      "type": "choice",
+      "question": "What did the bully have to do in the end?",
+      "options": [
+        "Leave the school",
+        "Say sorry",
+        "Buy Zbyszek breakfast"
+      ],
+      "answer": "Say sorry",
+      "explanation": "Łobuz musiał schylić głowę i przeprosić."
+    },
+    {
+      "type": "choice",
+      "question": "Which sentence about Zbyszek is TRUE?",
+      "options": [
+        "He talked a lot from the very beginning.",
+        "He spoke slowly and very little.",
+        "He was the funniest boy in the class."
+      ],
+      "answer": "He spoke slowly and very little.",
+      "explanation": "Zbyszek mówił powoli i bardzo mało."
+    },
+    {
+      "type": "choice",
+      "question": "Zdzislaw ___ smiling since the day he was born.",
+      "options": [
+        "had been",
+        "has being",
+        "was been"
+      ],
+      "answer": "had been",
+      "explanation": "„Had been smiling” to czas Past Perfect Continuous: czynność trwająca od pewnego momentu w przeszłości."
+    },
+    {
+      "type": "choice",
+      "question": "He made his mother ___ every day.",
+      "options": [
+        "laugh",
+        "to laugh",
+        "laughing"
+      ],
+      "answer": "laugh",
+      "explanation": "Po konstrukcji „make someone” używamy czasownika bez „to”: „made her laugh”."
+    },
+    {
+      "type": "choice",
+      "question": "Zenobi was the best ___ mathematics.",
+      "options": [
+        "in",
+        "on",
+        "of"
+      ],
+      "answer": "in",
+      "explanation": "Mówimy „the best in mathematics”."
+    },
+    {
+      "type": "choice",
+      "question": "The big boy made fun ___ Zbyszek.",
+      "options": [
+        "of",
+        "from",
+        "with"
+      ],
+      "answer": "of",
+      "explanation": "„Make fun of someone” znaczy „naśmiewać się z kogoś”."
+    },
+    {
+      "type": "choice",
+      "question": "If you asked him a question on Monday, he ___ answer on Tuesday.",
+      "options": [
+        "might",
+        "must",
+        "should"
+      ],
+      "answer": "might",
+      "explanation": "„Might” wyraża możliwość: „mógł odpowiedzieć”."
+    },
+    {
+      "type": "choice",
+      "question": "This person writes plays for the theatre. Who is it?",
+      "options": [
+        "a playwright",
+        "a conductor",
+        "a stationmaster"
+      ],
+      "answer": "a playwright",
+      "explanation": "Dramatopisarz to „playwright”."
+    },
+    {
+      "type": "choice",
+      "question": "This person makes and repairs shoes. Who is it?",
+      "options": [
+        "a shoemaker",
+        "a bully",
+        "a writer"
+      ],
+      "answer": "a shoemaker",
+      "explanation": "Szewc to „shoemaker”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who hurts or frightens weaker people. Who is it?",
+      "options": [
+        "a bully",
+        "a friend",
+        "a conductor"
+      ],
+      "answer": "a bully",
+      "explanation": "Osoba, która dręczy słabszych, to „a bully”."
+    },
+    {
+      "type": "choice",
+      "question": "Which animal grunts?",
+      "options": [
+        "a pig",
+        "a cat",
+        "a dog"
+      ],
+      "answer": "a pig",
+      "explanation": "Świnia chrząka („grunts”), kot miauczy („meows”), a pies szczeka („barks”)."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw could sleep through a ___.",
+      "hint": "t___________ (burza z piorunami)",
+      "answer": "thunderstorm",
+      "explanation": "Burza z piorunami to „thunderstorm”."
+    },
+    {
+      "type": "input",
+      "question": "He knew so many ___ from famous writers.",
+      "hint": "q_________ (cytaty)",
+      "answer": "quotations",
+      "explanation": "Cytat to „quotation”, a w liczbie mnogiej „quotations”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek studied at night to the sound of his father's ___.",
+      "hint": "h_____ (młotek)",
+      "answer": "hammer",
+      "explanation": "Młotek to „hammer”."
+    },
+    {
+      "type": "input",
+      "question": "You owe him an ___.",
+      "hint": "a______ (przeprosiny)",
+      "answer": "apology",
+      "explanation": "„Owe someone an apology” znaczy „być komuś winnym przeprosiny”."
+    },
+    {
+      "type": "input",
+      "question": "At last he said one word: “___ you.”",
+      "hint": "T____ (dziękuję)",
+      "answer": "Thank",
+      "explanation": "„Thank you” znaczy „dziękuję”."
+    },
+    {
+      "type": "input",
+      "question": "The Three Z's became a true ___.",
+      "hint": "f_________ (przyjaźń)",
+      "answer": "friendship",
+      "explanation": "Przyjaźń to „friendship” (friend + -ship)."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Miał dwóch przyjaciół w swojej szkole w Warszawie.",
+      "words": [
+        "He",
+        "had",
+        "two",
+        "friends",
+        "at",
+        "his",
+        "school",
+        "in",
+        "Warsaw."
+      ],
+      "answer": "He had two friends at his school in Warsaw.",
+      "explanation": "Posiadanie w czasie przeszłym wyrażamy przez „had”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Czytał więcej niż ktokolwiek inny.",
+      "words": [
+        "He",
+        "read",
+        "more",
+        "than",
+        "anybody."
+      ],
+      "answer": "He read more than anybody.",
+      "explanation": "„More than” znaczy „więcej niż”. „Read” w Past Simple pisze się tak samo, ale czytamy je jak „red”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zbyszek był najbiedniejszy.",
+      "words": [
+        "Zbyszek",
+        "was",
+        "the",
+        "poorest."
+      ],
+      "answer": "Zbyszek was the poorest.",
+      "explanation": "Stopień najwyższy krótkich przymiotników tworzymy przez „the” i końcówkę -est."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Mówił powoli i bardzo mało.",
+      "words": [
+        "He",
+        "spoke",
+        "slowly",
+        "and",
+        "very",
+        "little."
+      ],
+      "answer": "He spoke slowly and very little.",
+      "explanation": "„Spoke” to Past Simple od „speak”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Następnego dnia Zbyszek szedł do domu z dwoma przyjaciółmi.",
+      "words": [
+        "The",
+        "next",
+        "day",
+        "Zbyszek",
+        "walked",
+        "home",
+        "with",
+        "the",
+        "two",
+        "friends."
+      ],
+      "answer": "The next day Zbyszek walked home with the two friends.",
+      "explanation": "Mówimy „walk home” bez „to”."
+    }
+  ]
+}
