@@ -1,0 +1,295 @@
+{
+  "title": "A Wild Idea",
+  "story": [
+    "Then came the summer holidays. It was [terribly|strasznie] hot in Warsaw. The three friends lay on the [riverbank|brzeg rzeki], tired after the long school year, and watched a boat [sail away|odpływać] to the green [countryside|wieś, tereny za miastem].",
+    "“Why do three [healthy|zdrowi] boys sit in a hot city,” said Zdzislaw [suddenly|nagle], “when everyone else is running off to the mountains and the sea? We have two months. Let's go tomorrow! We will walk west, [toward|w stronę] the sun, with no plan. It is wonderful to walk when you do not know where you are going.”",
+    "Zenobi began to make a sound like a ship's [horn|syrena], which [meant|oznaczało] “yes.” Zbyszek said he would ask his father. “But what will we eat?” he asked. “[Whatever|Cokolwiek] we find,” said Zdzislaw.",
+    "The idea grew in their hearts like a [seed|ziarno]. Zbyszek wanted it most of all. He had never been [farther|dalej] than the [edge|skraj] of the city. At home he [sighed|wzdychał] in his sleep, and his old father [noticed|zauważył]. He asked what was wrong. Zbyszek told him everything, and the [shoemaker|szewc], who understood more than he said, decided that his only son should have this [joy|radość]. He worked for half a day, and he [earned|zarobił] three zlotys for the [trip|wycieczka].",
+    "The other parents [agreed|zgodzili się] too. Zenobi's mother, who really [ruled|rządziła] the family, said: “What will he learn on a train? Not to open the door while it moves? [On foot|Pieszo] he will see the country and meet people.” Zdzislaw's mother said they should have a [goal|cel], so she asked them to visit her cousin on the way back. The cousin lived in the mountains, with her daughter, on a small farm. She wrote the [address|adres] on a letter.",
+    "That evening the three met at Zdzislaw's house and counted their [treasure|skarb]. Zenobi had twenty-seven zlotys, [saved|zaoszczędzone] by his mother and himself, [plus|a do tego] a backpack, two small [pots|garnki], a [spirit stove|kuchenka spirytusowa] and a [railway lantern|latarnia kolejowa]. Zdzislaw had twenty-two zlotys and sixty groszy, and he had an old [patched|połatany] [tent|namiot], strong boots from his father, a big knife and a map. Zbyszek had three zlotys. He was [ashamed|zawstydzony] and said he could not go. “Whatever we have is ours,” said Zdzislaw. “If you had thirty and we had nothing, would you not say we each had ten?” Zbyszek smiled with wet eyes.",
+    "Then Zbyszek's face [lit up|rozjaśniła się]. “But I have a dog!” he said. He told them about Apasz: the dog he had found by the river. “He [hides|chowa się] from people, he is as [clever|sprytny] as the devil, and he [feeds himself|sam się żywi].” His friends laughed and said he could come, to [guard|pilnować] their tent."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where did the three friends lie at the beginning of the chapter?",
+      "options": [
+        "On the riverbank",
+        "In the mountains",
+        "In Zdzislaw's garden"
+      ],
+      "answer": "On the riverbank",
+      "explanation": "Chłopcy leżeli na brzegu rzeki („lay on the riverbank”)."
+    },
+    {
+      "type": "choice",
+      "question": "Who had the idea to leave Warsaw and walk west?",
+      "options": [
+        "Zdzislaw",
+        "Zenobi",
+        "Zbyszek"
+      ],
+      "answer": "Zdzislaw",
+      "explanation": "To Zdzisław zaproponował wyprawę pieszo na zachód."
+    },
+    {
+      "type": "choice",
+      "question": "How did Zenobi say “yes” to the idea?",
+      "options": [
+        "He made a sound like a ship's horn.",
+        "He wrote it on a letter.",
+        "He barked like a dog."
+      ],
+      "answer": "He made a sound like a ship's horn.",
+      "explanation": "Zenobi zaczął naśladować syrenę okrętową, co oznaczało „tak”."
+    },
+    {
+      "type": "choice",
+      "question": "How did Zbyszek's father help him?",
+      "options": [
+        "He earned three zlotys for the trip.",
+        "He gave him a tent.",
+        "He bought him a map."
+      ],
+      "answer": "He earned three zlotys for the trip.",
+      "explanation": "Ojciec pracował pół dnia i zarobił trzy złote na wycieczkę."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw's mother ask the boys to do?",
+      "options": [
+        "To travel by train",
+        "To visit her cousin on the way back",
+        "To write a letter every day"
+      ],
+      "answer": "To visit her cousin on the way back",
+      "explanation": "Poprosiła, żeby w drodze powrotnej odwiedzili jej kuzynkę w górach."
+    },
+    {
+      "type": "choice",
+      "question": "Which of these things did Zdzislaw have?",
+      "options": [
+        "A spirit stove",
+        "A railway lantern",
+        "An old patched tent"
+      ],
+      "answer": "An old patched tent",
+      "explanation": "Zdzisław miał stary, połatany namiot. Kuchenkę i latarnię miał Zenobi."
+    },
+    {
+      "type": "choice",
+      "question": "Why was Zbyszek ashamed?",
+      "options": [
+        "He had only three zlotys.",
+        "He had lost the map.",
+        "His dog had stolen a hen."
+      ],
+      "answer": "He had only three zlotys.",
+      "explanation": "Zbyszek miał tylko trzy złote i wstydził się, że to tak mało."
+    },
+    {
+      "type": "choice",
+      "question": "Zbyszek had never ___ farther than the edge of the city.",
+      "options": [
+        "been",
+        "be",
+        "being"
+      ],
+      "answer": "been",
+      "explanation": "W czasie Past Perfect używamy „had” i trzeciej formy czasownika: „had never been”."
+    },
+    {
+      "type": "choice",
+      "question": "“Let's ___ tomorrow!”",
+      "options": [
+        "go",
+        "to go",
+        "going"
+      ],
+      "answer": "go",
+      "explanation": "Po „Let's” używamy czasownika bez „to”."
+    },
+    {
+      "type": "choice",
+      "question": "The idea grew in their hearts ___ a seed.",
+      "options": [
+        "like",
+        "as if",
+        "than"
+      ],
+      "answer": "like",
+      "explanation": "„Like” znaczy „jak” w porównaniach."
+    },
+    {
+      "type": "choice",
+      "question": "He is as clever ___ the devil.",
+      "options": [
+        "as",
+        "than",
+        "like"
+      ],
+      "answer": "as",
+      "explanation": "Porównanie „as ... as” znaczy „tak ... jak”."
+    },
+    {
+      "type": "choice",
+      "question": "“If you ___ thirty and we had nothing, would you not say we each had ten?”",
+      "options": [
+        "had",
+        "have",
+        "will have"
+      ],
+      "answer": "had",
+      "explanation": "W drugim okresie warunkowym po „if” używamy czasu Past Simple."
+    },
+    {
+      "type": "choice",
+      "question": "This is something you sleep in when you go camping. What is it?",
+      "options": [
+        "a tent",
+        "a lantern",
+        "a backpack"
+      ],
+      "answer": "a tent",
+      "explanation": "Namiot to „a tent”."
+    },
+    {
+      "type": "choice",
+      "question": "You carry this on your back and keep your things in it. What is it?",
+      "options": [
+        "a pot",
+        "a backpack",
+        "a map"
+      ],
+      "answer": "a backpack",
+      "explanation": "Plecak to „a backpack”."
+    },
+    {
+      "type": "choice",
+      "question": "This gives you light when it is dark. What is it?",
+      "options": [
+        "a lantern",
+        "a stove",
+        "a seed"
+      ],
+      "answer": "a lantern",
+      "explanation": "Latarnia to „a lantern”."
+    },
+    {
+      "type": "choice",
+      "question": "This is the land outside towns, with fields and forests. What is it?",
+      "options": [
+        "the edge",
+        "the countryside",
+        "the riverbank"
+      ],
+      "answer": "the countryside",
+      "explanation": "Tereny wiejskie to „the countryside”."
+    },
+    {
+      "type": "input",
+      "question": "The boys watched a boat ___ away to the green countryside.",
+      "hint": "s___ (płynąć, żeglować)",
+      "answer": "sail",
+      "explanation": "„Sail away” znaczy „odpływać”."
+    },
+    {
+      "type": "input",
+      "question": "The idea grew in their hearts like a ___.",
+      "hint": "s___ (ziarno)",
+      "answer": "seed",
+      "explanation": "Ziarno, nasionko to „seed”."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw had a big ___ and a map.",
+      "hint": "k____ (nóż)",
+      "answer": "knife",
+      "explanation": "Nóż to „knife”. Litery „k” nie wymawiamy."
+    },
+    {
+      "type": "input",
+      "question": "On ___ he will see the country and meet people.",
+      "hint": "f___ (pieszo: „on ...”)",
+      "answer": "foot",
+      "explanation": "„On foot” znaczy „pieszo”."
+    },
+    {
+      "type": "input",
+      "question": "His friends said Apasz could come, to ___ their tent.",
+      "hint": "g____ (pilnować)",
+      "answer": "guard",
+      "explanation": "Pilnować, strzec to „guard”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Potem nadeszły letnie wakacje.",
+      "words": [
+        "Then",
+        "came",
+        "the",
+        "summer",
+        "holidays."
+      ],
+      "answer": "Then came the summer holidays.",
+      "explanation": "Po „then” w opowiadaniach czasownik „came” może stać przed podmiotem."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W Warszawie było strasznie gorąco.",
+      "words": [
+        "It",
+        "was",
+        "terribly",
+        "hot",
+        "in",
+        "Warsaw."
+      ],
+      "answer": "It was terribly hot in Warsaw.",
+      "explanation": "O pogodzie mówimy, zaczynając od „it”: „it was hot”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Inni rodzice też się zgodzili.",
+      "words": [
+        "The",
+        "other",
+        "parents",
+        "agreed",
+        "too."
+      ],
+      "answer": "The other parents agreed too.",
+      "explanation": "„Too” (też) stoi na końcu zdania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy mieli dwa miesiące wakacji.",
+      "words": [
+        "The",
+        "boys",
+        "had",
+        "two",
+        "months",
+        "of",
+        "holidays."
+      ],
+      "answer": "The boys had two months of holidays.",
+      "explanation": "„Two months of holidays” to „dwa miesiące wakacji”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zbyszek opowiedział przyjaciołom o swoim psie.",
+      "words": [
+        "Zbyszek",
+        "told",
+        "his",
+        "friends",
+        "about",
+        "his",
+        "dog."
+      ],
+      "answer": "Zbyszek told his friends about his dog.",
+      "explanation": "Mówimy „tell someone about something”."
+    }
+  ]
+}

@@ -1,19 +1,20 @@
 [
   "testy/klasa_3/czasowniki_byc_i_miec.json",
-  "testy/klasa_3/maja.json",
   "testy/klasa_3/to_be_cwiczenia.json",
   "testy/klasa_3/to_be_fill_the_gap.json",
   "testy/klasa_3/to_be_rozsypanka.json",
   "testy/klasa_3/to_be_trening.json",
-  "testy/klasa_3/zosia-parrot.json",
-  "testy/klasa_3/zosia.json",
   "testy/klasa_4/czasy_przeszle.json",
   "testy/klasa_4/present_perfect_i_doswiadczenia.json",
   "testy/klasa_6/czasowniki_nieregularne_czasy_przeszle_format.json",
   "testy/klasa_6/czasowniki_nieregularne_past_simple.json",
   "testy/klasa_6/future simple.json",
   "testy/klasa_6/irregular-verbs-trainer.json",
+  "testy/klasa_6/maja.json",
   "testy/klasa_6/past_continuous_12_questions.json",
   "testy/pod_psem/1_apasz.json",
-  "testy/pod_psem/three_zs.json"
+  "testy/pod_psem/three_zs.json",
+  "testy/pod_psem/wild_idea.json",
+  "testy/zosia/01_zosia-in-the-jungle.json",
+  "testy/zosia/02_zosia-parrot.json"
 ]
