@@ -1,0 +1,303 @@
+{
+  "title": "The Fourth Traveler",
+  "story": [
+    "The next morning, at the [edge|skraj] of the city, the boys met Apasz for the first time. He looked at them with such a clever, [almost human|niemal ludzkie] look that Zdzislaw [whispered|szepnął], “This is not a dog, this is a [bandit|bandyta].” Apasz walked around them slowly to remember them. He was not [unfriendly|nieprzyjazny], because his [master|pan, właściciel] trusted them. Then he [disappeared|zniknął] into the [bushes|krzaki], because it was a bright day, and in bright [daylight|światło dzienne] a dog like Apasz does not like to be seen.",
+    "The three travelers walked [cheerfully|wesoło]. Their [packs|plecaki] were heavy, but the sky was high, and the air was full of gold dust and the smell of [grain|zboże]. Apasz followed them from far away, running through the fields. Around [noon|południe] they stopped at the edge of a [pine forest|las sosnowy] to eat, and then they all [fell asleep|zasnęli] in the warm grass.",
+    "When Zbyszek woke up, someone was [shaking|potrząsał] him. In front of him sat Apasz, smiling, and next to him lay a dead [hen|kura]. Zbyszek [screamed|krzyknął]. Zenobi [grabbed|chwycił] a stick. “What have you done?” Apasz looked [surprised|zdziwiony]. He had brought a [present|prezent]! Why was everyone so angry? “Run!” said Zenobi. “In a minute the whole [village|wieś] will be here!”",
+    "They woke Zdzislaw, who was sleeping like a rock, and ran along the [path|ścieżka]. After a while they stopped, [out of breath|zdyszani]. The dog was gone. “We must [get rid of|pozbyć się] him,” said Zdzislaw sadly. “He will bring us [trouble|kłopoty].” Zbyszek said nothing. But a minute later he saw the dog's dark [shape|sylwetka] behind a pine tree, [watching|obserwujący] him, and the dog's eyes said: “I see you, but I will not come close. Do not worry about me.”",
+    "To [lose|zgubić] Apasz, the three took a train for a few stations. In the train [compartment|przedział] was a [talkative|gadatliwy] [egg dealer|handlarz jajkami], who asked where they were going. “To Rome,” said Zenobi [gloomily|ponuro]. When the dealer heard that a [mad|wściekły] dog was killing hens, he was very happy, because there were too many eggs and the [price|cena] was low. “I would buy that dog,” he said. “A black one, big as a [calf|cielę]. He was standing by the [well|studnia] when you got on, looking at your window.”",
+    "The boys jumped off at the next stop, hearing him ask, “Is this Rome?” The dealer had seen Apasz hiding behind a well at the first station, and the boys had not even [noticed|zauważyli]. The dog was still [following|podążał za] them.",
+    "That evening, tired and happy, they [set up|rozbili] their tent near a small [stream|strumień]. It was an old tent full of [holes|dziury], and only half of it covered their bodies. They made a fire and ate. The stars came out, so many and so bright that the boys said nothing at all and listened to the great [silence|cisza].",
+    "Very early the next morning, when the sky was still grey, a black shape [crept|wyczołgał się] out of the grain. Apasz, thin and tired, drank at the stream. Then he softly [pulled|pociągnął] Zbyszek's foot. Zbyszek came out of the tent and the boy and the dog [hugged|przytulili się]. “What did you do?” Zbyszek whispered. “You can't kill hens!” The dog looked [ashamed|zawstydzony], or [pretended|udawał] to be. Zbyszek, who could not [bear|znieść] to see him hungry, [fetched|przyniósł] half a [loaf of bread|bochenek chleba] and all the [sausage|kiełbasa] and fed him [secretly|potajemnie].",
+    "A little later Zenobi and Zdzislaw found out where the sausage had gone. They saw fresh dog [tracks|ślady] in the [mud|błoto] by the water. “Don't tell Zbyszek we know,” said Zdzislaw, smiling. “Let the dog walk behind us. It seems they have an [agreement|umowa].”",
+    "The next days showed the boys how hard it is to buy food in poor villages. In the first village a woman listened with a [dreamy|rozmarzony] smile while Zenobi asked for bread, butter, cheese, milk and honey, but she had only a few eggs, and those were for her children. The same happened in the second village and the third. When the boys left one village, Zenobi quietly gave all his chocolate to the village children. Later, while they walked through the hot fields, they [argued|spierali się] about the old [fable|bajka] of the [grasshopper|konik polny] and the [ant|mrówka]. Zenobi said he liked the singing grasshopper much more than the [greedy|chciwy] ant, who never [rests|odpoczywa]. When Zdzislaw asked for the chocolate, Zbyszek told him it was gone, and Zdzislaw laughed: “So that is why you hate the ant!”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why did Apasz disappear into the bushes?",
+      "options": [
+        "He was afraid of Zbyszek.",
+        "In bright daylight he does not like to be seen.",
+        "He wanted to find the other dogs."
+      ],
+      "answer": "In bright daylight he does not like to be seen.",
+      "explanation": "Był jasny dzień, a w jasnym świetle taki pies jak Apasz nie lubi być widziany."
+    },
+    {
+      "type": "choice",
+      "question": "What did Apasz bring Zbyszek when he woke up?",
+      "options": [
+        "A bone",
+        "A dead hen",
+        "A loaf of bread"
+      ],
+      "answer": "A dead hen",
+      "explanation": "Obok Zbyszka leżała martwa kura – to był „prezent” od Apasza."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the boys take a train?",
+      "options": [
+        "To get to Rome",
+        "To lose Apasz",
+        "To visit a cousin"
+      ],
+      "answer": "To lose Apasz",
+      "explanation": "Chłopcy pojechali pociągiem, żeby zgubić Apasza."
+    },
+    {
+      "type": "choice",
+      "question": "Why was the egg dealer happy to hear about the mad dog?",
+      "options": [
+        "He liked dogs.",
+        "There were too many eggs and the price was low.",
+        "He wanted to catch the boys."
+      ],
+      "answer": "There were too many eggs and the price was low.",
+      "explanation": "Jaj było za dużo, a cena niska, więc zabijanie kur było dla niego korzystne."
+    },
+    {
+      "type": "choice",
+      "question": "Where did the dealer see Apasz?",
+      "options": [
+        "Behind a well at the first station",
+        "On the train",
+        "In a village shop"
+      ],
+      "answer": "Behind a well at the first station",
+      "explanation": "Handlarz widział Apasza ukrytego za studnią na pierwszej stacji."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zbyszek secretly give to Apasz?",
+      "options": [
+        "Half a loaf of bread and all the sausage",
+        "Eggs and honey",
+        "Chocolate"
+      ],
+      "answer": "Half a loaf of bread and all the sausage",
+      "explanation": "Zbyszek przyniósł pół bochenka chleba i całą kiełbasę."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zenobi do with his chocolate?",
+      "options": [
+        "He ate it all.",
+        "He gave it to the village children.",
+        "He gave it to Apasz."
+      ],
+      "answer": "He gave it to the village children.",
+      "explanation": "Zenobi po cichu oddał całą czekoladę wiejskim dzieciom."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zenobi and Zdzislaw not tell Zbyszek they knew about the sausage?",
+      "options": [
+        "They wanted to let the dog walk behind them.",
+        "They were angry with him.",
+        "They did not see the tracks."
+      ],
+      "answer": "They wanted to let the dog walk behind them.",
+      "explanation": "Zdzisław chciał, żeby pies szedł za nimi, więc udawali, że nie wiedzą."
+    },
+    {
+      "type": "choice",
+      "question": "They stopped at the edge of a pine forest ___ eat.",
+      "options": [
+        "to",
+        "for",
+        "at"
+      ],
+      "answer": "to",
+      "explanation": "„To eat” to bezokolicznik celu: „żeby zjeść”."
+    },
+    {
+      "type": "choice",
+      "question": "The dealer had seen Apasz, and the boys ___ not even noticed.",
+      "options": [
+        "had",
+        "have",
+        "were"
+      ],
+      "answer": "had",
+      "explanation": "Past Perfect: „had not noticed” – wcześniejsza czynność w przeszłości."
+    },
+    {
+      "type": "choice",
+      "question": "“I ___ buy that dog,” he said.",
+      "options": [
+        "would",
+        "will",
+        "did"
+      ],
+      "answer": "would",
+      "explanation": "„I would buy” to forma warunkowa: „kupiłbym”."
+    },
+    {
+      "type": "choice",
+      "question": "“We must get rid ___ him,” said Zdzislaw.",
+      "options": [
+        "of",
+        "from",
+        "off"
+      ],
+      "answer": "of",
+      "explanation": "„Get rid of” znaczy „pozbyć się”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a small river. What is it?",
+      "options": [
+        "a stream",
+        "a well",
+        "a path"
+      ],
+      "answer": "a stream",
+      "explanation": "Strumień to „a stream”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a long piece of bread. What is it?",
+      "options": [
+        "a loaf",
+        "a hen",
+        "a calf"
+      ],
+      "answer": "a loaf",
+      "explanation": "Bochenek chleba to „a loaf of bread”."
+    },
+    {
+      "type": "choice",
+      "question": "A person who talks a lot is ___.",
+      "options": [
+        "talkative",
+        "greedy",
+        "gloomy"
+      ],
+      "answer": "talkative",
+      "explanation": "Gadatliwy to „talkative”."
+    },
+    {
+      "type": "choice",
+      "question": "Someone who wants too much food or money is ___.",
+      "options": [
+        "greedy",
+        "dreamy",
+        "helpless"
+      ],
+      "answer": "greedy",
+      "explanation": "Chciwy to „greedy”."
+    },
+    {
+      "type": "input",
+      "question": "The boys set up their tent near a small ___.",
+      "hint": "s_____ (strumień)",
+      "answer": "stream",
+      "explanation": "Strumień to „stream”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek could not ___ to see him hungry.",
+      "hint": "b___ (znieść)",
+      "answer": "bear",
+      "explanation": "„Can't bear to see” znaczy „nie móc znieść widoku”."
+    },
+    {
+      "type": "input",
+      "question": "They saw fresh dog ___ in the mud.",
+      "hint": "t_____ (ślady)",
+      "answer": "tracks",
+      "explanation": "Ślady to „tracks”."
+    },
+    {
+      "type": "input",
+      "question": "Zenobi liked the singing ___ more than the ant.",
+      "hint": "g__________ (konik polny)",
+      "answer": "grasshopper",
+      "explanation": "Konik polny to „grasshopper”."
+    },
+    {
+      "type": "input",
+      "question": "They stopped, out of ___.",
+      "hint": "b_____ (oddech)",
+      "answer": "breath",
+      "explanation": "„Out of breath” znaczy „zdyszany”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz szedł za nimi z daleka.",
+      "words": [
+        "Apasz",
+        "followed",
+        "them",
+        "from",
+        "far",
+        "away."
+      ],
+      "answer": "Apasz followed them from far away.",
+      "explanation": "„Follow” – Past Simple: „followed”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zbyszek nakarmił go potajemnie.",
+      "words": [
+        "Zbyszek",
+        "fed",
+        "him",
+        "secretly."
+      ],
+      "answer": "Zbyszek fed him secretly.",
+      "explanation": "„Feed – fed – fed” jest nieregularny."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Gwiazdy były tak jasne, że chłopcy nic nie mówili.",
+      "words": [
+        "The",
+        "stars",
+        "were",
+        "so",
+        "bright",
+        "that",
+        "the",
+        "boys",
+        "said",
+        "nothing."
+      ],
+      "answer": "The stars were so bright that the boys said nothing.",
+      "explanation": "Konstrukcja „so ... that” oznacza „tak ... że”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zdzisław szepnął, że to nie pies.",
+      "words": [
+        "Zdzislaw",
+        "whispered",
+        "that",
+        "this",
+        "is",
+        "not",
+        "a",
+        "dog."
+      ],
+      "answer": "Zdzislaw whispered that this is not a dog.",
+      "explanation": "Po „whispered that” dodajemy zdanie podrzędne."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Handlarz zapytał, dokąd jadą.",
+      "words": [
+        "The",
+        "dealer",
+        "asked",
+        "where",
+        "they",
+        "were",
+        "going."
+      ],
+      "answer": "The dealer asked where they were going.",
+      "explanation": "W zdaniu podrzędnym zachowujemy szyk oznajmujący."
+    }
+  ]
+}
