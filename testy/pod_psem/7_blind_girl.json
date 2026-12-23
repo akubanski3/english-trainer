@@ -1,0 +1,290 @@
+{
+  "title": "The Blind Girl",
+  "story": [
+    "Three days later, at [dusk|zmierzch], at a [crossroads|skrzyżowanie], the boys heard a child's [scream|krzyk]: “Help!” A girl about twelve years old was [waving|machać] a stick [wildly|dziko] at a big black [shape|kształt]. It was only Apasz, who had run [ahead|przodem] and met her on the road and was trying to walk [around|wokół] her. But she was crying with [fear|strach]. Zbyszek ran to [calm|uspokoić] her. Then Zenobi saw how she moved, and said quietly, “She is [blind|niewidoma].”",
+    "The girl's name was not [important|ważne], only her [story|historia]. She had no mother and nobody at all. She lived with poor people who [barely|ledwo] had enough food for themselves, so every morning she walked to a [nearby|pobliska] village, where she [spun wool|przędła wełnę] or [rocked babies|kołysała niemowlęta] for a little food. Every evening she walked back, in the [dark|ciemność]. “It does not [matter|mieć znaczenie] if it is dark,” she said. “For me it is always dark.”",
+    "Zdzislaw said, “You two find a place to sleep. I will take her home.” He walked with her for two hours in the dark. When he came back, he was very quiet. “I will not eat,” he said. “I saw her house. They were [boiling|gotowali] potato [peels|obierki] with no [salt|sól].” He said nothing more.",
+    "That night, under a sky full of [stars|gwiazdy], the boys slept [in the open|pod gołym niebem]. At dawn Apasz saw a [wild rabbit|dziki królik] in the [clover|koniczyna]. His heart [beat hard|mocno biło]. A rabbit! The best [hunt|polowanie] of all! But then Zbyszek [sighed|westchnął] in his sleep, and Apasz [remembered|przypomniał sobie] that killing was [forbidden|zakazane]. He turned his head away and [suffered|cierpiał].",
+    "In the morning the boys [planned|planowali] to buy food in a town twelve [kilometers|kilometry] away. Zenobi said, “The tent is too heavy and we do not need it.” They gave it to a little [shepherd boy|pastuszek], who opened his blue eyes so [wide|szeroko] that he forgot to speak. A little later a [wagon|furmanka] with a [funny|zabawny] [driver|woźnica] stopped. “I will take you, but it is a [horse bus|omnibus konny] with three [classes|klasy],” he said. On every small [hill|wzgórze] he cried, “First class sits, second class [gets off|wysiada], third class [pushes|popycha]!” The boys, in third class, pushed all the way, laughing, until the town. Apasz ran [behind|z tyłu], as “fourth class.”",
+    "The town was quiet, because it was [Sunday|niedziela], and people were going to [church|kościół]. The boys left their [packs|plecaki] under the [lime trees|lipy] by the old church [wall|mur], told Apasz to [guard|pilnować] them, and went in.",
+    "[Sunlight|światło słoneczne] came through [colored windows|kolorowe okna]. The [organ|organy] played. An old [priest|ksiądz] at the [altar|ołtarz], with a golden-yellow face and the smile of a kind child, sang in a thin, [silvery|srebrzysty] voice. The boys felt something [warm|ciepłe] in their hearts. Zenobi [leaned toward|pochylił się ku] Zdzislaw and whispered, “We know where the money went. You gave it to the blind girl.” “Yes,” Zdzislaw whispered. “You did the right thing,” said Zenobi."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why was the girl screaming at the crossroads?",
+      "options": [
+        "She was afraid of a big black shape.",
+        "She had lost her stick.",
+        "She was lost in the forest."
+      ],
+      "answer": "She was afraid of a big black shape.",
+      "explanation": "Dziewczynka płakała ze strachu przed czarnym kształtem. To był tylko Apasz."
+    },
+    {
+      "type": "choice",
+      "question": "How did the boys understand the girl was blind?",
+      "options": [
+        "She told them at once.",
+        "Zenobi saw how she moved.",
+        "She had dark glasses."
+      ],
+      "answer": "Zenobi saw how she moved.",
+      "explanation": "Zenobi zauważył, jak się porusza, i powiedział cicho: „She is blind”."
+    },
+    {
+      "type": "choice",
+      "question": "What did the girl do in the nearby village?",
+      "options": [
+        "She sold eggs.",
+        "She spun wool or rocked babies.",
+        "She went to school."
+      ],
+      "answer": "She spun wool or rocked babies.",
+      "explanation": "Przędła wełnę albo kołysała niemowlęta za odrobinę jedzenia."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zdzislaw not want to eat?",
+      "options": [
+        "He felt sick.",
+        "He saw the girl's poor home.",
+        "He was angry."
+      ],
+      "answer": "He saw the girl's poor home.",
+      "explanation": "W jej domu gotowano obierki z ziemniaków bez soli, więc Zdzisławowi odeszła ochota na jedzenie."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Apasz not catch the wild rabbit?",
+      "options": [
+        "He could not run.",
+        "Killing was forbidden.",
+        "He was asleep."
+      ],
+      "answer": "Killing was forbidden.",
+      "explanation": "Apasz przypomniał sobie, że zabijanie jest zakazane, i cierpiał."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boys do with the tent?",
+      "options": [
+        "They sold it.",
+        "They gave it to a shepherd boy.",
+        "They left it in the forest."
+      ],
+      "answer": "They gave it to a shepherd boy.",
+      "explanation": "Oddali namiot małemu pastuszkowi, który zaniemówił z wrażenia."
+    },
+    {
+      "type": "choice",
+      "question": "What did the driver shout on every small hill?",
+      "options": [
+        "“Everyone gets off!”",
+        "“First class sits, second class gets off, third class pushes!”",
+        "“Fourth class runs!”"
+      ],
+      "answer": "“First class sits, second class gets off, third class pushes!”",
+      "explanation": "Woźnica żartował, że pierwsza klasa siedzi, druga wysiada, a trzecia pcha."
+    },
+    {
+      "type": "choice",
+      "question": "Where did the boys leave their packs?",
+      "options": [
+        "Under the lime trees by the church wall",
+        "In the wagon",
+        "In the church"
+      ],
+      "answer": "Under the lime trees by the church wall",
+      "explanation": "Zostawili plecaki pod lipami przy murze starego kościoła i kazali Apaszowi ich pilnować."
+    },
+    {
+      "type": "choice",
+      "question": "Where did Zdzislaw's money go?",
+      "options": [
+        "He lost it.",
+        "He gave it to the blind girl.",
+        "He bought food for Apasz."
+      ],
+      "answer": "He gave it to the blind girl.",
+      "explanation": "Zenobi odgadł, że Zdzisław dał pieniądze niewidomej dziewczynce."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zenobi say at the end?",
+      "options": [
+        "“You did the right thing.”",
+        "“You were wrong.”",
+        "“Let's go home.”"
+      ],
+      "answer": "“You did the right thing.”",
+      "explanation": "Zenobi pochwalił Zdzisława: „You did the right thing”."
+    },
+    {
+      "type": "choice",
+      "question": "A girl about twelve years old ___ waving a stick.",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": "was",
+      "explanation": "Past Continuous: „was waving”."
+    },
+    {
+      "type": "choice",
+      "question": "It ___ matter if it is dark.",
+      "options": [
+        "does not",
+        "do not",
+        "is not"
+      ],
+      "answer": "does not",
+      "explanation": "Z „it” w czasie Present Simple używamy „does not”: „It does not matter”."
+    },
+    {
+      "type": "choice",
+      "question": "The boys planned ___ food in a town.",
+      "options": [
+        "to buy",
+        "buy",
+        "buying"
+      ],
+      "answer": "to buy",
+      "explanation": "Po „plan” używamy bezokolicznika z „to”: „planned to buy”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a place where people go to pray. What is it?",
+      "options": [
+        "a church",
+        "a crossroads",
+        "a wagon"
+      ],
+      "answer": "a church",
+      "explanation": "Kościół to „a church”."
+    },
+    {
+      "type": "choice",
+      "question": "This person sings and leads the prayers in church. Who is it?",
+      "options": [
+        "a priest",
+        "a driver",
+        "a shepherd"
+      ],
+      "answer": "a priest",
+      "explanation": "Ksiądz to „a priest”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a musical instrument in a church with many pipes. What is it?",
+      "options": [
+        "an organ",
+        "a stick",
+        "a lantern"
+      ],
+      "answer": "an organ",
+      "explanation": "Organy to „an organ”."
+    },
+    {
+      "type": "input",
+      "question": "A girl was waving a stick ___ at a big black shape.",
+      "hint": "w_____ (dziko)",
+      "answer": "wildly",
+      "explanation": "Przysłówek od „wild” to „wildly”."
+    },
+    {
+      "type": "input",
+      "question": "They were boiling potato ___ with no salt.",
+      "hint": "p____ (obierki)",
+      "answer": "peels",
+      "explanation": "Obierki to „peels”."
+    },
+    {
+      "type": "input",
+      "question": "Apasz saw a wild ___ in the clover.",
+      "hint": "r_____ (królik)",
+      "answer": "rabbit",
+      "explanation": "Królik to „rabbit”."
+    },
+    {
+      "type": "input",
+      "question": "The boys left their packs under the lime ___.",
+      "hint": "t____ (drzewa)",
+      "answer": "trees",
+      "explanation": "Liczba mnoga od „tree” to „trees”."
+    },
+    {
+      "type": "input",
+      "question": "The organ ___ and sunlight came through colored windows.",
+      "hint": "p_____ (grać, w czasie przeszłym)",
+      "answer": "played",
+      "explanation": "Past Simple od „play” to „played”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Dziewczynka była niewidoma.",
+      "words": [
+        "The",
+        "girl",
+        "was",
+        "blind."
+      ],
+      "answer": "The girl was blind.",
+      "explanation": "„Blind” znaczy „niewidomy”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zdzisław odprowadził ją do domu.",
+      "words": [
+        "Zdzislaw",
+        "took",
+        "her",
+        "home."
+      ],
+      "answer": "Zdzislaw took her home.",
+      "explanation": "„Take someone home” znaczy „odprowadzić kogoś do domu”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy spali pod gołym niebem.",
+      "words": [
+        "The",
+        "boys",
+        "slept",
+        "in",
+        "the",
+        "open."
+      ],
+      "answer": "The boys slept in the open.",
+      "explanation": "„In the open” znaczy „pod gołym niebem”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zenobi szepnął coś do Zdzisława.",
+      "words": [
+        "Zenobi",
+        "whispered",
+        "something",
+        "to",
+        "Zdzislaw."
+      ],
+      "answer": "Zenobi whispered something to Zdzislaw.",
+      "explanation": "„Whisper to someone” znaczy „szeptać do kogoś”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz biegł z tyłu jako czwarta klasa.",
+      "words": [
+        "Apasz",
+        "ran",
+        "behind",
+        "as",
+        "fourth",
+        "class."
+      ],
+      "answer": "Apasz ran behind as fourth class.",
+      "explanation": "„Run – ran – run”. „Behind” znaczy „z tyłu”."
+    }
+  ]
+}

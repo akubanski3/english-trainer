@@ -1,0 +1,299 @@
+{
+  "title": "The Name-Day Show",
+  "story": [
+    "After church the people stood talking in the [shade|cień] of the lime trees. A man came to the boys. He was the town [pharmacist|aptekarz], a tall man with black hair, but his hair [dye|farba do włosów] ran down his face in the [heat|upał]. After every [sentence|zdanie] he said, “Yes, [indeed|rzeczywiście], sir,” so he sounded [silly|głupio]. “I have an [idea|pomysł],” he whispered. “Come to my [pharmacy|apteka].”",
+    "At his home, he fed them dinner and [explained|wyjaśnił]. The old priest's [name day|imieniny] was in three days. The town wanted to give him a party with a [play|sztuka teatralna] and [living pictures|żywe obrazy], and the pharmacist, who had said “Yes, indeed, sir” to the idea, was now [in charge|odpowiedzialny]. But he had no [actors|aktorzy]. The town [magician-barber|magik i fryzjer] had lost a lady's [ring|pierścionek] in a [trick|sztuczka] and was in [trouble|kłopoty] with the [police|policja]. There was not even a [piano|pianino] in the whole town. “Save me, please!” he cried. “Stay here three days, [at my cost|na mój koszt]!”",
+    "The boys looked at each other. Zdzislaw said: “That old priest smiled at us so [nicely|miło]. We will do it.” Zenobi [protested|zaprotestował], “I can't do anything!” “Oh yes you can,” said Zdzislaw [mysteriously|tajemniczo].",
+    "For three days they worked [like mad|jak szaleni]. They bought [nails|gwoździe] and [string|sznurek], [borrowed|pożyczyli] six [bedsheets|prześcieradła] from rich families to make a [curtain|kurtyna], and [decorated|udekorowali] the biggest [classroom|sala lekcyjna] with pine [branches|gałęzie]. Zdzislaw even wrote [poems|wiersze] at night. At eight o'clock on Thursday the room was full, and thirty candles made it as hot as an [oven|piekarnik]. The old priest was [led in|wprowadzony] and [seated|posadzony] in the front, looking [scared|przestraszony] and happy.",
+    "First, from behind the curtain, a [gramophone|gramofon] played the Rakoczy March, [twice|dwa razy], very [loudly|głośno]. Then the curtain opened, and the pharmacist, [pale|blady] and [shaking|drżący], made a [speech|przemówienie] that Zdzislaw had written, full of beautiful words about the priest's [kindness|dobroć], how he [shared|dzielił się] his last bread with the poor. At the end he [forgot his lines|zapomniał kwestii] and shouted, “[Long live|niech żyje] the priest, yes indeed, sir!” Nobody laughed. The priest hid his face, [overwhelmed|wzruszony].",
+    "Then Zdzislaw himself came out. He [recited|wyrecytował] a sad poem about the [funeral|pogrzeb] of the [hero|bohater] Kosciuszko, [swinging|kołysząc] his body like a church [bell|dzwon], until the [audience|publiczność] [swayed|kołysała się] too and some [wept|płakali]. After that he made them laugh with a funny poem about an old man and woman, using two different [voices|głosy]. Then came Zenobi. “A lion's roar!” he [announced|zapowiedział], and everyone [jumped|podskoczył]. “A [locomotive|lokomotywa]!” “A cow! A pig! A big dog! A small dog! A broken radio! An army [band|orkiestra]!” The audience went [wild|oszalała]. The priest looked as if he wanted to run from the [sorcerer|czarownik].",
+    "After a long [break|przerwa] came the living pictures. In the first, a girl on a [bench|ławka] held out her [arms|ramiona] and a voice said: “Queen Wanda jumps into the Vistula!” In the second, the pharmacist lay [covered|przykryty] in [cotton wool|wata] “snow”, and Apasz stood over him, with a [bottle|butelka] of milk on his [collar|obroża], while Zenobi threw paper snow from a [ladder|drabina]: “The St. Bernard dog [saves|ratuje] a [traveler|podróżnik]!” Apasz played his [part|rola] [perfectly|doskonale] and looked as if he were about to cry.",
+    "The third: the fire [chief|komendant] of the town, with a paper [crown|korona], held a paper [lyre|lira] and watched, [calm as stone|spokojny jak głaz], while Zbyszek made [flames|płomienie] with a red lantern behind the curtain: “Nero watches Rome burn!” It was funny that the man whose [job|praca] was to [put out|gasić] fires was now watching one without moving. The last picture showed the [postmaster|naczelnik poczty], with a white [wig|peruka], handing bread to three [kneeling|klęczących] hungry boys: “Saint Vincent de Paul feeds the hungry.” Everyone sighed and wept.",
+    "The show [lasted|trwało] four hours. The old priest was so [moved|wzruszony] and tired that they had to [carry him out|wynieść go] [gently|delikatnie]. “We nearly killed a [saint|święty],” said Zenobi. “It was from joy,” said the pharmacist. [Afterwards|potem] the “Nero” [refused|odmówił] to take off his [costume|kostium] because he had [promised|obiecał] his wife she would see Nero. Zdzislaw only asked him to give back the [blanket|koc] from the bed, since it was borrowed."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Who was the man that spoke to the boys after church?",
+      "options": [
+        "The town pharmacist",
+        "The postmaster",
+        "The fire chief"
+      ],
+      "answer": "The town pharmacist",
+      "explanation": "Do chłopców podszedł miejski aptekarz z farbowanymi włosami."
+    },
+    {
+      "type": "choice",
+      "question": "What did the pharmacist say after every sentence?",
+      "options": [
+        "“Yes, indeed, sir.”",
+        "“Long live the priest.”",
+        "“Save me, please.”"
+      ],
+      "answer": "“Yes, indeed, sir.”",
+      "explanation": "Po każdym zdaniu dodawał „Yes, indeed, sir”, przez co brzmiał głupio."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the pharmacist need the boys?",
+      "options": [
+        "He had no actors for the priest's name-day show.",
+        "He wanted help in his pharmacy.",
+        "He lost his dog."
+      ],
+      "answer": "He had no actors for the priest's name-day show.",
+      "explanation": "Miał zorganizować przedstawienie na imieniny księdza, ale nie miał aktorów."
+    },
+    {
+      "type": "choice",
+      "question": "Why could the town magician-barber not help?",
+      "options": [
+        "He was ill.",
+        "He had lost a lady's ring and was in trouble with the police.",
+        "He lived far away."
+      ],
+      "answer": "He had lost a lady's ring and was in trouble with the police.",
+      "explanation": "Zgubił damski pierścionek podczas sztuczki i miał kłopoty z policją."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boys use to make the curtain?",
+      "options": [
+        "Six bedsheets borrowed from rich families",
+        "Old coats",
+        "Pine branches"
+      ],
+      "answer": "Six bedsheets borrowed from rich families",
+      "explanation": "Pożyczyli sześć prześcieradeł od bogatych rodzin."
+    },
+    {
+      "type": "choice",
+      "question": "What did the pharmacist do at the end of his speech?",
+      "options": [
+        "He forgot his lines and shouted something silly.",
+        "He sang a song.",
+        "He fell off the stage."
+      ],
+      "answer": "He forgot his lines and shouted something silly.",
+      "explanation": "Zapomniał kwestii i krzyknął: „Long live the priest, yes indeed, sir!”."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zenobi do in the show?",
+      "options": [
+        "He recited a poem.",
+        "He copied sounds like a lion, a locomotive and animals.",
+        "He played the piano."
+      ],
+      "answer": "He copied sounds like a lion, a locomotive and animals.",
+      "explanation": "Zenobi wykorzystał swój talent i naśladował różne dźwięki."
+    },
+    {
+      "type": "choice",
+      "question": "Which role did Apasz play in the living pictures?",
+      "options": [
+        "A St. Bernard dog",
+        "A lion",
+        "Nero"
+      ],
+      "answer": "A St. Bernard dog",
+      "explanation": "Apasz zagrał bernardyna ratującego podróżnika."
+    },
+    {
+      "type": "choice",
+      "question": "Why was the third living picture funny?",
+      "options": [
+        "The fire chief watched a fire without moving.",
+        "The fire was real.",
+        "The crown was too big."
+      ],
+      "answer": "The fire chief watched a fire without moving.",
+      "explanation": "Człowiek, którego pracą jest gaszenie pożarów, spokojnie patrzył na „płonący Rzym”."
+    },
+    {
+      "type": "choice",
+      "question": "Why did they have to carry the old priest out?",
+      "options": [
+        "He was moved and tired after the four-hour show.",
+        "He fell ill.",
+        "He was angry."
+      ],
+      "answer": "He was moved and tired after the four-hour show.",
+      "explanation": "Ksiądz był tak wzruszony i zmęczony, że trzeba go było delikatnie wynieść."
+    },
+    {
+      "type": "choice",
+      "question": "The pharmacist ___ “Yes, indeed, sir” to the idea.",
+      "options": [
+        "had said",
+        "has say",
+        "was saying"
+      ],
+      "answer": "had said",
+      "explanation": "Past Perfect: „had said” – wcześniejsza czynność w przeszłości."
+    },
+    {
+      "type": "choice",
+      "question": "The town magician ___ a lady's ring in a trick.",
+      "options": [
+        "had lost",
+        "has lose",
+        "losed"
+      ],
+      "answer": "had lost",
+      "explanation": "„Lose – lost – lost” jest nieregularne. Past Perfect: „had lost”."
+    },
+    {
+      "type": "choice",
+      "question": "The old priest was led ___ and seated in the front.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer": "in",
+      "explanation": "„Lead in” znaczy „wprowadzić”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who acts in a play. Who is it?",
+      "options": [
+        "an actor",
+        "a pharmacist",
+        "a priest"
+      ],
+      "answer": "an actor",
+      "explanation": "Aktor to „an actor”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a large piece of cloth that hangs in front of a stage. What is it?",
+      "options": [
+        "a curtain",
+        "a blanket",
+        "a collar"
+      ],
+      "answer": "a curtain",
+      "explanation": "Kurtyna lub zasłona to „a curtain”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a day when people celebrate the saint they are named after. What is it?",
+      "options": [
+        "a name day",
+        "a funeral",
+        "a break"
+      ],
+      "answer": "a name day",
+      "explanation": "Imieniny to „name day”."
+    },
+    {
+      "type": "input",
+      "question": "The pharmacist's hair ___ ran down his face in the heat.",
+      "hint": "d__ (farba)",
+      "answer": "dye",
+      "explanation": "Farba do włosów to „hair dye”."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw even wrote ___ at night.",
+      "hint": "p____ (wiersze)",
+      "answer": "poems",
+      "explanation": "Liczba mnoga od „poem” to „poems”."
+    },
+    {
+      "type": "input",
+      "question": "Zenobi threw paper snow from a ___.",
+      "hint": "l_____ (drabina)",
+      "answer": "ladder",
+      "explanation": "Drabina to „ladder”."
+    },
+    {
+      "type": "input",
+      "question": "The audience went ___.",
+      "hint": "w___ (szalona)",
+      "answer": "wild",
+      "explanation": "„Go wild” znaczy „oszaleć z emocji”."
+    },
+    {
+      "type": "input",
+      "question": "The old priest was so moved and tired that they had to ___ him out gently.",
+      "hint": "c____ (nieść)",
+      "answer": "carry",
+      "explanation": "„Carry out” znaczy „wynieść”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Aptekarz powiedział, że ma pomysł.",
+      "words": [
+        "The",
+        "pharmacist",
+        "said",
+        "he",
+        "had",
+        "an",
+        "idea."
+      ],
+      "answer": "The pharmacist said he had an idea.",
+      "explanation": "Mowa zależna: „said he had”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy pracowali przez trzy dni jak szaleni.",
+      "words": [
+        "The",
+        "boys",
+        "worked",
+        "like",
+        "mad",
+        "for",
+        "three",
+        "days."
+      ],
+      "answer": "The boys worked like mad for three days.",
+      "explanation": "„Like mad” znaczy „jak szaleni”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pokój był pełen ludzi.",
+      "words": [
+        "The",
+        "room",
+        "was",
+        "full",
+        "of",
+        "people."
+      ],
+      "answer": "The room was full of people.",
+      "explanation": "„Be full of” znaczy „być pełnym czegoś”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ksiądz ukrył twarz, wzruszony.",
+      "words": [
+        "The",
+        "priest",
+        "hid",
+        "his",
+        "face,",
+        "overwhelmed."
+      ],
+      "answer": "The priest hid his face, overwhelmed.",
+      "explanation": "„Hide – hid – hidden” jest nieregularne."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Przedstawienie trwało cztery godziny.",
+      "words": [
+        "The",
+        "show",
+        "lasted",
+        "four",
+        "hours."
+      ],
+      "answer": "The show lasted four hours.",
+      "explanation": "„Last” oznacza „trwać”."
+    }
+  ]
+}
