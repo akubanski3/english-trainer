@@ -1,0 +1,297 @@
+{
+  "title": "Feasts, Thieves and a Surprise",
+  "story": [
+    "For three days there was a great [party|przyjęcie] in the little house. A [huge|ogromna] [cook|kucharka], Mrs. Moczydlowska, [arrived|przybyła] and made [wonderful|wspaniałe] [meals|posiłki]. The boys wanted to go, but nobody [let them|pozwolił im]. At last, on the fourth day, they said [goodbye|pożegnać się]. Zdzislaw [taught|nauczył] the owner and the painters the names of the nine [Muses|Muzy] with a [silly|głupi] [verse|wierszyk], and everyone [cried|płakał] when the boys left. Mrs. Moczydlowska cried [loudest|najgłośniej]. She had also [secretly|potajemnie] [filled|napełniła] their [backpacks|plecaki] with half her [pantry|spiżarnia], so the bags were [heavy|ciężkie]. Zbyszek had [visited|odwiedzał] Apasz every evening and [fed|karmił] him the best [meat|mięso].",
+    "That same day, the boys stopped at a [clear|czysta] river for dinner and a [swim|kąpiel]. They jumped in and [splashed|pluskali się] like young [hippos|hipopotamy], and Zbyszek, who [grew up|dorastał] by the Vistula, swam like a [fish|ryba]. After a long time they [climbed out|wyszli] and found... [nothing|nic]. Their backpacks, [clothes|ubrania] and [money|pieniądze] were [gone|zniknęły]! They ran up and down the [bank|brzeg]. They were [naked|nadzy], hungry, and [far from home|daleko od domu]. They [quarreled|pokłócili się], then said sorry, and then Zbyszek sat down and [nearly|prawie] cried. They found only Zenobi's [hat|kapelusz] and one little [pin|szpilka].",
+    "They had no [choice|wybór] but to walk to the next village. A crowd of [screaming|wrzeszczących] children, [barking|szczekających] dogs and [surprised|zdziwionych] [grown-ups|dorosłych] followed three naked boys down the village [street|ulica]. They found the village [headman|wójt], who looked at them with [round eyes|okrągłe oczy] and said only one thing: “Show me your [papers|dokumenty].” “We have no papers, our clothes were [stolen|skradzione]!” “I understand,” said the headman, “but show me your papers.” It could have gone on [forever|w nieskończoność].",
+    "Then a little [shepherd|pastuch] boy ran in: “In the forest a big black dog is sitting on a man and won't let him go!” “Apasz!” [shouted|krzyknęli] all three boys. The whole village [followed|podążyła za] them to the forest. And there it was: Apasz, sitting on the [thief|złodziej], with all the clothes and backpacks [lying around|leżące wokół]. [Somehow|jakoś] Apasz had [caught|złapał] the thief and would not let him go. Zbyszek [pulled|odciągnął] the dog off the thief, who ran away.",
+    "That day Zdzislaw and Zenobi [officially|oficjalnie] [forgave|wybaczyli] Apasz for the hen. They made a little [ceremony|ceremonia], and each [shook|uścisnął] the dog's [paw|łapa]. Apasz, who had done nothing special in his own [opinion|zdanie], was surprised, but he [wagged his tail|zamerdał ogonem]. When they [unpacked|rozpakowali] the food, they found something else: a [letter|list] and a fifty-zloty [banknote|banknot], put there by the kind owner of the haunted house. “For your [victory|zwycięstwo] over [hell|piekło],” he wrote. “When you are [rich|bogaci], give it to someone [poorer|biedniejszy].”",
+    "A [forester|leśnik] with a [double-barrelled gun|dwururka] came by and [warned|ostrzegł] them that a mad black dog was [biting|gryzie] people in the [area|okolica], and he had two [bullets|kule] for it. Apasz had [hidden|ukrył się] before the man arrived, because he [smelled|wyczuł] the gun from far away. The boys [thanked|podziękowali] the forester and walked away [quickly|szybko] in the other [direction|kierunek]."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "How long did the party in the little house last before the boys left?",
+      "options": [
+        "Three days",
+        "One week",
+        "One day"
+      ],
+      "answer": "Three days",
+      "explanation": "Przyjęcie trwało trzy dni, a czwartego dnia chłopcy się pożegnali."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw teach the owner and the painters?",
+      "options": [
+        "The names of the nine Muses",
+        "How to swim",
+        "A song about Apasz"
+      ],
+      "answer": "The names of the nine Muses",
+      "explanation": "Zdzisław nauczył ich imion dziewięciu Muz za pomocą głupiego wierszyka."
+    },
+    {
+      "type": "choice",
+      "question": "What did Mrs. Moczydlowska secretly do?",
+      "options": [
+        "She filled their backpacks with food.",
+        "She stole their money.",
+        "She wrote them a letter."
+      ],
+      "answer": "She filled their backpacks with food.",
+      "explanation": "Po cichu napełniła ich plecaki połową swojej spiżarni."
+    },
+    {
+      "type": "choice",
+      "question": "What happened when the boys came out of the river?",
+      "options": [
+        "It started to rain.",
+        "Their backpacks, clothes and money were gone.",
+        "Apasz was gone."
+      ],
+      "answer": "Their backpacks, clothes and money were gone.",
+      "explanation": "Plecaki, ubrania i pieniądze zniknęły."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boys find on the bank?",
+      "options": [
+        "Zenobi's hat and one little pin",
+        "Their boots",
+        "A letter"
+      ],
+      "answer": "Zenobi's hat and one little pin",
+      "explanation": "Znaleźli tylko kapelusz Zenobiego i jedną szpilkę."
+    },
+    {
+      "type": "choice",
+      "question": "What did the village headman keep asking for?",
+      "options": [
+        "Money",
+        "Their papers",
+        "Their names"
+      ],
+      "answer": "Their papers",
+      "explanation": "Wójt powtarzał: „Show me your papers” – chciał zobaczyć dokumenty."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the shepherd boy run in?",
+      "options": [
+        "A big black dog was sitting on a man in the forest.",
+        "A fire started in the village.",
+        "He lost his sheep."
+      ],
+      "answer": "A big black dog was sitting on a man in the forest.",
+      "explanation": "Chłopiec opowiedział, że w lesie wielki czarny pies siedzi na człowieku."
+    },
+    {
+      "type": "choice",
+      "question": "What did the owner of the haunted house put in the backpack?",
+      "options": [
+        "A map",
+        "A letter and a fifty-zloty banknote",
+        "A pistol"
+      ],
+      "answer": "A letter and a fifty-zloty banknote",
+      "explanation": "W plecaku był list i banknot pięćdziesięciozłotowy. Właściciel napisał, żeby oddać pieniądze komuś biedniejszemu."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Apasz hide before the forester arrived?",
+      "options": [
+        "He smelled the gun from far away.",
+        "He was tired.",
+        "He wanted to find the thief."
+      ],
+      "answer": "He smelled the gun from far away.",
+      "explanation": "Apasz wyczuł strzelbę z daleka."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the boys walk away quickly from the forester?",
+      "options": [
+        "They were late.",
+        "They wanted to protect Apasz.",
+        "They were afraid of the thief."
+      ],
+      "answer": "They wanted to protect Apasz.",
+      "explanation": "Leśnik szukał wściekłego czarnego psa, czyli Apasza, więc chłopcy odeszli w przeciwną stronę."
+    },
+    {
+      "type": "choice",
+      "question": "They found nothing. Their backpacks ___ gone.",
+      "options": [
+        "were",
+        "was",
+        "be"
+      ],
+      "answer": "were",
+      "explanation": "Podmiot „backpacks” jest w liczbie mnogiej, więc używamy „were”."
+    },
+    {
+      "type": "choice",
+      "question": "The village headman said: “Show ___ your papers.”",
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "answer": "me",
+      "explanation": "Po czasowniku używamy zaimka dopełnienia: „show me”."
+    },
+    {
+      "type": "choice",
+      "question": "Our clothes ___ stolen!",
+      "options": [
+        "were",
+        "have",
+        "did"
+      ],
+      "answer": "were",
+      "explanation": "Strona bierna w Past Simple: „were stolen”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who looks after sheep. Who is it?",
+      "options": [
+        "a shepherd",
+        "a forester",
+        "a headman"
+      ],
+      "answer": "a shepherd",
+      "explanation": "Pastuch to „shepherd”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who works in the forest and looks after it. Who is it?",
+      "options": [
+        "a forester",
+        "a thief",
+        "a cook"
+      ],
+      "answer": "a forester",
+      "explanation": "Leśnik to „forester”."
+    },
+    {
+      "type": "choice",
+      "question": "A dog does this with its tail when it is happy. What is it?",
+      "options": [
+        "It wags it.",
+        "It pulls it.",
+        "It bites it."
+      ],
+      "answer": "It wags it.",
+      "explanation": "Pies merda ogonem: „wags its tail”."
+    },
+    {
+      "type": "input",
+      "question": "The boys jumped in and ___ like young hippos.",
+      "hint": "s_______ (pluskać się)",
+      "answer": "splashed",
+      "explanation": "Pluskać się to „splash”, w Past Simple „splashed”."
+    },
+    {
+      "type": "input",
+      "question": "They were ___, hungry, and far from home.",
+      "hint": "n____ (nadzy)",
+      "answer": "naked",
+      "explanation": "Nagi to „naked”."
+    },
+    {
+      "type": "input",
+      "question": "Each boy shook the dog's ___.",
+      "hint": "p__ (łapa)",
+      "answer": "paw",
+      "explanation": "Łapa psa lub kota to „paw”."
+    },
+    {
+      "type": "input",
+      "question": "The forester had a double-barrelled ___.",
+      "hint": "g__ (strzelba)",
+      "answer": "gun",
+      "explanation": "Strzelba to „gun”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek pulled the dog off the ___.",
+      "hint": "t____ (złodziej)",
+      "answer": "thief",
+      "explanation": "Liczba mnoga od „thief” to „thieves”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Przez trzy dni było wielkie przyjęcie.",
+      "words": [
+        "For",
+        "three",
+        "days",
+        "there",
+        "was",
+        "a",
+        "great",
+        "party."
+      ],
+      "answer": "For three days there was a great party.",
+      "explanation": "„For three days” oznacza „przez trzy dni”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy zatrzymali się nad czystą rzeką.",
+      "words": [
+        "The",
+        "boys",
+        "stopped",
+        "at",
+        "a",
+        "clear",
+        "river."
+      ],
+      "answer": "The boys stopped at a clear river.",
+      "explanation": "„Stop at” znaczy „zatrzymać się przy czymś”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Nie mamy dokumentów.",
+      "words": [
+        "We",
+        "have",
+        "no",
+        "papers."
+      ],
+      "answer": "We have no papers.",
+      "explanation": "„No papers” znaczy „żadnych dokumentów”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz złapał złodzieja.",
+      "words": [
+        "Apasz",
+        "had",
+        "caught",
+        "the",
+        "thief."
+      ],
+      "answer": "Apasz had caught the thief.",
+      "explanation": "Past Perfect: „had caught”. „Catch – caught – caught”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy szybko odeszli w drugą stronę.",
+      "words": [
+        "The",
+        "boys",
+        "walked",
+        "away",
+        "quickly",
+        "in",
+        "the",
+        "other",
+        "direction."
+      ],
+      "answer": "The boys walked away quickly in the other direction.",
+      "explanation": "„Walk away” znaczy „odejść”, a „quickly” opisuje jak."
+    }
+  ]
+}
