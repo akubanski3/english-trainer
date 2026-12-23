@@ -1,0 +1,304 @@
+{
+  "title": "The Haunted House",
+  "story": [
+    "In a [sleepy|senne] little [town|miasteczko], where the [clock|zegar] on the [tower|wieża] had been [stopped|zatrzymany] by a [crow|wrona] sitting on the [hand|wskazówka] and nobody had [noticed|zauważył], the boys ate a [poor|marny] dinner in a very dirty [restaurant|restauracja]. There a [nervous|zdenerwowany] man came to their table. He kept [grabbing|chwytać się za] his head with both hands, as if it might [split|pęknąć].",
+    "“I am not a [madman|szaleniec],” he said. “My head just hurts from [worry|zmartwienie]. My [uncle|wujek] died and left me a beautiful house in the [forest|las] by the river. I came a month ago and [ran away|uciekłem] the very first night. There are [devils|diabły] in the house! Chairs [fly|latają], things [howl|wyją] and cry, my bed stood up on its legs. I [hired|wynająłem] a [carpenter|stolarz] and a [gravedigger|grabarz] to sleep there. One came back with a green face, the other with a black one. I [announced|ogłosiłem] a [reward|nagroda] for anyone who stays there until morning. You look [brave|odważni], young men. Please help me!”",
+    "The boys talked it over in [whispers|szeptem]. They were [afraid|przestraszeni], but they were also hungry for [adventure|przygoda] and for the reward. “We will go,” said Zenobi [at last|w końcu]. The man almost cried with [joy|radość]. He gave them a [basket|kosz] of [ham|szynka], bread, [sardines|sardynki] and apples, and some [candles|świece], and even an old broken [pistol|pistolet].",
+    "At [sunset|zachód słońca] they reached a pretty little house under the forest. Inside everything was quiet and [dusty|zakurzony]. On the wall hung a [terrible|okropny] [painting|obraz] of a [wild boar|dzik] attacked by dogs: the boar looked like a [camel|wielbłąd] and the dogs like [dinosaurs|dinozaury], one pink, one [orange|pomarańczowy]. [Upstairs|na piętrze] the door was [locked|zamknięte na klucz].",
+    "They opened the windows, [lit|zapalili] a candle, and sat down to eat. Zbyszek opened a [tin|puszka] of sardines. At that moment a terrible [roar|ryk] filled the house. Something black flew out of the dark [hall|korytarz] and [knocked|wybiło] the tin from his hands and the candle out. The boys [screamed|krzyknęli]. Their legs would not move. More [crashes|trzaski], howls and [banging|walenie] [followed|nastąpiły].",
+    "Zbyszek lit the candle again. Light helped them. Zenobi [picked up|podniósł] the black thing: a [dead|martwa] crow. Then a [boot|but] flew in. “Hold the candle!” said Zdzislaw. And then Zenobi, in his [terror|przerażenie], did the most [surprising|zaskakującą] thing in his life. He opened his [mouth|usta] and let out a roar so big the [plaster|tynk] fell from the [ceiling|sufit]. Then he [bleated|beczał] like a [desperate|zdesperowana] [sheep|owca], barked, meowed, [clucked|gdakał] like a mad hen, and [squealed|kwiczał] like a pig. [Silence|cisza] followed. The devils were so [astonished|zdumieni] they stopped.",
+    "“We will [shoot|strzelimy]!” Zdzislaw shouted, [waving|machając] the pistol. “[Kiss a dog's nose|pocałuj psa w nos]!” a [voice|głos] answered from the dark, in a very [human|ludzki] [tone|ton]. The boys laughed with [relief|ulga]. These were people!",
+    "Zenobi [stepped forward|postąpił naprzód] with the candle and [cried out|zawołał] in joy: “Mister Rafal!” Two young men came out of the dark hall. One was a [neighbor|sąsiad] of Zenobi's from Warsaw. They were two poor [painters|malarze], Rafal and Felek, who had found the [empty|pusty] house and lived in it for three weeks [without paying|nie płacąc]. When the [owner|właściciel] came, they had [scared him away|przestraszyli go], not knowing who he was. “We are [sorry|przepraszamy] about the crow,” said Felek. “You throw what you have in your hand.” Then the painters saw the food and [rushed at|rzucili się na] it like [starving|głodujące] [wolves|wilki]. Zbyszek quietly threw some of his own food out of the window for Apasz.",
+    "In the morning Zenobi told the owner [everything|wszystko]. The owner opened his mouth wider and wider, but he did not [clutch|chwycić się za] his head even once. “[Forgive|wybaczyć] them?” he cried. “I will [hug|uściskać] them!” And he did, and the painters, who had been about to [flee|uciec], were [amazed|zdumieni]. The owner loved [artists|artyści]. “Because I paint too!” he said [proudly|z dumą]. He ran into the house and [carried out|wyniósł] his own picture: green and pink dogs killing a wild boar that looked like a camel. It was just like the terrible picture on the wall. “Do you understand now?” he asked proudly."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why had the clock on the tower stopped?",
+      "options": [
+        "A crow was sitting on the hand.",
+        "The tower was broken.",
+        "Nobody had wound it."
+      ],
+      "answer": "A crow was sitting on the hand.",
+      "explanation": "Zegar zatrzymała wrona siedząca na wskazówce, a nikt tego nie zauważył."
+    },
+    {
+      "type": "choice",
+      "question": "What did the nervous man say about his house?",
+      "options": [
+        "It was full of devils.",
+        "It was too small.",
+        "It was in the city centre."
+      ],
+      "answer": "It was full of devils.",
+      "explanation": "Mężczyzna twierdził, że w domu są diabły: latają krzesła, coś wyje i płacze."
+    },
+    {
+      "type": "choice",
+      "question": "What happened to the carpenter and the gravedigger?",
+      "options": [
+        "They stayed there until morning.",
+        "They came back with a green and a black face.",
+        "They bought the house."
+      ],
+      "answer": "They came back with a green and a black face.",
+      "explanation": "Jeden wrócił z zieloną twarzą, drugi z czarną."
+    },
+    {
+      "type": "choice",
+      "question": "What did the man give the boys?",
+      "options": [
+        "Food, candles and an old broken pistol",
+        "Money and a map",
+        "A dog and a tent"
+      ],
+      "answer": "Food, candles and an old broken pistol",
+      "explanation": "Dostali kosz jedzenia, świece i stary zepsuty pistolet."
+    },
+    {
+      "type": "choice",
+      "question": "What was strange about the painting on the wall?",
+      "options": [
+        "The boar looked like a camel and the dogs like dinosaurs.",
+        "It showed the boys.",
+        "It was very small."
+      ],
+      "answer": "The boar looked like a camel and the dogs like dinosaurs.",
+      "explanation": "Dzik wyglądał jak wielbłąd, a psy jak dinozaury, jeden różowy, drugi pomarańczowy."
+    },
+    {
+      "type": "choice",
+      "question": "What was the black thing that flew out of the dark hall?",
+      "options": [
+        "A bat",
+        "A dead crow",
+        "A boot"
+      ],
+      "answer": "A dead crow",
+      "explanation": "Zenobi podniósł czarną rzecz: to była martwa wrona."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zenobi do in his terror?",
+      "options": [
+        "He ran away.",
+        "He copied many animal sounds.",
+        "He hid under the table."
+      ],
+      "answer": "He copied many animal sounds.",
+      "explanation": "Zenobi ryknął, beczał jak owca, szczekał, miauczał, gdakał i kwiczał. To jego talent naśladowania dźwięków."
+    },
+    {
+      "type": "choice",
+      "question": "Who were the “devils”?",
+      "options": [
+        "Two poor painters",
+        "The owner's uncle",
+        "Two crows"
+      ],
+      "answer": "Two poor painters",
+      "explanation": "Diabłami okazali się dwaj biedni malarze, Rafał i Felek."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the owner hug the painters in the end?",
+      "options": [
+        "He loved artists and painted too.",
+        "He was afraid of them.",
+        "He wanted to sell them the house."
+      ],
+      "answer": "He loved artists and painted too.",
+      "explanation": "Właściciel kochał artystów, bo sam malował."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zbyszek throw some food out of the window?",
+      "options": [
+        "It was bad.",
+        "It was for Apasz.",
+        "He was not hungry."
+      ],
+      "answer": "It was for Apasz.",
+      "explanation": "Zbyszek po cichu wyrzucił jedzenie przez okno dla Apasza."
+    },
+    {
+      "type": "choice",
+      "question": "The boys ___ a poor dinner in a dirty restaurant.",
+      "options": [
+        "ate",
+        "eated",
+        "eaten"
+      ],
+      "answer": "ate",
+      "explanation": "„Eat – ate – eaten” to czasownik nieregularny. W Past Simple: „ate”."
+    },
+    {
+      "type": "choice",
+      "question": "My uncle died and ___ me a beautiful house.",
+      "options": [
+        "left",
+        "leaved",
+        "lefted"
+      ],
+      "answer": "left",
+      "explanation": "„Leave – left – left” to czasownik nieregularny."
+    },
+    {
+      "type": "choice",
+      "question": "The clock ___ stopped by a crow.",
+      "options": [
+        "had been",
+        "has be",
+        "was being"
+      ],
+      "answer": "had been",
+      "explanation": "Strona bierna w Past Perfect: „had been stopped”."
+    },
+    {
+      "type": "choice",
+      "question": "He kept ___ his head with both hands.",
+      "options": [
+        "grabbing",
+        "to grab",
+        "grabbed"
+      ],
+      "answer": "grabbing",
+      "explanation": "Po „keep” używamy formy z -ing: „kept grabbing”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who digs graves. Who is it?",
+      "options": [
+        "a gravedigger",
+        "a carpenter",
+        "a painter"
+      ],
+      "answer": "a gravedigger",
+      "explanation": "Grabarz to „gravedigger”."
+    },
+    {
+      "type": "choice",
+      "question": "This is money you get for doing something good or helpful. What is it?",
+      "options": [
+        "a reward",
+        "a basket",
+        "a tin"
+      ],
+      "answer": "a reward",
+      "explanation": "Nagroda to „a reward”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek opened a ___ of sardines.",
+      "hint": "t__ (puszka)",
+      "answer": "tin",
+      "explanation": "Puszka konserwy to „tin” (także „can”)."
+    },
+    {
+      "type": "input",
+      "question": "Plaster fell from the ___.",
+      "hint": "c______ (sufit)",
+      "answer": "ceiling",
+      "explanation": "Sufit to „ceiling”."
+    },
+    {
+      "type": "input",
+      "question": "He ___ like a desperate sheep.",
+      "hint": "b______ (beczeć, w czasie przeszłym)",
+      "answer": "bleated",
+      "explanation": "Beczenie owcy to „bleat”, w Past Simple „bleated”."
+    },
+    {
+      "type": "input",
+      "question": "The painters rushed at the food like starving ___.",
+      "hint": "w_____ (wilki)",
+      "answer": "wolves",
+      "explanation": "Liczba mnoga od „wolf” to „wolves”."
+    },
+    {
+      "type": "input",
+      "question": "The owner opened his mouth wider and ___.",
+      "hint": "w____ (coraz szerzej)",
+      "answer": "wider",
+      "explanation": "„Wider and wider” znaczy „coraz szerzej”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Biedny malarz mieszkał w pustym domu.",
+      "words": [
+        "A",
+        "poor",
+        "painter",
+        "lived",
+        "in",
+        "an",
+        "empty",
+        "house."
+      ],
+      "answer": "A poor painter lived in an empty house.",
+      "explanation": "Przymiotniki stoją przed rzeczownikiem: „poor painter”, „empty house”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy usiedli, żeby zjeść.",
+      "words": [
+        "The",
+        "boys",
+        "sat",
+        "down",
+        "to",
+        "eat."
+      ],
+      "answer": "The boys sat down to eat.",
+      "explanation": "„Sit – sat – sat”. „Sit down” znaczy „usiąść”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Na ścianie wisiał okropny obraz.",
+      "words": [
+        "On",
+        "the",
+        "wall",
+        "hung",
+        "a",
+        "terrible",
+        "painting."
+      ],
+      "answer": "On the wall hung a terrible painting.",
+      "explanation": "Inwersja po okoliczniku miejsca: „On the wall hung...”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wszyscy zaśmiali się z ulgą.",
+      "words": [
+        "They",
+        "all",
+        "laughed",
+        "with",
+        "relief."
+      ],
+      "answer": "They all laughed with relief.",
+      "explanation": "„With relief” znaczy „z ulgą”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Właściciel wybiegł z domu z własnym obrazem.",
+      "words": [
+        "The",
+        "owner",
+        "ran",
+        "out",
+        "of",
+        "the",
+        "house",
+        "with",
+        "his",
+        "own",
+        "picture."
+      ],
+      "answer": "The owner ran out of the house with his own picture.",
+      "explanation": "„Run – ran – run”. „Ran out of” znaczy „wybiegł z”."
+    }
+  ]
+}
