@@ -1,0 +1,283 @@
+{
+  "title": "The Way Home",
+  "story": [
+    "The last day of the holidays came too soon. After breakfast Zdzislaw stood up to give a [farewell|pożegnalne] [speech|przemówienie]. He thanked the old gentleman, Irena and Zygmunt for their [kindness|dobroć], and said that [although|chociaż] they were leaving, their [hearts|serca] were staying [behind|na miejscu]. “We came poor, and we leave [rich|bogaci], because we have won your hearts.” The grandfather [lowered|opuścił] his head. Irena wiped her [tears|łzy]. Zygmunt threw himself into the arms of his friends.",
+    "Then the doctor's [noisy|hałaśliwy] car was [loaded|załadowany]. Apasz, now as fat as a [pasha|basza], said goodbye to Irena with great [feeling|uczucie]. He kissed her hands. She [begged|błagała] him to stay. He looked from her to Zbyszek and back, and in his eyes was written: “You are very kind, and I love you, but him I love more than the whole world.” With one jump he [leaped|wskoczył] into the car. The car [coughed|zakasłał], shook and [rattled away|odjechał z hałasem].",
+    "They rested one day in the doctor's home. When they left, the doctor shouted, “Go away, you [mules|muły], you [savages|dzikusy]!” and wiped his glasses [fiercely|gwałtownie]. At the door he grabbed them one more time and [rubbed|potarł] their heads. “I will not come to the station,” he called. “I cannot [ruin|zniszczyć] my [reputation|reputacja] by being seen with [scoundrels|łobuzy].”",
+    "Apasz [traveled|podróżował] in a [separate|osobnym] wagon, [shrugging|wzruszając ramionami] at such strange human [customs|zwyczaje]. The boys sat in a third-class [compartment|przedział], all talking at the same time. Zenobi said, “What a wonderful [invention|wynalazek] the railway is!” Zdzislaw told a joke about a man who thought a train could go to Vilnius and to Krakow at the same time. Then he looked at his [wrist|nadgarstek] and screamed.",
+    "“What happened?” “I have a [silver|srebrny] [watch|zegarek]! We were starving, we sold our shirts and boots, and I had a watch on my wrist [all along|przez cały czas]! Kill me, Zenobi!” “That [reminds me of|przypomina mi] a story,” said Zenobi with an [evil|złośliwy] smile. “A man lost his [waistcoat|kamizelka] and looked for it for a whole year. Then he found it: he had put it on under his shirt.”",
+    "The door opened. “[Tickets|bilety], please!” said the [conductor|konduktor]. “Daddy!” screamed Zenobi. The old conductor looked up and his [moustache|wąsy] began to [tremble|drżeć]. “First the tickets, then the [greetings|powitania],” he said [sternly|surowo], and nearly [punched a hole|przebił dziurę] in his own son's hand with his ticket [punch|kasownik].",
+    "So [ended|zakończyła się] the summer [journey|podróż] of the Three Z's, and their dog. The End"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Who gave a farewell speech?",
+      "options": [
+        "Zdzislaw",
+        "Zenobi",
+        "The grandfather"
+      ],
+      "answer": "Zdzislaw",
+      "explanation": "Po śniadaniu Zdzisław wstał i wygłosił pożegnalne przemówienie."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw say about the boys' hearts?",
+      "options": [
+        "They were staying behind.",
+        "They were broken.",
+        "They were heavy."
+      ],
+      "answer": "They were staying behind.",
+      "explanation": "Powiedział, że chociaż wyjeżdżają, ich serca zostają."
+    },
+    {
+      "type": "choice",
+      "question": "What did Apasz do when Irena begged him to stay?",
+      "options": [
+        "He jumped into the car.",
+        "He hid in the kennel.",
+        "He bit her hand."
+      ],
+      "answer": "He jumped into the car.",
+      "explanation": "Apasz kochał Zbyszka bardziej niż cały świat i wskoczył do samochodu."
+    },
+    {
+      "type": "choice",
+      "question": "What did the doctor shout when the boys left?",
+      "options": [
+        "“Go away, you mules, you savages!”",
+        "“Come back soon!”",
+        "“Good luck!”"
+      ],
+      "answer": "“Go away, you mules, you savages!”",
+      "explanation": "Lekarz udawał surowego, ale tak naprawdę ukrywał wzruszenie."
+    },
+    {
+      "type": "choice",
+      "question": "Why would the doctor not come to the station?",
+      "options": [
+        "He did not want to ruin his reputation.",
+        "He was ill.",
+        "He had no car."
+      ],
+      "answer": "He did not want to ruin his reputation.",
+      "explanation": "To żart: nie chciał, by widziano go z „łobuzami”."
+    },
+    {
+      "type": "choice",
+      "question": "How did Apasz travel?",
+      "options": [
+        "In a separate wagon",
+        "In the compartment with the boys",
+        "On the roof"
+      ],
+      "answer": "In a separate wagon",
+      "explanation": "Apasz jechał osobnym wagonem i wzruszał ramionami na ludzkie zwyczaje."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw find on his wrist?",
+      "options": [
+        "A silver watch",
+        "A ticket",
+        "A letter"
+      ],
+      "answer": "A silver watch",
+      "explanation": "Miał srebrny zegarek przez cały czas, a sprzedawali koszule i buty."
+    },
+    {
+      "type": "choice",
+      "question": "What was Zenobi's story about?",
+      "options": [
+        "A man who lost his waistcoat and had put it on under his shirt",
+        "A man who lost his dog",
+        "A man who missed a train"
+      ],
+      "answer": "A man who lost his waistcoat and had put it on under his shirt",
+      "explanation": "Opowiedział żart o kamizelce założonej pod koszulą, bo Zdzisław szukał zegarka, który miał na ręce."
+    },
+    {
+      "type": "choice",
+      "question": "Who was the conductor on the train?",
+      "options": [
+        "Zenobi's father",
+        "Zdzislaw's father",
+        "The doctor"
+      ],
+      "answer": "Zenobi's father",
+      "explanation": "Konduktor okazał się ojcem Zenobiego."
+    },
+    {
+      "type": "choice",
+      "question": "What did the old conductor ask for first?",
+      "options": [
+        "The tickets",
+        "A hug",
+        "The dog"
+      ],
+      "answer": "The tickets",
+      "explanation": "„First the tickets, then the greetings” – najpierw bilety, potem powitania."
+    },
+    {
+      "type": "choice",
+      "question": "The doctor ___ their heads one more time.",
+      "options": [
+        "rubbed",
+        "rubbing",
+        "rub"
+      ],
+      "answer": "rubbed",
+      "explanation": "Past Simple: „rubbed”. Podwajamy „b”."
+    },
+    {
+      "type": "choice",
+      "question": "Zdzislaw told a joke ___ a man.",
+      "options": [
+        "about",
+        "to",
+        "at"
+      ],
+      "answer": "about",
+      "explanation": "„A joke about someone” znaczy „żart o kimś”."
+    },
+    {
+      "type": "choice",
+      "question": "What a wonderful invention the railway ___!",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "explanation": "Wykrzyknienie: „What a ... the railway is!”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a paper that you buy to travel on a train. What is it?",
+      "options": [
+        "a ticket",
+        "a watch",
+        "a speech"
+      ],
+      "answer": "a ticket",
+      "explanation": "Bilet to „a ticket”."
+    },
+    {
+      "type": "choice",
+      "question": "This is the hair that grows above a man's mouth. What is it?",
+      "options": [
+        "a moustache",
+        "a waistcoat",
+        "a wrist"
+      ],
+      "answer": "a moustache",
+      "explanation": "Wąsy to „a moustache”."
+    },
+    {
+      "type": "input",
+      "question": "The boys sat in a third-class ___.",
+      "hint": "c__________ (przedział)",
+      "answer": "compartment",
+      "explanation": "Przedział w pociągu to „compartment”."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw had a watch on his ___.",
+      "hint": "w____ (nadgarstek)",
+      "answer": "wrist",
+      "explanation": "Nadgarstek to „wrist”."
+    },
+    {
+      "type": "input",
+      "question": "Apasz traveled in a ___ wagon.",
+      "hint": "s_______ (osobny)",
+      "answer": "separate",
+      "explanation": "Osobny to „separate”."
+    },
+    {
+      "type": "input",
+      "question": "The conductor looked up and his moustache began to ___.",
+      "hint": "t______ (drżeć)",
+      "answer": "tremble",
+      "explanation": "„Tremble” znaczy „drżeć”."
+    },
+    {
+      "type": "input",
+      "question": "“Tickets, ___!” said the conductor.",
+      "hint": "p_____ (proszę)",
+      "answer": "please",
+      "explanation": "„Please” znaczy „proszę”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ostatni dzień wakacji nadszedł za szybko.",
+      "words": [
+        "The",
+        "last",
+        "day",
+        "of",
+        "the",
+        "holidays",
+        "came",
+        "too",
+        "soon."
+      ],
+      "answer": "The last day of the holidays came too soon.",
+      "explanation": "„Come – came – come”. „Too soon” znaczy „za wcześnie”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zdzisław wygłosił pożegnalne przemówienie.",
+      "words": [
+        "Zdzislaw",
+        "gave",
+        "a",
+        "farewell",
+        "speech."
+      ],
+      "answer": "Zdzislaw gave a farewell speech.",
+      "explanation": "„Give a speech” znaczy „wygłosić przemówienie”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Samochód zakasłał i odjechał.",
+      "words": [
+        "The",
+        "car",
+        "coughed",
+        "and",
+        "rattled",
+        "away."
+      ],
+      "answer": "The car coughed and rattled away.",
+      "explanation": "Dwa czasowniki połączone „and”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Konduktor spojrzał w górę.",
+      "words": [
+        "The",
+        "conductor",
+        "looked",
+        "up."
+      ],
+      "answer": "The conductor looked up.",
+      "explanation": "„Look up” znaczy „spojrzeć w górę”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Tak zakończyła się letnia podróż.",
+      "words": [
+        "So",
+        "ended",
+        "the",
+        "summer",
+        "journey."
+      ],
+      "answer": "So ended the summer journey.",
+      "explanation": "Inwersja w stylu literackim: „So ended...”."
+    }
+  ]
+}

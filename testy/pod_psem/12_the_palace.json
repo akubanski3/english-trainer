@@ -1,0 +1,292 @@
+{
+  "title": "The Palace",
+  "story": [
+    "A boy about their age stood there, [richly|bogato] dressed, with beautiful but [spiteful|złośliwe] eyes. His name was Zygmunt. He shouted until an old [gentleman|dżentelmen] came out of the [bushes|krzaki], tall, well dressed and [calm|spokojny], with thick [eyebrows|brwi] and a kind face.",
+    "“We climbed in by [accident|przypadek] and we are sorry,” said Zenobi. “We only wanted to rest. We are [schoolboys|uczniowie].” “Thieves!” screamed Zygmunt. At that, Zenobi, who had had [enough|dość], hit him in the [ribs|żebra]. Zygmunt screamed. “Now [defend yourself|broń się],” said the old man calmly. The [fight|bójka] did not last long. Zygmunt flew through the air and [landed|wylądował] with his nose in the grass. Apasz, who had been [angrily|ze złością] watching, was about to bite the boy when Zbyszek [held him back|powstrzymał go].",
+    "The old man [led|poprowadził] the three boys to a big white house with [columns|kolumny]. On the [porch|ganek] sat a girl, and when she saw them, she laughed. “Which one of you ate my [breakfast|śniadanie]?” “Apasz!” the three shouted. It was the girl with the green cap who had given them a ride in the car! Her name was Irena. Zygmunt was her younger [brother|brat] and the grandfather's [grandson|wnuk]. She [introduced|przedstawiła] them to the old man, and the old gentleman understood that these were the famous young [actors|aktorzy] and the [hero|bohater] from the [newspaper|gazeta].",
+    "The old [servant|służący], Walenty, was [shocked|zszokowany] when the three boys [shook his hand|uścisnęli mu rękę]. “I am only a servant,” he said. “So?” said Zdzislaw. “My father is a shoemaker,” said Zbyszek. “Mine is a [conductor|konduktor], but only on a slow train,” said Zenobi. Soon there was a [feast|uczta] for the starving boys and boots for Zdzislaw. Apasz got a [royal|królewskie] [reception|powitanie] in the dog [kennel|buda], where he soon became [king|król] of all the fat, [spoiled|rozpieszczone] dogs, and ate five [cutlets|kotlety] from the kitchen.",
+    "The grandfather [invited|zaprosił] them to stay until the end of the holidays. But Zygmunt [hated|nienawidził] them. That night, Zbyszek jumped out of bed: a [hedgehog|jeż] lay in it. In Zdzislaw's bed there were [nettles|pokrzywy], and in Zenobi's, a [basin|miska] of water. The next day at lunch, Zygmunt shouted that he should be [served|obsłużony] first, and when his grandfather sent him to his room, he threw a heavy [paperweight|przycisk do papieru] at his sister Irena. The grandfather's face was sad. “[Forgive|wybaczcie] him,” he told the boys. “He is not [evil|zły], only [unbearable|nieznośny].”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What was Zygmunt like?",
+      "options": [
+        "A richly dressed boy with spiteful eyes",
+        "A shy boy with glasses",
+        "A kind servant"
+      ],
+      "answer": "A richly dressed boy with spiteful eyes",
+      "explanation": "Zygmunt był bogato ubrany i miał piękne, ale złośliwe oczy."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zygmunt scream when he saw the boys?",
+      "options": [
+        "“Thieves!”",
+        "“Welcome!”",
+        "“Help!”"
+      ],
+      "answer": "“Thieves!”",
+      "explanation": "Zygmunt krzyczał „Thieves!”, aż przyszedł jego dziadek."
+    },
+    {
+      "type": "choice",
+      "question": "What did the old gentleman look like?",
+      "options": [
+        "Tall, calm, with thick eyebrows and a kind face",
+        "Short and angry",
+        "Young with a beard"
+      ],
+      "answer": "Tall, calm, with thick eyebrows and a kind face",
+      "explanation": "Starszy pan był wysoki, spokojny, miał gęste brwi i życzliwą twarz."
+    },
+    {
+      "type": "choice",
+      "question": "What happened in the fight?",
+      "options": [
+        "Zygmunt landed with his nose in the grass.",
+        "Zenobi fell into the river.",
+        "The grandfather stopped it at once."
+      ],
+      "answer": "Zygmunt landed with his nose in the grass.",
+      "explanation": "Zygmunt przeleciał przez powietrze i wylądował nosem w trawie."
+    },
+    {
+      "type": "choice",
+      "question": "Who held Apasz back?",
+      "options": [
+        "Zbyszek",
+        "Zenobi",
+        "Irena"
+      ],
+      "answer": "Zbyszek",
+      "explanation": "Zbyszek powstrzymał Apasza, zanim ugryzł Zygmunta."
+    },
+    {
+      "type": "choice",
+      "question": "Who was Irena?",
+      "options": [
+        "The girl with the green cap who gave them a ride",
+        "The old servant's daughter",
+        "A teacher"
+      ],
+      "answer": "The girl with the green cap who gave them a ride",
+      "explanation": "Irena to dziewczyna w zielonej czapce, która podwiozła ich samochodem."
+    },
+    {
+      "type": "choice",
+      "question": "Why was Walenty shocked?",
+      "options": [
+        "The boys shook his hand.",
+        "The boys were barefoot.",
+        "Apasz bit him."
+      ],
+      "answer": "The boys shook his hand.",
+      "explanation": "Służący był zszokowany, bo goście podali mu rękę jak równemu."
+    },
+    {
+      "type": "choice",
+      "question": "What did Apasz become in the kennel?",
+      "options": [
+        "King of the spoiled dogs",
+        "A guard dog",
+        "A sad prisoner"
+      ],
+      "answer": "King of the spoiled dogs",
+      "explanation": "Apasz został królem wszystkich grubych, rozpieszczonych psów."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zygmunt put in Zbyszek's bed?",
+      "options": [
+        "A hedgehog",
+        "Nettles",
+        "A basin of water"
+      ],
+      "answer": "A hedgehog",
+      "explanation": "W łóżku Zbyszka był jeż, u Zdzisława pokrzywy, a u Zenobiego miska wody."
+    },
+    {
+      "type": "choice",
+      "question": "What did the grandfather say about Zygmunt?",
+      "options": [
+        "He is not evil, only unbearable.",
+        "He is the best boy.",
+        "He is very clever."
+      ],
+      "answer": "He is not evil, only unbearable.",
+      "explanation": "Dziadek prosił o wybaczenie: „He is not evil, only unbearable”."
+    },
+    {
+      "type": "choice",
+      "question": "Zenobi, who ___ enough, hit him in the ribs.",
+      "options": [
+        "had had",
+        "has have",
+        "was having"
+      ],
+      "answer": "had had",
+      "explanation": "Past Perfect: „had had enough” – miał dość."
+    },
+    {
+      "type": "choice",
+      "question": "Which one of you ___ my breakfast?",
+      "options": [
+        "ate",
+        "eat",
+        "eaten"
+      ],
+      "answer": "ate",
+      "explanation": "Past Simple od „eat” to „ate”."
+    },
+    {
+      "type": "choice",
+      "question": "Apasz was about ___ the boy.",
+      "options": [
+        "to bite",
+        "bite",
+        "biting"
+      ],
+      "answer": "to bite",
+      "explanation": "Konstrukcja „be about to + bezokolicznik” znaczy „miał właśnie coś zrobić”."
+    },
+    {
+      "type": "choice",
+      "question": "The grandfather sent Zygmunt ___ his room.",
+      "options": [
+        "to",
+        "at",
+        "in"
+      ],
+      "answer": "to",
+      "explanation": "„Send someone to a place” znaczy „posłać kogoś gdzieś”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a small animal with sharp spines on its back. What is it?",
+      "options": [
+        "a hedgehog",
+        "a cutlet",
+        "a servant"
+      ],
+      "answer": "a hedgehog",
+      "explanation": "Jeż to „a hedgehog”."
+    },
+    {
+      "type": "choice",
+      "question": "These plants sting your skin when you touch them. What are they?",
+      "options": [
+        "nettles",
+        "columns",
+        "eyebrows"
+      ],
+      "answer": "nettles",
+      "explanation": "Pokrzywy to „nettles”."
+    },
+    {
+      "type": "input",
+      "question": "Zenobi hit Zygmunt in the ___.",
+      "hint": "r___ (żebra)",
+      "answer": "ribs",
+      "explanation": "Żebra to „ribs”."
+    },
+    {
+      "type": "input",
+      "question": "On the ___ of the house sat a girl.",
+      "hint": "p____ (ganek)",
+      "answer": "porch",
+      "explanation": "Ganek to „porch”."
+    },
+    {
+      "type": "input",
+      "question": "Apasz got a royal ___ in the dog kennel.",
+      "hint": "r________ (powitanie)",
+      "answer": "reception",
+      "explanation": "„Reception” znaczy tu „przyjęcie, powitanie”."
+    },
+    {
+      "type": "input",
+      "question": "Zygmunt threw a heavy ___ at Irena.",
+      "hint": "p__________ (przycisk do papieru)",
+      "answer": "paperweight",
+      "explanation": "Przycisk do papieru to „paperweight”."
+    },
+    {
+      "type": "input",
+      "question": "“Forgive him. He is not evil, only ___.”",
+      "hint": "u_________ (nieznośny)",
+      "answer": "unbearable",
+      "explanation": "„Unbearable” znaczy „nie do zniesienia”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zygmunt był młodszym bratem Ireny.",
+      "words": [
+        "Zygmunt",
+        "was",
+        "Irena's",
+        "younger",
+        "brother."
+      ],
+      "answer": "Zygmunt was Irena's younger brother.",
+      "explanation": "Dzierżawcze „Irena's” stoi przed przymiotnikiem i rzeczownikiem."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Dziadek zaprosił ich na wakacje.",
+      "words": [
+        "The",
+        "grandfather",
+        "invited",
+        "them",
+        "to",
+        "stay",
+        "for",
+        "the",
+        "holidays."
+      ],
+      "answer": "The grandfather invited them to stay for the holidays.",
+      "explanation": "„Invite someone to stay” znaczy „zaprosić kogoś, by został”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy uścisnęli rękę służącego.",
+      "words": [
+        "The",
+        "boys",
+        "shook",
+        "the",
+        "servant's",
+        "hand."
+      ],
+      "answer": "The boys shook the servant's hand.",
+      "explanation": "„Shake – shook – shaken”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz zjadł pięć kotletów.",
+      "words": [
+        "Apasz",
+        "ate",
+        "five",
+        "cutlets."
+      ],
+      "answer": "Apasz ate five cutlets.",
+      "explanation": "„Eat – ate – eaten”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zygmunt rzucił ciężki przycisk.",
+      "words": [
+        "Zygmunt",
+        "threw",
+        "a",
+        "heavy",
+        "paperweight."
+      ],
+      "answer": "Zygmunt threw a heavy paperweight.",
+      "explanation": "„Throw – threw – thrown”."
+    }
+  ]
+}

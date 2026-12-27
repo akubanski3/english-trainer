@@ -1,0 +1,294 @@
+{
+  "title": "Hunger",
+  "story": [
+    "When Zbyszek was [well|zdrowy], the boys said goodbye to the old doctor and the lady and went on, but they were in terrible [trouble|kłopoty]. Zbyszek did not know that [medicine|lekarstwa], the doctor's visits and the [rent|czynsz] had eaten almost all the money. Only eight zlotys were left, and they were still nearly fifty kilometers from Zdzislaw's [aunt|ciocia]. They agreed in [secret|sekret] to [hide|ukryć] the truth from Zbyszek, to eat little themselves, and to feed him well. But Zbyszek, in his [kindness|dobroć], kept giving half his food to Apasz.",
+    "One day, Zbyszek found them eating [dry|suchy] bread in secret, while he thought they were visiting a church. He understood everything. “It is because of me,” he said. “No,” said Zdzislaw. “Money [melts|topnieje] like spring snow.” But Zbyszek was silent and sad after that, and walked until he nearly [fell|upadł]. That night they had nothing, and they drank only water.",
+    "Zenobi sold one of his [shirts|koszule] for bread. Zdzislaw tried to sell another, but he did not know how to do [business|interesy]. “You must never [offer|oferować] what you really want to sell first,” said Zenobi. “You ask if he wants [pants|spodnie]. He says he wants a shirt. Then you take the shirt out.” Together they sold all the [spare|zapasowe] shirts that way. Later Zdzislaw went off alone and came back [barefoot|boso], with a big sausage, bread and eggs: he had sold his [boots|buty]. “I must have lost them,” he said, [pretending|udając] to be surprised. Zbyszek looked sad but did not [argue|spierać się].",
+    "The next day Zdzislaw decided to go to his aunt alone. He [borrowed|pożyczył] Zenobi's boots, and left his friends in a village [hut|chata]. On the road, he got a ride with a lady and her [daughter|córka]. They asked where he was going and he told them the aunt's name. “I'm sorry, young man,” said the lady, “but she sold her [farm|gospodarstwo] and [moved|przeprowadziła się] to the north half a year ago.” Zdzislaw felt the world turn dark.",
+    "He walked back. “[Dead end|ślepy zaułek],” he told Zenobi quietly. They decided they must ask the old doctor for help by [telegram|telegram], but a telegram [cost|kosztował] two zlotys, and they had no way to [pay|zapłacić]. Then a poor man with a wagon and two [starving|zagłodzone] horses offered to buy Apasz for two zlotys. “We will not sell,” said Zenobi. But they talked, and the [hunger|głód] and fear won. They gave Apasz to him for two zlotys, [promising|obiecując] to buy him back for six in a few days and [writing down|zapisując] the man's name and [address|adres]. The dog looked at them with a face full of surprise and [pain|ból]. Zenobi whispered in his ear: “It is for Zbyszek.”",
+    "That night neither of them could sleep. In the morning, Zbyszek asked where Apasz was. “He is hunting,” they [lied|skłamali]. Zdzislaw told him he had borrowed two zlotys from a lady. At the [post office|poczta] they wrote a [careful|ostrożny] telegram: “Very hungry, please help. We will pay back.” But the post office girl [dropped|rzuciła] the coin on the table and said, “It is a [false|fałszywa] coin!” The boys [froze|zamarli]. The girl saw their faces and the [tears|łzy] in Zbyszek's eyes. She believed they were [honest|uczciwi] but could not help.",
+    "They walked out of town in [despair|rozpacz], and then Zenobi shouted: “Look! On the [field|pole]!” A big black shape was running toward them with a short piece of [rope|sznur] [hanging|wiszący] from his [neck|szyja]. “Apasz!” Zbyszek ran to him. The dog had [chewed through|przegryzł] the rope and [escaped|uciekł], and, it seemed, had taken the man's food on the way. Apasz looked at Zdzislaw and Zenobi, and in his eyes they read: “I thought about it, I understood, and I [forgave|wybaczyłem].” They [hugged|przytulili] him and [kissed|pocałowali] his head. “He is a [golden|złoty] dog,” said Zdzislaw.",
+    "“If I were [dying of hunger|umierać z głodu] and had one last piece of bread,” Zbyszek said suddenly, “I would give it to Apasz. And I would never sell him, even to [save my life|uratować życie].” The dog looked at him. Zdzislaw and Zenobi could not [meet each other's eyes|spojrzeć sobie w oczy]. They felt very small, and very [grateful|wdzięczni] that nobody ever [learned|dowiedział się] the truth. They climbed through a [hole|dziura] in a [fence|płot] into the shade of a large [park|park], to [rest|odpocząć] while one of them went to sell the last of their things. As they sat, a high voice behind them cried: “Grandfather! Quick! [Thieves|złodzieje]!”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why were the boys in terrible trouble after Zbyszek got well?",
+      "options": [
+        "Almost all the money was gone.",
+        "They lost the map.",
+        "Apasz was ill."
+      ],
+      "answer": "Almost all the money was gone.",
+      "explanation": "Lekarstwa, wizyty lekarza i czynsz pochłonęły prawie wszystkie pieniądze. Zostało osiem złotych."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw and Zenobi agree to do in secret?",
+      "options": [
+        "Eat little themselves and feed Zbyszek well",
+        "Sell Apasz",
+        "Go home by train"
+      ],
+      "answer": "Eat little themselves and feed Zbyszek well",
+      "explanation": "Chcieli ukryć prawdę przed Zbyszkiem i dobrze go karmić."
+    },
+    {
+      "type": "choice",
+      "question": "How did Zbyszek find out about the money problem?",
+      "options": [
+        "He saw them eating dry bread in secret.",
+        "He read the telegram.",
+        "The doctor told him."
+      ],
+      "answer": "He saw them eating dry bread in secret.",
+      "explanation": "Zbyszek zobaczył, że przyjaciele jedzą po kryjomu suchy chleb."
+    },
+    {
+      "type": "choice",
+      "question": "What was Zenobi's advice about selling things?",
+      "options": [
+        "Never offer first what you really want to sell.",
+        "Always ask for a high price.",
+        "Sell everything at once."
+      ],
+      "answer": "Never offer first what you really want to sell.",
+      "explanation": "Zenobi radził zapytać najpierw o spodnie, a koszulę wyjąć na końcu."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw do with his boots?",
+      "options": [
+        "He lost them.",
+        "He sold them to buy food.",
+        "He gave them to Zbyszek."
+      ],
+      "answer": "He sold them to buy food.",
+      "explanation": "Zdzisław sprzedał buty i wrócił boso z jedzeniem, udając, że je zgubił."
+    },
+    {
+      "type": "choice",
+      "question": "What did the lady in the car tell Zdzislaw?",
+      "options": [
+        "His aunt had sold her farm and moved north.",
+        "His aunt was waiting for him.",
+        "His aunt was ill."
+      ],
+      "answer": "His aunt had sold her farm and moved north.",
+      "explanation": "Ciotka sprzedała gospodarstwo i przeprowadziła się na północ pół roku wcześniej."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the boys sell Apasz?",
+      "options": [
+        "They needed money for a telegram.",
+        "They did not like him.",
+        "He was ill."
+      ],
+      "answer": "They needed money for a telegram.",
+      "explanation": "Telegram kosztował dwa złote, których nie mieli, więc oddali Apasza za dwa złote."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boys tell Zbyszek about Apasz?",
+      "options": [
+        "That he was hunting",
+        "That he was lost",
+        "That he was sold"
+      ],
+      "answer": "That he was hunting",
+      "explanation": "Skłamali, że Apasz poluje."
+    },
+    {
+      "type": "choice",
+      "question": "Why could the boys not send the telegram?",
+      "options": [
+        "The coin was false.",
+        "The post office was closed.",
+        "They forgot the address."
+      ],
+      "answer": "The coin was false.",
+      "explanation": "Dziewczyna z poczty powiedziała, że moneta jest fałszywa."
+    },
+    {
+      "type": "choice",
+      "question": "How did Apasz come back?",
+      "options": [
+        "He chewed through the rope and escaped.",
+        "The man brought him.",
+        "Zbyszek bought him back."
+      ],
+      "answer": "He chewed through the rope and escaped.",
+      "explanation": "Pies przegryzł sznur i uciekł."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zbyszek say about Apasz?",
+      "options": [
+        "He would never sell him, even to save his life.",
+        "He would sell him for six zlotys.",
+        "He did not need him."
+      ],
+      "answer": "He would never sell him, even to save his life.",
+      "explanation": "Zbyszek powiedział, że oddałby psu ostatni kawałek chleba i nigdy by go nie sprzedał."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zdzislaw and Zenobi feel very small?",
+      "options": [
+        "They had sold Apasz.",
+        "They had lost the boots.",
+        "They were hungry."
+      ],
+      "answer": "They had sold Apasz.",
+      "explanation": "Wiedzieli, że zdradzili przyjaciela, i cieszyli się, że nikt nigdy się nie dowie."
+    },
+    {
+      "type": "choice",
+      "question": "“If I ___ dying of hunger, I would give it to Apasz.”",
+      "options": [
+        "were",
+        "was",
+        "am"
+      ],
+      "answer": "were",
+      "explanation": "W trybie warunkowym po „if” często używamy „were”: „If I were...”."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ sold his boots.",
+      "options": [
+        "had",
+        "has",
+        "was"
+      ],
+      "answer": "had",
+      "explanation": "Past Perfect: „he had sold”."
+    },
+    {
+      "type": "choice",
+      "question": "They gave Apasz to him, ___ to buy him back.",
+      "options": [
+        "promising",
+        "promised",
+        "promise"
+      ],
+      "answer": "promising",
+      "explanation": "Imiesłów czynny: „promising to buy”."
+    },
+    {
+      "type": "choice",
+      "question": "A person who always says what is true is ___.",
+      "options": [
+        "honest",
+        "false",
+        "spare"
+      ],
+      "answer": "honest",
+      "explanation": "Uczciwy to „honest”."
+    },
+    {
+      "type": "input",
+      "question": "Only eight ___ were left.",
+      "hint": "z_____ (złote)",
+      "answer": "zlotys",
+      "explanation": "„Zloty” w liczbie mnogiej to „zlotys”."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw came back ___ with a big sausage.",
+      "hint": "b_______ (boso)",
+      "answer": "barefoot",
+      "explanation": "Boso to „barefoot”."
+    },
+    {
+      "type": "input",
+      "question": "A telegram ___ two zlotys.",
+      "hint": "c___ (kosztować)",
+      "answer": "cost",
+      "explanation": "„Cost – cost – cost” nie zmienia formy."
+    },
+    {
+      "type": "input",
+      "question": "The dog had chewed through the ___.",
+      "hint": "r___ (sznur)",
+      "answer": "rope",
+      "explanation": "Sznur to „rope”."
+    },
+    {
+      "type": "input",
+      "question": "They climbed through a hole in a ___.",
+      "hint": "f____ (płot)",
+      "answer": "fence",
+      "explanation": "Płot to „fence”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pieniądze topnieją jak wiosenny śnieg.",
+      "words": [
+        "Money",
+        "melts",
+        "like",
+        "spring",
+        "snow."
+      ],
+      "answer": "Money melts like spring snow.",
+      "explanation": "Czas Present Simple: „melts”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zdzisław pożyczył buty Zenobiego.",
+      "words": [
+        "Zdzislaw",
+        "borrowed",
+        "Zenobi's",
+        "boots."
+      ],
+      "answer": "Zdzislaw borrowed Zenobi's boots.",
+      "explanation": "„Borrow” znaczy „pożyczyć od kogoś”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Telegram kosztował dwa złote.",
+      "words": [
+        "A",
+        "telegram",
+        "cost",
+        "two",
+        "zlotys."
+      ],
+      "answer": "A telegram cost two zlotys.",
+      "explanation": "„Cost” w Past Simple nie zmienia formy."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz uciekł i wrócił.",
+      "words": [
+        "Apasz",
+        "escaped",
+        "and",
+        "came",
+        "back."
+      ],
+      "answer": "Apasz escaped and came back.",
+      "explanation": "„Come – came – come”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy usiedli w cieniu parku.",
+      "words": [
+        "The",
+        "boys",
+        "sat",
+        "in",
+        "the",
+        "shade",
+        "of",
+        "the",
+        "park."
+      ],
+      "answer": "The boys sat in the shade of the park.",
+      "explanation": "„Sit – sat – sat”."
+    }
+  ]
+}

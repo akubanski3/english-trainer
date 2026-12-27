@@ -1,0 +1,292 @@
+{
+  "title": "A Hero Falls Ill",
+  "story": [
+    "The next days were not easy. The boys left the town quickly, because people asked their names and wanted to thank them, and they did not want [fuss|zamieszanie]. Everyone who met them was kind. At a shop, the [owners|właściciele] would not take money, and gave a big piece of [sausage|kiełbasa] to Apasz. “These people know something,” said Zenobi. “Do they give out [free|darmowe] food in this [region|region]?”",
+    "But Zbyszek had become [pale|blady] and [weak|osłabiony]. He was shaking with [fever|gorączka]. At the next big town, on the [tram|tramwaj], a [stranger|nieznajomy] looked at them and the dog and smiled. “You are Zdzislaw, Zenobi and Zbyszek, aren't you? The [police|policja] are [looking for|szukać] you.” The boys did not understand and were afraid. They found a room with a kind [grey-haired|siwowłosa] lady who [rented|wynajmowała] rooms to [students|studenci]. She called a [doctor|lekarz]. He was an old man with [rosy cheeks|rumiane policzki] who kept [taking off|zdejmować] his glasses and [wiping|wycierać] them. “It is not a [serious|poważna] [illness|choroba],” he said, “but he needs [rest|odpoczynek], or he will get [pneumonia|zapalenie płuc]. He is thin, he was [starving|głodować], and the cold swim made it [worse|gorzej].”",
+    "When Zdzislaw asked how much they [owed|byli winni], the doctor suddenly became very [angry|zły]. “How [dare you|jak śmiecie]! I will not take a [coin|moneta] from children! If you say another word, I will give you a [liter|litr] of [castor oil|olej rycynowy]!” Then he [muttered|mruknął] that they were [idiots|idioci] and left. Zenobi kissed his hand. “What a kind man,” said Zdzislaw. “My own father always shouted [terribly|strasznie] when he was about to [forgive|wybaczyć] me.”",
+    "Zbyszek was [sick|chory] for five days. Apasz sat by the bed like a [guard|strażnik] and [growled|warczał] at everyone but the doctor, who made him laugh. On the fifth day a police [officer|policjant] came. The boys thought they would be [arrested|aresztowani], but he smiled. “Gentlemen, I have been looking for you since the [newspapers|gazety] [printed|wydrukowały] the story. Zbyszek is going to [receive|otrzymać] an [award|nagroda] for [bravery|odwaga].” A [photographer|fotograf] took a [picture|zdjęcie]. Apasz, who hated police, hid under the bed and would not come out."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Why did the boys leave the town quickly?",
+      "options": [
+        "People wanted to thank them and they did not want fuss.",
+        "They were late.",
+        "They were afraid of the river."
+      ],
+      "answer": "People wanted to thank them and they did not want fuss.",
+      "explanation": "Ludzie pytali o ich imiona i chcieli im dziękować, a chłopcy nie chcieli zamieszania."
+    },
+    {
+      "type": "choice",
+      "question": "What did the shop owners do?",
+      "options": [
+        "They would not take money and gave Apasz sausage.",
+        "They called the police.",
+        "They sold them a tent."
+      ],
+      "answer": "They would not take money and gave Apasz sausage.",
+      "explanation": "Właściciele sklepu nie wzięli pieniędzy i dali Apaszowi duży kawałek kiełbasy."
+    },
+    {
+      "type": "choice",
+      "question": "What was wrong with Zbyszek?",
+      "options": [
+        "He was pale, weak and shaking with fever.",
+        "He had a broken leg.",
+        "He was lost."
+      ],
+      "answer": "He was pale, weak and shaking with fever.",
+      "explanation": "Zbyszek zrobił się blady, osłabiony i trząsł się z gorączki."
+    },
+    {
+      "type": "choice",
+      "question": "What did the stranger on the tram say?",
+      "options": [
+        "That the police were looking for them",
+        "That the tram was free",
+        "That he knew Apasz"
+      ],
+      "answer": "That the police were looking for them",
+      "explanation": "Nieznajomy powiedział, że szuka ich policja, co przestraszyło chłopców."
+    },
+    {
+      "type": "choice",
+      "question": "What did the doctor look like?",
+      "options": [
+        "An old man with rosy cheeks who kept wiping his glasses",
+        "A young man with a beard",
+        "A tall woman with grey hair"
+      ],
+      "answer": "An old man with rosy cheeks who kept wiping his glasses",
+      "explanation": "Lekarz był starszym panem z rumianymi policzkami, który ciągle zdejmował i wycierał okulary."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the doctor say Zbyszek needed rest?",
+      "options": [
+        "He could get pneumonia.",
+        "He was too young.",
+        "He was lazy."
+      ],
+      "answer": "He could get pneumonia.",
+      "explanation": "Zbyszek był chudy, głodował, a zimna kąpiel pogorszyła sprawę."
+    },
+    {
+      "type": "choice",
+      "question": "How did the doctor react when Zdzislaw asked how much they owed?",
+      "options": [
+        "He became very angry and refused to take money.",
+        "He asked for a lot of money.",
+        "He laughed."
+      ],
+      "answer": "He became very angry and refused to take money.",
+      "explanation": "Lekarz udawał złość, bo nie chciał brać pieniędzy od dzieci."
+    },
+    {
+      "type": "choice",
+      "question": "How did Apasz behave in the sickroom?",
+      "options": [
+        "He sat by the bed and growled at everyone but the doctor.",
+        "He ran away.",
+        "He slept all day."
+      ],
+      "answer": "He sat by the bed and growled at everyone but the doctor.",
+      "explanation": "Apasz pilnował łóżka jak strażnik."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the police officer come?",
+      "options": [
+        "To arrest the boys",
+        "To give Zbyszek an award for bravery",
+        "To find Apasz"
+      ],
+      "answer": "To give Zbyszek an award for bravery",
+      "explanation": "Policjant szukał chłopców, bo Zbyszek miał dostać nagrodę za odwagę."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Apasz hide under the bed?",
+      "options": [
+        "He hated police.",
+        "He was tired.",
+        "He was ill."
+      ],
+      "answer": "He hated police.",
+      "explanation": "Apasz nienawidził policji, więc schował się pod łóżko."
+    },
+    {
+      "type": "choice",
+      "question": "The doctor kept ___ off his glasses.",
+      "options": [
+        "taking",
+        "take",
+        "took"
+      ],
+      "answer": "taking",
+      "explanation": "Po „kept” używamy formy z -ing: „kept taking”."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ looking for you since the newspapers printed the story.",
+      "options": [
+        "has been",
+        "is",
+        "was be"
+      ],
+      "answer": "has been",
+      "explanation": "Present Perfect Continuous: „have been looking” – trwa od pewnego czasu do teraz."
+    },
+    {
+      "type": "choice",
+      "question": "“It is not a serious illness, ___ he needs rest.”",
+      "options": [
+        "but",
+        "because",
+        "or"
+      ],
+      "answer": "but",
+      "explanation": "„But” znaczy „ale” i wyraża kontrast."
+    },
+    {
+      "type": "choice",
+      "question": "This is a doctor's word for the illness of the lungs. What is it?",
+      "options": [
+        "pneumonia",
+        "fever",
+        "fuss"
+      ],
+      "answer": "pneumonia",
+      "explanation": "Zapalenie płuc to „pneumonia”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a high temperature when you are ill. What is it?",
+      "options": [
+        "a fever",
+        "an award",
+        "a coin"
+      ],
+      "answer": "a fever",
+      "explanation": "Gorączka to „a fever”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who takes photos. Who is it?",
+      "options": [
+        "a photographer",
+        "a doctor",
+        "a guard"
+      ],
+      "answer": "a photographer",
+      "explanation": "Fotograf to „a photographer”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek had become pale and ___.",
+      "hint": "w___ (osłabiony)",
+      "answer": "weak",
+      "explanation": "Słaby to „weak”."
+    },
+    {
+      "type": "input",
+      "question": "The doctor wiped his ___.",
+      "hint": "g______ (okulary)",
+      "answer": "glasses",
+      "explanation": "Okulary to „glasses” (zawsze w liczbie mnogiej)."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek was going to receive an ___ for bravery.",
+      "hint": "a____ (nagroda)",
+      "answer": "award",
+      "explanation": "Nagroda to „award”."
+    },
+    {
+      "type": "input",
+      "question": "Apasz sat by the bed like a ___.",
+      "hint": "g____ (strażnik)",
+      "answer": "guard",
+      "explanation": "Strażnik to „guard”."
+    },
+    {
+      "type": "input",
+      "question": "The doctor said he would not take a ___ from children.",
+      "hint": "c___ (moneta)",
+      "answer": "coin",
+      "explanation": "Moneta to „coin”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zbyszek był chory przez pięć dni.",
+      "words": [
+        "Zbyszek",
+        "was",
+        "sick",
+        "for",
+        "five",
+        "days."
+      ],
+      "answer": "Zbyszek was sick for five days.",
+      "explanation": "„For five days” oznacza „przez pięć dni”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Do pokoju przyszedł policjant.",
+      "words": [
+        "A",
+        "police",
+        "officer",
+        "came",
+        "to",
+        "the",
+        "room."
+      ],
+      "answer": "A police officer came to the room.",
+      "explanation": "„Come – came – come” jest nieregularne."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Policja szuka was.",
+      "words": [
+        "The",
+        "police",
+        "are",
+        "looking",
+        "for",
+        "you."
+      ],
+      "answer": "The police are looking for you.",
+      "explanation": "„Police” traktujemy jak liczbę mnogą: „are looking”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pies schował się pod łóżkiem.",
+      "words": [
+        "The",
+        "dog",
+        "hid",
+        "under",
+        "the",
+        "bed."
+      ],
+      "answer": "The dog hid under the bed.",
+      "explanation": "„Hide – hid – hidden” jest nieregularne."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Fotograf zrobił zdjęcie.",
+      "words": [
+        "A",
+        "photographer",
+        "took",
+        "a",
+        "picture."
+      ],
+      "answer": "A photographer took a picture.",
+      "explanation": "„Take a picture” znaczy „zrobić zdjęcie”."
+    }
+  ]
+}

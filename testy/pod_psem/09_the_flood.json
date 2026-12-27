@@ -1,0 +1,293 @@
+{
+  "title": "The Flood",
+  "story": [
+    "The pharmacist filled their [pockets|kieszenie] with [herbs|zioła] and [plasters|plastry]. Walking happily on the road, the boys met a [speeding|pędzący] car driven by a pretty girl in a green [cap|czapka]. “Are you the [famous|słynna] theater [company|trupa]?” she called. “The whole [area|okolica] is talking about the show. People say they nearly [split their sides|pękali ze śmiechu]...” “From [emotion|wzruszenie], of course,” said Zdzislaw. She laughed and [offered|zaproponowała] them a [ride|podwiezienie] for forty kilometers. She drove so fast, a hundred kilometers an hour, that the boys thought they would die. “I was saying a [prayer|modlitwa] for the dead,” said Zdzislaw. At the city she [let them out|wysadziła ich]. Only later did Zbyszek [confess|przyznać się] that Apasz, who had [ridden|jechał] in the back, had eaten the [lunch|lunch] she had left in the car. The boys wrote a letter to the priest asking him to explain to her.",
+    "[Day after day|dzień po dniu] they walked on, now into [hills|wzgórza]. At night, under the big [moon|księżyc], they sometimes walked in the [cool|chłodne] light, while Apasz, who [hated|nienawidził] the moon, looked at it with [suspicion|podejrzliwość]. The money was getting [low|na wyczerpaniu], and food was [expensive|drogie].",
+    "One evening they reached a small town by a river and found a room with a shoemaker, because Zbyszek told him, “My father is a shoemaker too.” Rain began that night. It rained all day, and another night. By the second night it was a [flood|powódź] of rain that [crashed|waliło] on the [roofs|dachy] like [drums|bębny], and a deep [rumble|dudnienie] came from far away, like [cannons|armaty]. It was the sound of [rocks|skały] rolling in the mountain [streams|potoki].",
+    "At dawn the river, brown and [furious|wściekła], rose over its [banks|brzegi] and began to eat the [gardens|ogrody], the trees, and the first houses. People fought it with [axes|siekiery] and [logs|kłody], but the water only went around. It reached the shoemaker's little house. “Run!” cried Zdzislaw. They [dragged|wyciągnęli] the old shoemaker out with his [tools|narzędzia] and [holy pictures|święte obrazki], and a minute later the house fell into the water.",
+    "The rain finally stopped, but the flood was still wild. A [crowd|tłum] stood on the bank, watching it [carry away|unosić] trees, [beams|belki], and a red cow, who raised her head once and looked at the people in [terror|przerażenie]. Then someone screamed: “A child on the river!”",
+    "A little girl of six was lying on a big [barn door|wrota stodoły], [holding on|trzymać się] with all her [strength|siła]. The door turned slowly in the [whirlpools|wiry] and was [heading for|zmierzać ku] a [bend|zakręt] where the water [roared|ryczała]. Men threw [ropes|liny], but they were too short. Nobody could swim in that river and live. Zbyszek, the small, [weak|słaby] Zbyszek, said nothing. He jumped. He swam in his [clothes|ubranie]. Apasz, seeing him jump, ran along the bank and jumped too. Zbyszek reached the door and pulled the child, but the [current|prąd] was too strong, and he began to [sink|tonąć] with her.",
+    "Then Apasz caught the child's [dress|sukienka] in his [teeth|zęby] and carried her like a [puppy|szczeniak]. Zbyszek [seized|chwycił] the dog's [fur|sierść], and the dog pulled them both. At the bank someone threw a rope. Zbyszek [wrapped|owinął] it around his hand, threw the child to the men, and [lifted|wyciągnął] Apasz out of the water.",
+    "Zbyszek smiled at the dog, and was still smiling when strong arms caught him, half [conscious|przytomny]. The men carried him to the [nearest|najbliższy] house. Apasz walked behind, [swaying|chwiejąc się], as if he did not know where he was."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What did the pharmacist give the boys?",
+      "options": [
+        "Herbs and plasters",
+        "Money",
+        "A map"
+      ],
+      "answer": "Herbs and plasters",
+      "explanation": "Aptekarz napełnił im kieszenie ziołami i plastrami."
+    },
+    {
+      "type": "choice",
+      "question": "Who did the girl in the green cap think the boys were?",
+      "options": [
+        "The famous theater company",
+        "Thieves",
+        "Painters"
+      ],
+      "answer": "The famous theater company",
+      "explanation": "Dziewczyna wzięła ich za słynną trupę teatralną z przedstawienia."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zdzislaw say a prayer for the dead?",
+      "options": [
+        "The car drove very fast.",
+        "The car was very old.",
+        "The girl was crying."
+      ],
+      "answer": "The car drove very fast.",
+      "explanation": "Samochód jechał sto kilometrów na godzinę i chłopcy myśleli, że zginą."
+    },
+    {
+      "type": "choice",
+      "question": "What did Apasz do in the car?",
+      "options": [
+        "He ate the girl's lunch.",
+        "He slept.",
+        "He barked at the driver."
+      ],
+      "answer": "He ate the girl's lunch.",
+      "explanation": "Apasz zjadł lunch, który dziewczyna zostawiła w samochodzie."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the shoemaker let the boys have a room?",
+      "options": [
+        "Zbyszek said his father was a shoemaker too.",
+        "They paid a lot.",
+        "He knew Zdzislaw."
+      ],
+      "answer": "Zbyszek said his father was a shoemaker too.",
+      "explanation": "Zbyszek powiedział, że jego ojciec też jest szewcem."
+    },
+    {
+      "type": "choice",
+      "question": "What was the deep rumble from far away?",
+      "options": [
+        "Rocks rolling in the mountain streams",
+        "A train",
+        "A storm of cannons"
+      ],
+      "answer": "Rocks rolling in the mountain streams",
+      "explanation": "Dudnienie to odgłos toczących się skał w górskich potokach."
+    },
+    {
+      "type": "choice",
+      "question": "What happened to the shoemaker's house?",
+      "options": [
+        "It fell into the water.",
+        "It burned down.",
+        "It was sold."
+      ],
+      "answer": "It fell into the water.",
+      "explanation": "Chłopcy wyciągnęli szewca, a minutę później dom runął do wody."
+    },
+    {
+      "type": "choice",
+      "question": "What was the little girl lying on?",
+      "options": [
+        "A boat",
+        "A big barn door",
+        "A tree"
+      ],
+      "answer": "A big barn door",
+      "explanation": "Sześcioletnia dziewczynka leżała na wielkich wrotach stodoły."
+    },
+    {
+      "type": "choice",
+      "question": "Who saved the child first?",
+      "options": [
+        "Zbyszek jumped in and reached her.",
+        "The men with ropes",
+        "The red cow"
+      ],
+      "answer": "Zbyszek jumped in and reached her.",
+      "explanation": "Liny były za krótkie, więc do dziewczynki dopłynął Zbyszek."
+    },
+    {
+      "type": "choice",
+      "question": "How did Apasz help?",
+      "options": [
+        "He carried the child by her dress and pulled them to the bank.",
+        "He barked for help.",
+        "He ran away."
+      ],
+      "answer": "He carried the child by her dress and pulled them to the bank.",
+      "explanation": "Apasz złapał sukienkę dziewczynki w zęby, a Zbyszek chwycił jego sierść."
+    },
+    {
+      "type": "choice",
+      "question": "Apasz, who ___ ridden in the back, had eaten the lunch.",
+      "options": [
+        "had",
+        "has",
+        "was"
+      ],
+      "answer": "had",
+      "explanation": "Past Perfect: „had ridden”. „Ride – rode – ridden”."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ so fast that the boys thought they would die.",
+      "options": [
+        "drove",
+        "drived",
+        "driven"
+      ],
+      "answer": "drove",
+      "explanation": "„Drive – drove – driven” jest nieregularne."
+    },
+    {
+      "type": "choice",
+      "question": "Nobody could swim in that river and ___.",
+      "options": [
+        "live",
+        "lived",
+        "living"
+      ],
+      "answer": "live",
+      "explanation": "Po „could” używamy bezokolicznika bez „to”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a lot of water that covers land that is usually dry. What is it?",
+      "options": [
+        "a flood",
+        "a whirlpool",
+        "a bend"
+      ],
+      "answer": "a flood",
+      "explanation": "Powódź to „a flood”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a thick strong string used to pull or tie things. What is it?",
+      "options": [
+        "a rope",
+        "a plaster",
+        "a herb"
+      ],
+      "answer": "a rope",
+      "explanation": "Lina to „a rope”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a very young dog. What is it?",
+      "options": [
+        "a puppy",
+        "a calf",
+        "a cow"
+      ],
+      "answer": "a puppy",
+      "explanation": "Szczeniak to „a puppy”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek wrapped the ___ around his hand.",
+      "hint": "r___ (lina)",
+      "answer": "rope",
+      "explanation": "Lina to „rope”."
+    },
+    {
+      "type": "input",
+      "question": "People fought the flood with axes and ___.",
+      "hint": "l___ (kłody)",
+      "answer": "logs",
+      "explanation": "Kłoda to „log”, liczba mnoga „logs”."
+    },
+    {
+      "type": "input",
+      "question": "The water roared at a ___ in the river.",
+      "hint": "b___ (zakręt)",
+      "answer": "bend",
+      "explanation": "Zakręt rzeki to „bend”."
+    },
+    {
+      "type": "input",
+      "question": "Apasz caught the child's ___ in his teeth.",
+      "hint": "d____ (sukienka)",
+      "answer": "dress",
+      "explanation": "Sukienka to „dress”."
+    },
+    {
+      "type": "input",
+      "question": "Zbyszek was ___ conscious when strong arms caught him.",
+      "hint": "h___ (pół)",
+      "answer": "half",
+      "explanation": "„Half conscious” znaczy „na wpół przytomny”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Padało przez cały dzień.",
+      "words": [
+        "It",
+        "rained",
+        "all",
+        "day."
+      ],
+      "answer": "It rained all day.",
+      "explanation": "„Rain” może być też czasownikiem: „it rained”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rzeka wystąpiła z brzegów.",
+      "words": [
+        "The",
+        "river",
+        "rose",
+        "over",
+        "its",
+        "banks."
+      ],
+      "answer": "The river rose over its banks.",
+      "explanation": "„Rise – rose – risen” jest nieregularne."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zbyszek wskoczył do wody.",
+      "words": [
+        "Zbyszek",
+        "jumped",
+        "into",
+        "the",
+        "water."
+      ],
+      "answer": "Zbyszek jumped into the water.",
+      "explanation": "„Jump into” znaczy „wskoczyć do”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Apasz skoczył za nim.",
+      "words": [
+        "Apasz",
+        "jumped",
+        "after",
+        "him."
+      ],
+      "answer": "Apasz jumped after him.",
+      "explanation": "„Jump after someone” znaczy „skoczyć za kimś”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Mężczyźni zanieśli go do najbliższego domu.",
+      "words": [
+        "The",
+        "men",
+        "carried",
+        "him",
+        "to",
+        "the",
+        "nearest",
+        "house."
+      ],
+      "answer": "The men carried him to the nearest house.",
+      "explanation": "„Nearest” to stopień najwyższy od „near”."
+    }
+  ]
+}

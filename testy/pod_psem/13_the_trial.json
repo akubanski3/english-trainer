@@ -1,0 +1,283 @@
+{
+  "title": "The Trial",
+  "story": [
+    "That afternoon the three boys held a [serious|poważne] [meeting|narada] in the park. Then Zbyszek [handed|wręczył] a [note|karteczka] to Zygmunt: “If you are not a [coward|tchórz], be at the [birch|brzozowy] [summerhouse|altana] before [sunset|zachód słońca]. Z. Z. Z.” Zygmunt laughed. But [in the end|w końcu] he went.",
+    "The three came in silence, [formal|oficjalni] and serious. “You must [apologize|przeprosić] to your sister,” said Zenobi. “She is a lady, and you tried to hit her.” “I will not,” said Zygmunt. “Why do you [care|obchodzi cię]? You are [beggars|żebracy] who came from the road.” “We forgive your [pranks|psikusy] and the word beggars,” said Zdzislaw, “but we will not forgive that you tried to [strike|uderzyć] a woman. If you do not apologize, nobody in our group will speak to you or shake your hand. For us you will not [exist|istnieć].”",
+    "“Fine!” cried Zygmunt. “Then give me back my boots, you [ragamuffin|obdartus]!” Silence fell. Zygmunt was shocked by his own words. “You can keep them,” he whispered. But Zdzislaw, pale, had already [torn off|zerwał] the boots off his feet and thrown them. One hit Zygmunt in the [chest|pierś]. Zygmunt, in a blind [rage|wściekłość], grabbed an iron [rake|grabie] that stood by the wall and hit Zdzislaw on the head.",
+    "There was [blood|krew]. Zdzislaw [swayed|zachwiał się]. Zbyszek screamed for help. The grandfather and Irena came running. The old man looked at the [scene|scena] and held his heart. “Zygmunt, was it you?” Then Zdzislaw, quickly understanding what it would do to the old man, said: “No, no, it was me. I [tripped over|potknąłem się o] the rake. It's nothing. Zygmunt, you saw, didn't you?”",
+    "Everyone looked at Zygmunt. The boy was white as a [ghost|duch]. Something big was happening [inside|w środku] him. He [burst into tears|wybuchnął płaczem]. “Zdzislaw!” he cried. “It was me! I hit him!” Zdzislaw opened his arms and smiled. The two boys hugged each other like brothers. “Bring my boots,” Zdzislaw whispered, “and hold me up. I feel a little [dizzy|zawroty głowy].”",
+    "The [wound|rana] was small. Irena cleaned it with [iodine|jodyna]. The servant Walenty [advised|doradził] a [cure|kuracja] of crushed bat, and Zbyszek [recommended|polecił] spider [webs|pajęczyny] with bread, as in Sienkiewicz's [novels|powieści]. Then, to everyone's surprise, the doctor from the city drove up in his [rattling|trzeszczący] car. He had received the telegram, but because it had no address, he had spent two hours looking for the boys. “Idiots!” he shouted happily, wiping his glasses. He looked at Zdzislaw's head and said, “There is no [hope|nadzieja]: it was a hard head and it is still a hard head!” The grandfather, who was not a [count|hrabia], laughed. The doctor stayed. He [fished|łowił ryby] in the [pond|staw] all day and caught one half-eaten fish.",
+    "Zygmunt became the boys' [devoted|oddany] friend. He asked them with shining eyes to [accept|przyjąć] him into their group: the Zets. The three stood up [solemnly|uroczyście] and said: “We accept.” “You must be a true friend, honest and [honorable|honorowy],” said Zdzislaw. “Then even far apart we will be together.” Even the grandfather, hearing about the starving boys washing their only shirts, quietly sent for clothes. And a [package|paczka] of [underwear|bielizna] arrived from “Zdzislaw's mother”. But Zenobi and Zdzislaw guessed it was really from the kind old doctor and wrote down the [debts|długi], to [repay|spłacić] someday. “There are good people in the world,” said Zdzislaw. “I will always believe it.”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What did Zbyszek hand to Zygmunt?",
+      "options": [
+        "A note inviting him to the summerhouse",
+        "A letter from the grandfather",
+        "A pair of boots"
+      ],
+      "answer": "A note inviting him to the summerhouse",
+      "explanation": "Karteczka wzywała Zygmunta do altany przed zachodem słońca, jeśli nie jest tchórzem."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boys demand from Zygmunt?",
+      "options": [
+        "That he apologize to his sister",
+        "That he give them money",
+        "That he leave the house"
+      ],
+      "answer": "That he apologize to his sister",
+      "explanation": "Zygmunt miał przeprosić Irenę za to, że próbował ją uderzyć."
+    },
+    {
+      "type": "choice",
+      "question": "What would happen if Zygmunt did not apologize?",
+      "options": [
+        "Nobody in their group would speak to him.",
+        "They would tell the police.",
+        "They would leave the palace at once."
+      ],
+      "answer": "Nobody in their group would speak to him.",
+      "explanation": "Nikt z grupy nie odezwałby się do niego ani nie podał mu ręki."
+    },
+    {
+      "type": "choice",
+      "question": "Why was Zygmunt shocked by his own words?",
+      "options": [
+        "He called Zdzislaw a ragamuffin and asked for the boots.",
+        "He lost a game.",
+        "He forgot the note."
+      ],
+      "answer": "He called Zdzislaw a ragamuffin and asked for the boots.",
+      "explanation": "Sam zawstydził się, że zażądał butów i nazwał Zdzisława obdartusem."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zygmunt do in his blind rage?",
+      "options": [
+        "He hit Zdzislaw with an iron rake.",
+        "He ran away.",
+        "He cried at once."
+      ],
+      "answer": "He hit Zdzislaw with an iron rake.",
+      "explanation": "Chwycił żelazne grabie i uderzył Zdzisława w głowę."
+    },
+    {
+      "type": "choice",
+      "question": "What did Zdzislaw say when the grandfather asked who did it?",
+      "options": [
+        "That he tripped over the rake",
+        "That Zygmunt did it",
+        "That Zbyszek did it"
+      ],
+      "answer": "That he tripped over the rake",
+      "explanation": "Zdzisław skłamał, żeby oszczędzić dziadkowi bólu."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Zygmunt burst into tears and confess?",
+      "options": [
+        "Zdzislaw protected him.",
+        "The grandfather shouted.",
+        "Irena asked him."
+      ],
+      "answer": "Zdzislaw protected him.",
+      "explanation": "Wzruszył go szlachetny gest Zdzisława, więc przyznał się do winy."
+    },
+    {
+      "type": "choice",
+      "question": "What did Walenty advise for the wound?",
+      "options": [
+        "A cure of crushed bat",
+        "Cold water",
+        "Iodine"
+      ],
+      "answer": "A cure of crushed bat",
+      "explanation": "Walenty doradził kurację z rozgniecionego nietoperza. Irena użyła jodyny."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the doctor spend two hours looking for the boys?",
+      "options": [
+        "The telegram had no address.",
+        "He lost his car.",
+        "He did not know their names."
+      ],
+      "answer": "The telegram had no address.",
+      "explanation": "Telegram nie miał adresu, więc lekarz długo ich szukał."
+    },
+    {
+      "type": "choice",
+      "question": "What is the name of the boys' group after Zygmunt joined?",
+      "options": [
+        "The Zets",
+        "The Birches",
+        "The Three Z's only"
+      ],
+      "answer": "The Zets",
+      "explanation": "Zygmunt poprosił o przyjęcie do grupy „the Zets”."
+    },
+    {
+      "type": "choice",
+      "question": "Where did the package of underwear really come from?",
+      "options": [
+        "From the kind old doctor",
+        "From Zdzislaw's mother",
+        "From Irena"
+      ],
+      "answer": "From the kind old doctor",
+      "explanation": "Chłopcy zgadli, że paczka jest od lekarza, i zapisali długi do spłacenia."
+    },
+    {
+      "type": "choice",
+      "question": "If you do not apologize, nobody ___ speak to you.",
+      "options": [
+        "will",
+        "would",
+        "did"
+      ],
+      "answer": "will",
+      "explanation": "Pierwszy okres warunkowy: „If + Present, will + infinitive”."
+    },
+    {
+      "type": "choice",
+      "question": "He had received the telegram, but he ___ two hours looking for the boys.",
+      "options": [
+        "had spent",
+        "has spend",
+        "was spent"
+      ],
+      "answer": "had spent",
+      "explanation": "Past Perfect: „had spent”."
+    },
+    {
+      "type": "choice",
+      "question": "Zdzislaw had already ___ the boots off his feet.",
+      "options": [
+        "torn",
+        "tore",
+        "tear"
+      ],
+      "answer": "torn",
+      "explanation": "„Tear – tore – torn”. Po „had” używamy trzeciej formy."
+    },
+    {
+      "type": "choice",
+      "question": "This is a person who is afraid and runs away from danger. Who is it?",
+      "options": [
+        "a coward",
+        "a count",
+        "a servant"
+      ],
+      "answer": "a coward",
+      "explanation": "Tchórz to „a coward”."
+    },
+    {
+      "type": "input",
+      "question": "Zdzislaw felt a little ___.",
+      "hint": "d____ (zawroty głowy)",
+      "answer": "dizzy",
+      "explanation": "„Dizzy” znaczy „mający zawroty głowy”."
+    },
+    {
+      "type": "input",
+      "question": "Irena cleaned the ___ with iodine.",
+      "hint": "w____ (rana)",
+      "answer": "wound",
+      "explanation": "Rana to „wound”."
+    },
+    {
+      "type": "input",
+      "question": "The doctor ___ in the pond all day.",
+      "hint": "f_____ (łowić ryby)",
+      "answer": "fished",
+      "explanation": "„Fish” może być też czasownikiem: „fished”."
+    },
+    {
+      "type": "input",
+      "question": "You must ___ to your sister.",
+      "hint": "a________ (przeprosić)",
+      "answer": "apologize",
+      "explanation": "Przeprosić to „apologize”."
+    },
+    {
+      "type": "input",
+      "question": "Zygmunt was ___ as a ghost.",
+      "hint": "w____ (biały)",
+      "answer": "white",
+      "explanation": "„White as a ghost” znaczy „blady jak duch”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zygmunt zaczął płakać.",
+      "words": [
+        "Zygmunt",
+        "burst",
+        "into",
+        "tears."
+      ],
+      "answer": "Zygmunt burst into tears.",
+      "explanation": "„Burst into tears” znaczy „wybuchnąć płaczem”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopcy uściskali się jak bracia.",
+      "words": [
+        "The",
+        "boys",
+        "hugged",
+        "each",
+        "other",
+        "like",
+        "brothers."
+      ],
+      "answer": "The boys hugged each other like brothers.",
+      "explanation": "„Each other” znaczy „siebie nawzajem”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Lekarz wycierał okulary.",
+      "words": [
+        "The",
+        "doctor",
+        "was",
+        "wiping",
+        "his",
+        "glasses."
+      ],
+      "answer": "The doctor was wiping his glasses.",
+      "explanation": "Past Continuous: „was wiping”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Na świecie są dobrzy ludzie.",
+      "words": [
+        "There",
+        "are",
+        "good",
+        "people",
+        "in",
+        "the",
+        "world."
+      ],
+      "answer": "There are good people in the world.",
+      "explanation": "„There are” z liczbą mnogą."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zygmunt został oddanym przyjacielem.",
+      "words": [
+        "Zygmunt",
+        "became",
+        "a",
+        "devoted",
+        "friend."
+      ],
+      "answer": "Zygmunt became a devoted friend.",
+      "explanation": "„Become – became – become”."
+    }
+  ]
+}
