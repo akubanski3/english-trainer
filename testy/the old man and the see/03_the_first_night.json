@@ -1,0 +1,301 @@
+{
+  "title": "The First Night",
+  "story": [
+    "The [afternoon|popołudnie] was long. The fish did not stop. It swam slowly and [pulled|ciągnęła] the small boat [further|dalej] out to sea. The old man held the line [across|przez] his [back|plecy] and sat [low|nisko] in the boat. The boat moved to the north-west, away from the [land|ląd].",
+    "He could not see the fish, and he did not know its [size|rozmiar]. But he felt its [strength|siła] through the line.",
+    "“He took the bait at noon,” thought the old man. “He has not stopped since. He is not [afraid|przestraszony].”",
+    "He wanted to [rest|odpocząć], but he could not [leave|zostawić] the line. “I [wish|chciałbym, żeby] the boy was here,” he said [aloud|na głos]. “He could help me. And he could see this.”",
+    "[Later|Później], a small bird [landed|wylądował] on the line. It was tired. “How old are you?” asked the old man. “Is this your first [trip|wyprawa]?” Just then, the fish pulled hard. The old man [fell forward|upadł do przodu], and the line [cut|przeciął] his right hand. He felt [blood|krew] on his [fingers|palce]. The bird flew away, and he did not see it go.",
+    "“Ay,” he said. He looked at his hand. “I must be [careful|ostrożny]. I must not [lose|stracić] him.”",
+    "The sun went down. The air became [cold|zimne], and Santiago put a [sack|worek] across his [shoulders|ramiona]. He moved it carefully under the line, so the line did not cut his back.",
+    "The [stars|gwiazdy] came out, one by one. The old man [watched|obserwował] them and thought about the fish [below|poniżej].",
+    "“Fish,” he said, “I love you and I [respect|szanuję] you. But I must [kill|zabić] you before this day [ends|się kończy].”",
+    "He thought of another time, when he caught a [marlin|marlin]. It was one of a [pair|para], a [female|samica] and a [male|samiec]. The male always [lets|pozwala] the female eat first. That day, the female took the hook, and the male stayed [close|blisko] to her all the time. When she was in the boat, the male [jumped|skoczył] high out of the water, next to the boat, to look at her. It was the [saddest|najsmutniejsza] thing the old man ever saw. The boy was sad, too. They asked her [pardon|wybaczenia] and killed her quickly.",
+    "Santiago looked at the stars again.",
+    "“How [wonderful|wspaniale] that we do not have to kill the sun, or the [moon|księżyc], or the stars,” he thought. “It is [enough|wystarczy] to live on the sea and kill our [brothers|bracia].”",
+    "He thought about DiMaggio, too. “Would the great DiMaggio [stay with|zostać przy] a fish as long as I will?” he asked himself. “I think he would. He is young and strong, and his father was a fisherman.”",
+    "The night was dark and [quiet|cicha]. The fish still pulled the boat. It swam [steadily|równomiernie] and did not seem tired.",
+    "“I will stay with you until I am [dead|martwy],” said the old man."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "In which direction did the boat move?",
+      "options": [
+        "To the north-west, away from the land",
+        "Back to the harbour",
+        "Toward the beach"
+      ],
+      "answer": "To the north-west, away from the land",
+      "explanation": "Łódź płynęła na północny zachód, z dala od lądu."
+    },
+    {
+      "type": "choice",
+      "question": "Where did the old man hold the line?",
+      "options": [
+        "Across his back",
+        "Around the mast",
+        "Under the boat"
+      ],
+      "answer": "Across his back",
+      "explanation": "Trzymał żyłkę przez plecy i siedział nisko w łodzi."
+    },
+    {
+      "type": "choice",
+      "question": "Could Santiago see the fish?",
+      "options": [
+        "No, and he did not know its size.",
+        "Yes, it was small.",
+        "Yes, it was next to the boat."
+      ],
+      "answer": "No, and he did not know its size.",
+      "explanation": "Nie widział ryby i nie znał jej rozmiaru, ale czuł jej siłę."
+    },
+    {
+      "type": "choice",
+      "question": "When did the fish take the bait?",
+      "options": [
+        "At noon",
+        "At dawn",
+        "At night"
+      ],
+      "answer": "At noon",
+      "explanation": "Ryba połknęła przynętę w południe."
+    },
+    {
+      "type": "choice",
+      "question": "Who does Santiago wish was in the boat?",
+      "options": [
+        "The boy",
+        "DiMaggio",
+        "The bird"
+      ],
+      "answer": "The boy",
+      "explanation": "Chciałby, żeby chłopiec tu był i mógł mu pomóc."
+    },
+    {
+      "type": "choice",
+      "question": "What landed on the line?",
+      "options": [
+        "A small, tired bird",
+        "A flying fish",
+        "A big white bird"
+      ],
+      "answer": "A small, tired bird",
+      "explanation": "Na żyłce usiadł mały, zmęczony ptak."
+    },
+    {
+      "type": "choice",
+      "question": "What happened when the fish pulled hard?",
+      "options": [
+        "The line cut the old man's right hand.",
+        "The line broke.",
+        "The boat turned over."
+      ],
+      "answer": "The line cut the old man's right hand.",
+      "explanation": "Starzec upadł do przodu, a żyłka przecięła mu prawą dłoń."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago put across his shoulders when the air became cold?",
+      "options": [
+        "A sack",
+        "A sail",
+        "A blanket"
+      ],
+      "answer": "A sack",
+      "explanation": "Gdy zrobiło się zimno, okrył ramiona workiem."
+    },
+    {
+      "type": "choice",
+      "question": "Why did he move the sack under the line?",
+      "options": [
+        "So the line did not cut his back",
+        "So the fish could not see it",
+        "So the sack was dry"
+      ],
+      "answer": "So the line did not cut his back",
+      "explanation": "Worek leżał pod żyłką, żeby nie raniła mu pleców."
+    },
+    {
+      "type": "choice",
+      "question": "What came out one by one?",
+      "options": [
+        "The stars",
+        "The birds",
+        "The fish"
+      ],
+      "answer": "The stars",
+      "explanation": "Gwiazdy wychodziły jedna po drugiej."
+    },
+    {
+      "type": "choice",
+      "question": "What does Santiago say to the fish?",
+      "options": [
+        "He loves and respects it, but he must kill it.",
+        "He wants to let it go.",
+        "He is afraid of it."
+      ],
+      "answer": "He loves and respects it, but he must kill it.",
+      "explanation": "Santiago kocha i szanuje rybę, ale musi ją zabić."
+    },
+    {
+      "type": "choice",
+      "question": "In the story about the two marlins, who eats first?",
+      "options": [
+        "The female",
+        "The male",
+        "The boy"
+      ],
+      "answer": "The female",
+      "explanation": "Samiec zawsze pozwala samicy jeść pierwszej."
+    },
+    {
+      "type": "choice",
+      "question": "What did the male marlin do when the female was in the boat?",
+      "options": [
+        "He jumped high out of the water next to the boat.",
+        "He swam away.",
+        "He took the hook."
+      ],
+      "answer": "He jumped high out of the water next to the boat.",
+      "explanation": "Samiec wyskoczył wysoko z wody obok łodzi, żeby na nią spojrzeć."
+    },
+    {
+      "type": "choice",
+      "question": "What does Santiago think about the sun, the moon and the stars?",
+      "options": [
+        "It is wonderful that we do not have to kill them.",
+        "They are too far away.",
+        "They are dangerous."
+      ],
+      "answer": "It is wonderful that we do not have to kill them.",
+      "explanation": "Cieszy się, że nie musi zabijać słońca, księżyca ani gwiazd."
+    },
+    {
+      "type": "choice",
+      "question": "The boat ___ to the north-west.",
+      "options": [
+        "moved",
+        "move",
+        "moves"
+      ],
+      "answer": "moved",
+      "explanation": "Past Simple od „move” to „moved”."
+    },
+    {
+      "type": "choice",
+      "question": "This is the opposite of “alive”. What is it?",
+      "options": [
+        "dead",
+        "tired",
+        "cold"
+      ],
+      "answer": "dead",
+      "explanation": "Martwy to „dead”."
+    },
+    {
+      "type": "input",
+      "question": "The old man held the line across his ___.",
+      "hint": "b___ (plecy)",
+      "answer": "back",
+      "explanation": "Plecy to „back”."
+    },
+    {
+      "type": "input",
+      "question": "The air became ___, and Santiago put a sack across his shoulders.",
+      "hint": "c___ (zimne)",
+      "answer": "cold",
+      "explanation": "Zimny to „cold”."
+    },
+    {
+      "type": "input",
+      "question": "The ___ came out, one by one.",
+      "hint": "s____ (gwiazdy)",
+      "answer": "stars",
+      "explanation": "Gwiazdy to „stars”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago wanted to ___, but he could not leave the line.",
+      "hint": "r___ (odpocząć)",
+      "answer": "rest",
+      "explanation": "Odpocząć to „rest”."
+    },
+    {
+      "type": "input",
+      "question": "“I will stay with you until I am ___,” said the old man.",
+      "hint": "d___ (martwy)",
+      "answer": "dead",
+      "explanation": "Martwy to „dead”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ryba nie przestała.",
+      "words": [
+        "The",
+        "fish",
+        "did",
+        "not",
+        "stop."
+      ],
+      "answer": "The fish did not stop.",
+      "explanation": "Past Simple przeczenie: „did not stop”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Gwiazdy wyszły jedna po drugiej.",
+      "words": [
+        "The",
+        "stars",
+        "came",
+        "out,",
+        "one",
+        "by",
+        "one."
+      ],
+      "answer": "The stars came out, one by one.",
+      "explanation": "„One by one” znaczy „jeden po drugim”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chciałbym, żeby chłopiec tu był.",
+      "words": [
+        "I",
+        "wish",
+        "the",
+        "boy",
+        "was",
+        "here."
+      ],
+      "answer": "I wish the boy was here.",
+      "explanation": "„I wish” wyraża życzenie."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Muszę być ostrożny.",
+      "words": [
+        "I",
+        "must",
+        "be",
+        "careful."
+      ],
+      "answer": "I must be careful.",
+      "explanation": "„Must” znaczy „muszę”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Noc była ciemna i cicha.",
+      "words": [
+        "The",
+        "night",
+        "was",
+        "dark",
+        "and",
+        "quiet."
+      ],
+      "answer": "The night was dark and quiet.",
+      "explanation": "„Dark and quiet” to „ciemna i cicha”."
+    }
+  ]
+}

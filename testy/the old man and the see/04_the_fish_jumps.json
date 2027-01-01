@@ -1,0 +1,299 @@
+{
+  "title": "The Fish Jumps",
+  "story": [
+    "Morning came, and the fish was still pulling. Santiago's back hurt, and his right hand was [stiff|sztywna] from the line.",
+    "Slowly the sun rose. The old man saw the line move [upward|w górę] in the water.",
+    "“He is coming up,” he said.",
+    "Then the fish jumped. It rose out of the sea and seemed to [hang|wisieć] in the air. It was [huge|ogromna]. Water [poured|lała się] off its sides in the sunlight. Its back was dark purple, with light purple [stripes|paski] on its sides. Its [sword|miecz] was as long as a baseball bat and [sharp|ostry] at the end. For a moment it stood in the air, and then it fell back into the water.",
+    "“He is two feet longer than my boat,” said the old man. “He is a marlin. And he is bigger than any fish I have ever seen.”",
+    "He thought carefully. “If the fish knew his own [strength|siła], he could swim away and break the line. But he does not know.”",
+    "Then the old man's left hand closed into a hard [claw|szpon]. It was a [cramp|skurcz]. “[Traitor|Zdrajco]!” he said. “Open! Work for me!” He put the hand in the water, but it did not open.",
+    "“I must eat,” he thought. “I need strength.” He cut the small tuna into pieces and ate them. “I wish I had some salt,” he said. The [raw|surowa] fish was good. Little by little, the cramp left his hand.",
+    "The sun climbed higher. The fish did not change direction. The old man watched the line and thought about the past.",
+    "Once, in a bar in Casablanca, he [wrestled|siłował się] with the strongest man on the [docks|nabrzeże], a big man from Cienfuegos. They sat at a table, with their [elbows|łokcie] on the wood, and held hands. For a day and a night, neither man won. People made [bets|zakłady], and everyone watched. At dawn, the people said, “It is a [draw|remis].” But Santiago [pushed|pchnął] with all his strength, and the big man's hand went down. After that, people called him El Campeón, the [champion|mistrz].",
+    "“If I could win that fight,” he thought, “I can win this one.”",
+    "The second evening came. The sun went down, and the fish still pulled the boat to the north. The old man was tired, but he felt [calm|spokojny]. He ate a little more tuna and drank some water. Then he rested his head on the sack and slept for an hour. In his dream, he saw a long line of [porpoises|morświny], playing in the water.",
+    "[Suddenly|Nagle] the line ran fast through his hands. The fish jumped again in the dark, and the line cut his right hand again. Santiago woke at once and held the line.",
+    "“[Easy|spokojnie],” he said. “Easy, fish. I am here.”"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What hurt when morning came?",
+      "options": [
+        "Santiago's back",
+        "His left foot",
+        "His eyes"
+      ],
+      "answer": "Santiago's back",
+      "explanation": "Bolały go plecy, a prawa dłoń była sztywna od żyłki."
+    },
+    {
+      "type": "choice",
+      "question": "What did the old man see in the water?",
+      "options": [
+        "The line moving upward",
+        "A big shark",
+        "The boy's boat"
+      ],
+      "answer": "The line moving upward",
+      "explanation": "Żyłka przesuwała się w górę – ryba wypływała."
+    },
+    {
+      "type": "choice",
+      "question": "What colour was the fish's back?",
+      "options": [
+        "Dark purple",
+        "Bright red",
+        "Silver"
+      ],
+      "answer": "Dark purple",
+      "explanation": "Grzbiet był ciemnofioletowy, z jasnofioletowymi paskami."
+    },
+    {
+      "type": "choice",
+      "question": "How long was the fish's sword?",
+      "options": [
+        "As long as a baseball bat",
+        "As long as an oar",
+        "As short as a knife"
+      ],
+      "answer": "As long as a baseball bat",
+      "explanation": "Miecz był długi jak kij bejsbolowy."
+    },
+    {
+      "type": "choice",
+      "question": "What kind of fish was it?",
+      "options": [
+        "A marlin",
+        "A tuna",
+        "A shark"
+      ],
+      "answer": "A marlin",
+      "explanation": "Santiago powiedział, że to marlin."
+    },
+    {
+      "type": "choice",
+      "question": "How did the fish compare with the boat?",
+      "options": [
+        "It was two feet longer.",
+        "It was shorter.",
+        "It was the same size."
+      ],
+      "answer": "It was two feet longer.",
+      "explanation": "Ryba była o dwie stopy dłuższa od łodzi."
+    },
+    {
+      "type": "choice",
+      "question": "What could the fish do if it knew its strength?",
+      "options": [
+        "Swim away and break the line",
+        "Jump into the boat",
+        "Eat the bait"
+      ],
+      "answer": "Swim away and break the line",
+      "explanation": "Gdyby znała swoją siłę, mogłaby odpłynąć i zerwać żyłkę."
+    },
+    {
+      "type": "choice",
+      "question": "What happened to the old man's left hand?",
+      "options": [
+        "It closed into a hard claw.",
+        "It started to bleed.",
+        "It fell asleep."
+      ],
+      "answer": "It closed into a hard claw.",
+      "explanation": "Lewa dłoń zacisnęła się w twardy szpon – to był skurcz."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago eat to get strength?",
+      "options": [
+        "The small tuna, raw",
+        "Bread and beans",
+        "Sardines from a box"
+      ],
+      "answer": "The small tuna, raw",
+      "explanation": "Pokroił małego tuńczyka i zjadł go na surowo."
+    },
+    {
+      "type": "choice",
+      "question": "What did he wish he had?",
+      "options": [
+        "Some salt",
+        "Some coffee",
+        "A second line"
+      ],
+      "answer": "Some salt",
+      "explanation": "Chciałby mieć trochę soli."
+    },
+    {
+      "type": "choice",
+      "question": "Where did Santiago wrestle the strongest man on the docks?",
+      "options": [
+        "In a bar in Casablanca",
+        "On the beach",
+        "On a boat"
+      ],
+      "answer": "In a bar in Casablanca",
+      "explanation": "Siłowali się w barze w Casablance."
+    },
+    {
+      "type": "choice",
+      "question": "How long did neither man win?",
+      "options": [
+        "A day and a night",
+        "One hour",
+        "Three days"
+      ],
+      "answer": "A day and a night",
+      "explanation": "Przez dzień i noc żaden nie wygrał."
+    },
+    {
+      "type": "choice",
+      "question": "What did people call Santiago after the fight?",
+      "options": [
+        "El Campeón",
+        "El Viejo",
+        "La Mar"
+      ],
+      "answer": "El Campeón",
+      "explanation": "Nazwali go „El Campeón”, czyli mistrz."
+    },
+    {
+      "type": "choice",
+      "question": "In which direction did the fish pull the boat on the second evening?",
+      "options": [
+        "To the north",
+        "To the south",
+        "Back to land"
+      ],
+      "answer": "To the north",
+      "explanation": "Ryba wciąż ciągnęła łódź na północ."
+    },
+    {
+      "type": "choice",
+      "question": "Santiago ___ for an hour with his head on the sack.",
+      "options": [
+        "slept",
+        "sleeps",
+        "sleeping"
+      ],
+      "answer": "slept",
+      "explanation": "Past Simple od „sleep” to „slept”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a sudden pain when a muscle becomes hard. What is it?",
+      "options": [
+        "a cramp",
+        "a claw",
+        "a draw"
+      ],
+      "answer": "a cramp",
+      "explanation": "Skurcz to „a cramp”."
+    },
+    {
+      "type": "input",
+      "question": "The fish had light purple ___ on its sides.",
+      "hint": "s______ (paski)",
+      "answer": "stripes",
+      "explanation": "Paski to „stripes”."
+    },
+    {
+      "type": "input",
+      "question": "Its ___ was as long as a baseball bat.",
+      "hint": "s____ (miecz)",
+      "answer": "sword",
+      "explanation": "Miecz to „sword”."
+    },
+    {
+      "type": "input",
+      "question": "“___!” he said to his left hand. “Open! Work for me!”",
+      "hint": "t_____ (zdrajca)",
+      "answer": "traitor",
+      "explanation": "Zdrajca to „traitor”."
+    },
+    {
+      "type": "input",
+      "question": "The ___ fish was good.",
+      "hint": "r__ (surowa)",
+      "answer": "raw",
+      "explanation": "Surowy to „raw”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago woke at once and held the ___.",
+      "hint": "l___ (żyłka)",
+      "answer": "line",
+      "explanation": "Żyłka to „line”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ryba znowu skoczyła w ciemności.",
+      "words": [
+        "The",
+        "fish",
+        "jumped",
+        "again",
+        "in",
+        "the",
+        "dark."
+      ],
+      "answer": "The fish jumped again in the dark.",
+      "explanation": "„Again” znaczy „znowu”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: On wypływa.",
+      "words": [
+        "He",
+        "is",
+        "coming",
+        "up."
+      ],
+      "answer": "He is coming up.",
+      "explanation": "Present Continuous: „is coming”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pokroił małego tuńczyka na kawałki.",
+      "words": [
+        "He",
+        "cut",
+        "the",
+        "small",
+        "tuna",
+        "into",
+        "pieces."
+      ],
+      "answer": "He cut the small tuna into pieces.",
+      "explanation": "„Cut – cut – cut” to czasownik nieregularny."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Spokojnie, rybo. Jestem tu.",
+      "words": [
+        "Easy,",
+        "fish.",
+        "I",
+        "am",
+        "here."
+      ],
+      "answer": "Easy, fish. I am here.",
+      "explanation": "„Easy” znaczy tu „spokojnie”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Słońce wspinało się wyżej.",
+      "words": [
+        "The",
+        "sun",
+        "climbed",
+        "higher."
+      ],
+      "answer": "The sun climbed higher.",
+      "explanation": "„Higher” to stopień wyższy od „high”."
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "title": "Home Again",
+  "story": [
+    "The old man reached the [harbour|port] in the middle of the night. The Terrace was closed, and everyone was asleep. He pulled the boat onto the beach and tied it to a [rock|skała]. The [skeleton|szkielet] of the great fish, with its white tail, was still tied to the boat.",
+    "He took the mast on his [shoulder|ramię] and began to climb the road to his house. It was heavy, and he had to stop. He sat down and rested. Then he stood up and tried again. He fell down five times before he reached his small house. He lay on the bed, on some old [newspapers|gazety], with his face down and his arms out and his hands open. Then he slept.",
+    "In the morning, the boy came to the house. The door was open, and the old man was asleep. When the boy saw the old man's hands, he began to [cry|płakać]. He went out [quietly|cicho] to get some hot coffee.",
+    "At the beach, many fishermen stood around the boat and looked at the skeleton. One of them [measured|zmierzył] it with a piece of rope. It was more than five metres long.",
+    "“What was it?” asked a fisherman.",
+    "“A marlin,” said another. “The biggest I have ever seen.”",
+    "The boy did not stop to talk. “Tell him I am [sorry|przykro mi],” said one of the fishermen. “Thank you,” said the boy. At the Terrace, he got the coffee, and he took it back to the house. He sat by the bed and waited.",
+    "At last, the old man opened his eyes.",
+    "“They [beat|pokonali] me, Manolin,” he said. “They really beat me.”",
+    "“He did not beat you. Not the fish.”",
+    "“No. It was after.”",
+    "“Pedrico is [looking after|opiekuje się] the boat and the lines,” said the boy. “What do you want to do with the head of the fish?”",
+    "“Let Pedrico cut it up for the fish [traps|pułapki].”",
+    "“And the sword?”",
+    "“Keep it, if you want it.”",
+    "“I want it,” said the boy. “Now we must make [plans|plany].”",
+    "“Did they look for me?”",
+    "“Of course. They looked with boats and planes.”",
+    "“The sea is very big and a small boat is hard to see,” said the old man. “I [missed|brakowało mi] talking to someone. And you? What did you catch?”",
+    "“One fish the first day, one the second and two the third.”",
+    "“Very good.”",
+    "“Now we fish together again.”",
+    "“No. I am not lucky anymore.”",
+    "“I do not [care about|przejmować się] luck,” said the boy. “I will bring the luck with me. And I have many things to learn from you.”",
+    "“Then we will fish together,” said the old man. “But first I must [heal|wyleczyć] my hands.”",
+    "The boy went out. That afternoon, at the Terrace, some [tourists|turyści] looked down at the water and saw a long white backbone and a huge tail, moving with the [waves|fale]. “What is that?” asked a woman. “Tiburon,” said the [waiter|kelner]. “A shark.” “I did not know sharks had such beautiful tails.”",
+    "Up in his house, the old man was sleeping again. The boy sat beside him and watched him. The old man was dreaming about the lions."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "When did the old man reach the harbour?",
+      "options": [
+        "In the middle of the night",
+        "At noon",
+        "At dawn"
+      ],
+      "answer": "In the middle of the night",
+      "explanation": "Starzec dotarł do portu w środku nocy."
+    },
+    {
+      "type": "choice",
+      "question": "What did he tie the boat to?",
+      "options": [
+        "A rock",
+        "The Terrace",
+        "A tree"
+      ],
+      "answer": "A rock",
+      "explanation": "Przywiązał łódź do skały."
+    },
+    {
+      "type": "choice",
+      "question": "What was still tied to the boat?",
+      "options": [
+        "The skeleton of the great fish",
+        "The sail",
+        "The boy"
+      ],
+      "answer": "The skeleton of the great fish",
+      "explanation": "Do łodzi wciąż był przywiązany szkielet wielkiej ryby."
+    },
+    {
+      "type": "choice",
+      "question": "What did the old man carry up the road?",
+      "options": [
+        "The mast",
+        "The marlin",
+        "The oars"
+      ],
+      "answer": "The mast",
+      "explanation": "Niósł maszt na ramieniu."
+    },
+    {
+      "type": "choice",
+      "question": "How many times did he fall down?",
+      "options": [
+        "Five times",
+        "Once",
+        "Never"
+      ],
+      "answer": "Five times",
+      "explanation": "Upadł pięć razy, zanim dotarł do domu."
+    },
+    {
+      "type": "choice",
+      "question": "How did he sleep on the bed?",
+      "options": [
+        "Face down, with his arms out and hands open",
+        "On his back",
+        "Under a blanket"
+      ],
+      "answer": "Face down, with his arms out and hands open",
+      "explanation": "Leżał twarzą w dół, z rozłożonymi rękami i otwartymi dłońmi."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boy do when he saw the old man's hands?",
+      "options": [
+        "He began to cry.",
+        "He laughed.",
+        "He woke the old man."
+      ],
+      "answer": "He began to cry.",
+      "explanation": "Chłopiec zaczął płakać i wyszedł po gorącą kawę."
+    },
+    {
+      "type": "choice",
+      "question": "How long was the skeleton?",
+      "options": [
+        "More than five metres",
+        "About one metre",
+        "Ten metres"
+      ],
+      "answer": "More than five metres",
+      "explanation": "Rybacy zmierzyli szkielet sznurem – miał ponad pięć metrów."
+    },
+    {
+      "type": "choice",
+      "question": "What did one fisherman say about the marlin?",
+      "options": [
+        "It was the biggest he had ever seen.",
+        "It was very small.",
+        "It was a shark."
+      ],
+      "answer": "It was the biggest he had ever seen.",
+      "explanation": "Rybak powiedział, że to największy marlin, jakiego widział."
+    },
+    {
+      "type": "choice",
+      "question": "What did the fisherman ask the boy to tell Santiago?",
+      "options": [
+        "That he was sorry",
+        "That the fish was sold",
+        "That the boat was lost"
+      ],
+      "answer": "That he was sorry",
+      "explanation": "Rybak prosił, żeby przekazać, że jest mu przykro."
+    },
+    {
+      "type": "choice",
+      "question": "Who is looking after the boat and the lines?",
+      "options": [
+        "Pedrico",
+        "Manolin",
+        "The waiter"
+      ],
+      "answer": "Pedrico",
+      "explanation": "Łodzią i żyłkami opiekuje się Pedrico."
+    },
+    {
+      "type": "choice",
+      "question": "What does the boy want to keep?",
+      "options": [
+        "The sword",
+        "The tail",
+        "The skeleton"
+      ],
+      "answer": "The sword",
+      "explanation": "Chłopiec chce zatrzymać miecz marlina."
+    },
+    {
+      "type": "choice",
+      "question": "How did people look for Santiago?",
+      "options": [
+        "With boats and planes",
+        "Only on the beach",
+        "They did not look"
+      ],
+      "answer": "With boats and planes",
+      "explanation": "Szukano go łodziami i samolotami."
+    },
+    {
+      "type": "choice",
+      "question": "What does the boy say about luck?",
+      "options": [
+        "He does not care about it and will bring it himself.",
+        "He thinks Santiago has too much.",
+        "He wants to sell it."
+      ],
+      "answer": "He does not care about it and will bring it himself.",
+      "explanation": "Chłopiec mówi, że szczęście go nie obchodzi, a szczęście przyniesie ze sobą."
+    },
+    {
+      "type": "choice",
+      "question": "What must Santiago do first before fishing again?",
+      "options": [
+        "Heal his hands",
+        "Buy a new boat",
+        "Go to Africa"
+      ],
+      "answer": "Heal his hands",
+      "explanation": "Najpierw musi wyleczyć dłonie."
+    },
+    {
+      "type": "choice",
+      "question": "What did the tourists think the skeleton was?",
+      "options": [
+        "A shark",
+        "A whale",
+        "A marlin"
+      ],
+      "answer": "A shark",
+      "explanation": "Turyści myśleli, że to rekin – powiedział tak kelner."
+    },
+    {
+      "type": "input",
+      "question": "The boy went to the ___ to get the coffee.",
+      "hint": "T______ (kawiarnia Terrace)",
+      "answer": "Terrace",
+      "explanation": "Kawiarnia nosi nazwę „the Terrace”."
+    },
+    {
+      "type": "input",
+      "question": "He took the mast on his ___.",
+      "hint": "s______ (ramię)",
+      "answer": "shoulder",
+      "explanation": "Ramię to „shoulder”."
+    },
+    {
+      "type": "input",
+      "question": "He lay on some old ___.",
+      "hint": "n________ (gazety)",
+      "answer": "newspapers",
+      "explanation": "Gazety to „newspapers”."
+    },
+    {
+      "type": "input",
+      "question": "The boy said: “Now we must make ___.”",
+      "hint": "p____ (plany)",
+      "answer": "plans",
+      "explanation": "Plany to „plans”."
+    },
+    {
+      "type": "input",
+      "question": "The old man was dreaming about the ___.",
+      "hint": "l____ (lwy)",
+      "answer": "lions",
+      "explanation": "Lwy to „lions”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Łódź była przywiązana do skały.",
+      "words": [
+        "The",
+        "boat",
+        "was",
+        "tied",
+        "to",
+        "a",
+        "rock."
+      ],
+      "answer": "The boat was tied to a rock.",
+      "explanation": "Strona bierna: „was tied”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec usiadł przy łóżku.",
+      "words": [
+        "The",
+        "boy",
+        "sat",
+        "by",
+        "the",
+        "bed."
+      ],
+      "answer": "The boy sat by the bed.",
+      "explanation": "„Sit – sat – sat”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Pokonali mnie.",
+      "words": [
+        "They",
+        "beat",
+        "me."
+      ],
+      "answer": "They beat me.",
+      "explanation": "„Beat” znaczy tu „pokonać”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Teraz łowimy razem.",
+      "words": [
+        "Now",
+        "we",
+        "fish",
+        "together",
+        "again."
+      ],
+      "answer": "Now we fish together again.",
+      "explanation": "„Together again” znaczy „znowu razem”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Stary człowiek znowu spał.",
+      "words": [
+        "The",
+        "old",
+        "man",
+        "was",
+        "sleeping",
+        "again."
+      ],
+      "answer": "The old man was sleeping again.",
+      "explanation": "Past Continuous: „was sleeping”."
+    }
+  ]
+}

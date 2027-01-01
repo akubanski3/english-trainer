@@ -1,0 +1,300 @@
+{
+  "title": "The Sharks",
+  "story": [
+    "The first shark came about two hours later. It was a big [mako|żarłacz makrelowy], with a dark blue back and silver sides. It swam fast, following the blood, and its mouth was open. It had eight [rows|rzędów] of sharp [teeth|zębów].",
+    "“Ay,” said the old man.",
+    "The shark hit the marlin and [tore off|oderwał] a big piece of meat. The old man pushed the harpoon into the shark's head. The shark [turned over|przewrócił się] and died, but it took the harpoon with it, and the rope too. It also took forty [pounds|funtów] of the marlin.",
+    "“He took my harpoon,” said the old man. “And the blood will bring more.”",
+    "He could not look at the fish. It was not beautiful now. It had a deep, [ugly|brzydką] hole in its side.",
+    "“I am sorry, fish,” he said. “It all went wrong.”",
+    "He tied his [knife|nóż] to the end of an [oar|wiosło]. “Now I have a [weapon|broń],” he said. “I am old, but I will fight. A man can lose in the end, but he can still fight.”",
+    "Two more sharks came, with [wide|szerokimi], [flat|płaskimi] noses. They bit the marlin from [below|od dołu]. The old man hit the first one with the knife, and it died. The second shark [pulled away|odsunął się], and the knife [broke|złamał się] in its head.",
+    "Now he had only a short [club|pałka] and the [tiller|rumpel] of the boat. “I will fight them with these,” he said.",
+    "The sun went down. The sea became dark. In the night, more sharks came, and then more. The old man could not see them. He heard them hit the fish, and he felt the boat move. He [swung|zamachnął się] the club at the [shapes|kształty] in the water, and each time he hit something. But each time the fish was [lighter|lżejsza], and the boat was lighter too.",
+    "At last, there was nothing more for the sharks to eat. They went away.",
+    "The old man sat down in the back of the boat. He felt a [strange|dziwny] [taste|smak] in his mouth, and he [spat|splunął] into the sea.",
+    "“Eat that, sharks,” he said, “and dream that you have killed a man.”",
+    "Then he looked at the fish. Only the long white [backbone|kręgosłup], the big tail and the sharp sword were left. Everything else was gone.",
+    "“I am sorry, fish,” said the old man. “I went out too far. I [spoiled|zepsułem] it for both of us.”",
+    "He held the tiller and [steered|sterował] toward the light in the sky, the [glow|poświata] of Havana. The wind was good, and the boat moved [steadily|równo]. He was too tired to think."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "When did the first shark come?",
+      "options": [
+        "About two hours later",
+        "At dawn",
+        "The next week"
+      ],
+      "answer": "About two hours later",
+      "explanation": "Pierwszy rekin przypłynął po około dwóch godzinach."
+    },
+    {
+      "type": "choice",
+      "question": "What kind of shark was the first one?",
+      "options": [
+        "A big mako",
+        "A small tuna",
+        "A whale"
+      ],
+      "answer": "A big mako",
+      "explanation": "Był to duży żarłacz makrelowy (mako)."
+    },
+    {
+      "type": "choice",
+      "question": "What did the shark follow?",
+      "options": [
+        "The blood",
+        "The light",
+        "The sail"
+      ],
+      "answer": "The blood",
+      "explanation": "Rekin płynął za krwią marlina."
+    },
+    {
+      "type": "choice",
+      "question": "How many rows of teeth did it have?",
+      "options": [
+        "Eight",
+        "Two",
+        "Twenty"
+      ],
+      "answer": "Eight",
+      "explanation": "Miał osiem rzędów ostrych zębów."
+    },
+    {
+      "type": "choice",
+      "question": "What did the first shark take with it when it died?",
+      "options": [
+        "The harpoon and the rope",
+        "The oar",
+        "The sail"
+      ],
+      "answer": "The harpoon and the rope",
+      "explanation": "Rekin zabrał harpun i linę."
+    },
+    {
+      "type": "choice",
+      "question": "How much of the marlin did the first shark take?",
+      "options": [
+        "Forty pounds",
+        "Fifteen hundred pounds",
+        "Nothing"
+      ],
+      "answer": "Forty pounds",
+      "explanation": "Zabrał czterdzieści funtów marlina."
+    },
+    {
+      "type": "choice",
+      "question": "Why could Santiago not look at the fish?",
+      "options": [
+        "It was not beautiful now.",
+        "It was too far away.",
+        "It was alive."
+      ],
+      "answer": "It was not beautiful now.",
+      "explanation": "Ryba miała w boku głęboką, brzydką dziurę."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago tie to the end of an oar?",
+      "options": [
+        "His knife",
+        "The rope",
+        "The sack"
+      ],
+      "answer": "His knife",
+      "explanation": "Przywiązał nóż do końca wiosła, żeby mieć broń."
+    },
+    {
+      "type": "choice",
+      "question": "What did the two next sharks look like?",
+      "options": [
+        "They had wide, flat noses.",
+        "They were white.",
+        "They were very small."
+      ],
+      "answer": "They had wide, flat noses.",
+      "explanation": "Dwa kolejne rekiny miały szerokie, płaskie nosy."
+    },
+    {
+      "type": "choice",
+      "question": "What happened to the knife?",
+      "options": [
+        "It broke in the second shark's head.",
+        "It fell into the sea.",
+        "It was lost in the boat."
+      ],
+      "answer": "It broke in the second shark's head.",
+      "explanation": "Nóż złamał się w głowie drugiego rekina."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago have after the knife broke?",
+      "options": [
+        "A short club and the tiller",
+        "A second harpoon",
+        "Nothing"
+      ],
+      "answer": "A short club and the tiller",
+      "explanation": "Zostały mu tylko krótka pałka i rumpel."
+    },
+    {
+      "type": "choice",
+      "question": "Why was the boat lighter each time?",
+      "options": [
+        "The sharks ate more of the fish.",
+        "Santiago threw the sail away.",
+        "The wind was strong."
+      ],
+      "answer": "The sharks ate more of the fish.",
+      "explanation": "Z każdym atakiem rekiny zjadały więcej marlina."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago spit into the sea?",
+      "options": [
+        "A strange taste from his mouth",
+        "Water",
+        "Fish bones"
+      ],
+      "answer": "A strange taste from his mouth",
+      "explanation": "Poczuł dziwny smak w ustach i splunął do morza."
+    },
+    {
+      "type": "choice",
+      "question": "What was left of the marlin at the end?",
+      "options": [
+        "The backbone, the tail and the sword",
+        "The whole fish",
+        "Only the head"
+      ],
+      "answer": "The backbone, the tail and the sword",
+      "explanation": "Został kręgosłup, ogon i miecz."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ the tiller and steered toward Havana.",
+      "options": [
+        "held",
+        "hold",
+        "holds"
+      ],
+      "answer": "held",
+      "explanation": "Past Simple od „hold” to „held”."
+    },
+    {
+      "type": "choice",
+      "question": "This is all the bones of an animal. What is it?",
+      "options": [
+        "a skeleton",
+        "a weapon",
+        "a club"
+      ],
+      "answer": "a skeleton",
+      "explanation": "Szkielet to „a skeleton”."
+    },
+    {
+      "type": "input",
+      "question": "He tied his ___ to the end of an oar.",
+      "hint": "k____ (nóż)",
+      "answer": "knife",
+      "explanation": "Nóż to „knife”."
+    },
+    {
+      "type": "input",
+      "question": "Now he had only a short ___ and the tiller.",
+      "hint": "c___ (pałka)",
+      "answer": "club",
+      "explanation": "Pałka to „club”."
+    },
+    {
+      "type": "input",
+      "question": "The shark had eight rows of sharp ___.",
+      "hint": "t____ (zęby)",
+      "answer": "teeth",
+      "explanation": "Zęby to „teeth”."
+    },
+    {
+      "type": "input",
+      "question": "He felt a strange ___ in his mouth.",
+      "hint": "t____ (smak)",
+      "answer": "taste",
+      "explanation": "Smak to „taste”."
+    },
+    {
+      "type": "input",
+      "question": "The old man sat down in the ___ of the boat.",
+      "hint": "b___ (tył)",
+      "answer": "back",
+      "explanation": "Tył to „back”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rekin uderzył w marlina.",
+      "words": [
+        "The",
+        "shark",
+        "hit",
+        "the",
+        "marlin."
+      ],
+      "answer": "The shark hit the marlin.",
+      "explanation": "„Hit – hit – hit” to czasownik nieregularny."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Teraz mam broń.",
+      "words": [
+        "Now",
+        "I",
+        "have",
+        "a",
+        "weapon."
+      ],
+      "answer": "Now I have a weapon.",
+      "explanation": "„Weapon” znaczy „broń”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jestem stary, ale będę walczyć.",
+      "words": [
+        "I",
+        "am",
+        "old,",
+        "but",
+        "I",
+        "will",
+        "fight."
+      ],
+      "answer": "I am old, but I will fight.",
+      "explanation": "„But” łączy przeciwstawne myśli."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rekiny odpłynęły.",
+      "words": [
+        "They",
+        "went",
+        "away."
+      ],
+      "answer": "They went away.",
+      "explanation": "„Go – went – gone”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Był zbyt zmęczony, żeby myśleć.",
+      "words": [
+        "He",
+        "was",
+        "too",
+        "tired",
+        "to",
+        "think."
+      ],
+      "answer": "He was too tired to think.",
+      "explanation": "„Too … to” znaczy „zbyt … żeby”."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "title": "Far Out on the Sea",
+  "story": [
+    "It was still [dark|ciemno] when the old man went to the boy's house. The boy was [asleep|śpiący]. Santiago touched his [foot|stopa] [gently|delikatnie], and the boy [woke up|obudził się].",
+    "“Good morning,” said the boy. “I will get the [coffee|kawa].”",
+    "They drank [hot|gorący] coffee at the Terrace. Then they carried the lines, the [harpoon|harpun] and the [mast|maszt] to the small boat. The boy had the [sardines|sardynki] in a [box|pudełko].",
+    "“Good [luck|szczęście], old man,” he said.",
+    "“Thank you,” said Santiago. He put the [oars|wiosła] in the water and [rowed|wiosłował] out of the [harbour|port] in the dark. He could hear other boats, but he could not see them.",
+    "Far from [land|ląd], the [smell|zapach] of the [shore|brzeg] was gone. Santiago loved the sea. He called her la mar, as people do in Spanish when they love her. Some of the young fishermen called her el mar, as if she were an [enemy|wróg]. But the old man always thought of the sea as a [woman|kobieta]. If she was sometimes [cruel|okrutna], it was because she could not help it.",
+    "He rowed [slowly|powoli] and [steadily|równomiernie]. In the first light, [flying fish|latające ryby] jumped out of the water, [silver|srebrne] and [quick|szybkie]. A small dark [bird|ptak] flew above the boat. It looked [tired|zmęczony].",
+    "“Rest, little bird,” said the old man. “Then go and take your [chance|szansa], like every man, bird and fish.”",
+    "When the sun came up, he put out his lines. There were four, and each one went down to a different [depth|głębokość]. On each hook there was a [fresh|świeża] sardine. The hook was completely [hidden|ukryty] inside the fish, so the big fish would think it was just a good [meal|posiłek].",
+    "Soon he saw a bird [circling|krążący] and [diving|nurkujący]. Under it, a [school|ławica] of small [tuna|tuńczyki] jumped in the water. Santiago quickly [caught|złowił] one and put it in the boat. “I will keep you for [bait|przynęta],” he said.",
+    "The sun rose higher and the day became hot. The old man did not [worry|martwić się]. “Some men say they want luck,” he thought. “I [prefer|wolę] to be [exact|dokładny]. Then, when luck comes, I am [ready|gotowy].”",
+    "At [noon|południe], he felt something on the [deepest|najgłębsza] line, one hundred [fathoms|sążni] below him. It was only a small [touch|dotyk].",
+    "“It is only a fish,” he thought. But the touch came again, [soft|delikatne] and [careful|ostrożne].",
+    "“Come on,” he said quietly. “Take it. Eat it. The sardines are fresh. You are down there in the dark water, so come up and eat them.”",
+    "He [waited|czekał]. Then he felt a [harder|mocniejszy] touch, and a harder one.",
+    "“Eat it well,” said the old man. “Eat it, please.”",
+    "The line began to move slowly. The fish was swimming away with the bait. The old man held the line gently and waited. Then he pulled hard, to [set the hook|zaciąć haczyk]. Nothing happened. The fish only swam on, slowly, and the small boat began to move behind it, to the [north-west|północny zachód].",
+    "“Now it begins,” thought Santiago."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "What time was it when the old man went to the boy's house?",
+      "options": [
+        "It was still dark.",
+        "It was noon.",
+        "It was evening."
+      ],
+      "answer": "It was still dark.",
+      "explanation": "Było jeszcze ciemno, a chłopiec spał."
+    },
+    {
+      "type": "choice",
+      "question": "Who had the sardines in a box?",
+      "options": [
+        "The boy",
+        "Santiago",
+        "The waiter"
+      ],
+      "answer": "The boy",
+      "explanation": "Sardynki w pudełku miał chłopiec."
+    },
+    {
+      "type": "choice",
+      "question": "Where did they drink hot coffee?",
+      "options": [
+        "At the Terrace",
+        "In the boat",
+        "At the boy's house"
+      ],
+      "answer": "At the Terrace",
+      "explanation": "Kawę pili w kawiarni Terrace."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago call the sea?",
+      "options": [
+        "La mar",
+        "El mar",
+        "La luna"
+      ],
+      "answer": "La mar",
+      "explanation": "Santiago kochał morze i nazywał je „la mar”, jak kobietę."
+    },
+    {
+      "type": "choice",
+      "question": "Why did some young fishermen say “el mar”?",
+      "options": [
+        "They thought of the sea as an enemy.",
+        "They loved the sea very much.",
+        "They did not speak Spanish."
+      ],
+      "answer": "They thought of the sea as an enemy.",
+      "explanation": "Młodzi rybacy traktowali morze jak wroga."
+    },
+    {
+      "type": "choice",
+      "question": "What flew above the boat in the first light?",
+      "options": [
+        "A small dark bird",
+        "A big white bird",
+        "A flying boat"
+      ],
+      "answer": "A small dark bird",
+      "explanation": "Nad łodzią leciał mały ciemny ptak, który wyglądał na zmęczonego."
+    },
+    {
+      "type": "choice",
+      "question": "How many lines did Santiago put out?",
+      "options": [
+        "Four",
+        "Two",
+        "Ten"
+      ],
+      "answer": "Four",
+      "explanation": "Były cztery żyłki, każda na innej głębokości."
+    },
+    {
+      "type": "choice",
+      "question": "Where was the hook?",
+      "options": [
+        "Completely hidden inside the sardine",
+        "On the boat",
+        "Under the sail"
+      ],
+      "answer": "Completely hidden inside the sardine",
+      "explanation": "Haczyk był całkowicie ukryty w sardynce."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago catch from the school of tuna?",
+      "options": [
+        "One small tuna, for bait",
+        "Ten big tuna",
+        "No fish"
+      ],
+      "answer": "One small tuna, for bait",
+      "explanation": "Złowił jednego małego tuńczyka i zachował go na przynętę."
+    },
+    {
+      "type": "choice",
+      "question": "What does Santiago prefer?",
+      "options": [
+        "To be exact",
+        "To be lucky",
+        "To sleep"
+      ],
+      "answer": "To be exact",
+      "explanation": "Woli być dokładny, żeby być gotowym, gdy przyjdzie szczęście."
+    },
+    {
+      "type": "choice",
+      "question": "When did he feel something on the deepest line?",
+      "options": [
+        "At noon",
+        "At dawn",
+        "At night"
+      ],
+      "answer": "At noon",
+      "explanation": "Poczuł dotyk w samo południe."
+    },
+    {
+      "type": "choice",
+      "question": "How deep was the deepest line?",
+      "options": [
+        "One hundred fathoms",
+        "Ten fathoms",
+        "One thousand fathoms"
+      ],
+      "answer": "One hundred fathoms",
+      "explanation": "Najgłębsza żyłka schodziła na sto sążni."
+    },
+    {
+      "type": "choice",
+      "question": "In which direction did the small boat begin to move?",
+      "options": [
+        "To the north-west",
+        "To the south",
+        "Back to the harbour"
+      ],
+      "answer": "To the north-west",
+      "explanation": "Ryba ciągnęła łódź na północny zachód."
+    },
+    {
+      "type": "choice",
+      "question": "The boy ___ the sardines in a box.",
+      "options": [
+        "had",
+        "has",
+        "have"
+      ],
+      "answer": "had",
+      "explanation": "Past Simple od „have” to „had”."
+    },
+    {
+      "type": "choice",
+      "question": "He put the oars ___ the water.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "in",
+      "explanation": "„In the water” znaczy „w wodzie”."
+    },
+    {
+      "type": "choice",
+      "question": "These are long sticks used to row a boat. What are they?",
+      "options": [
+        "oars",
+        "hooks",
+        "sails"
+      ],
+      "answer": "oars",
+      "explanation": "Wiosła to „oars”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago touched the boy's ___ gently.",
+      "hint": "f___ (stopa)",
+      "answer": "foot",
+      "explanation": "Stopa to „foot”."
+    },
+    {
+      "type": "input",
+      "question": "He rowed out of the ___ in the dark.",
+      "hint": "h______ (port)",
+      "answer": "harbour",
+      "explanation": "Port to „harbour”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago loved the ___. He called her la mar.",
+      "hint": "s__ (morze)",
+      "answer": "sea",
+      "explanation": "Morze to „sea”."
+    },
+    {
+      "type": "input",
+      "question": "“I will keep you for ___,” he said.",
+      "hint": "b___ (przynęta)",
+      "answer": "bait",
+      "explanation": "Przynęta to „bait”."
+    },
+    {
+      "type": "input",
+      "question": "Flying fish jumped out of the water, ___ and quick.",
+      "hint": "s_____ (srebrne)",
+      "answer": "silver",
+      "explanation": "Srebrny to „silver”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec miał sardynki w pudełku.",
+      "words": [
+        "The",
+        "boy",
+        "had",
+        "the",
+        "sardines",
+        "in",
+        "a",
+        "box."
+      ],
+      "answer": "The boy had the sardines in a box.",
+      "explanation": "„In a box” stoi na końcu zdania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Wiosłował powoli i równomiernie.",
+      "words": [
+        "He",
+        "rowed",
+        "slowly",
+        "and",
+        "steadily."
+      ],
+      "answer": "He rowed slowly and steadily.",
+      "explanation": "Przysłówki „slowly” i „steadily” stoją po czasowniku."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Słyszał inne łodzie, ale ich nie widział.",
+      "words": [
+        "He",
+        "could",
+        "hear",
+        "other",
+        "boats,",
+        "but",
+        "he",
+        "could",
+        "not",
+        "see",
+        "them."
+      ],
+      "answer": "He could hear other boats, but he could not see them.",
+      "explanation": "„Could” wyraża możliwość w przeszłości."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ryba odpływała z przynętą.",
+      "words": [
+        "The",
+        "fish",
+        "was",
+        "swimming",
+        "away",
+        "with",
+        "the",
+        "bait."
+      ],
+      "answer": "The fish was swimming away with the bait.",
+      "explanation": "Past Continuous: „was swimming”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Teraz się zaczyna.",
+      "words": [
+        "Now",
+        "it",
+        "begins."
+      ],
+      "answer": "Now it begins.",
+      "explanation": "„Begin” w Present Simple: „it begins”."
+    }
+  ]
+}

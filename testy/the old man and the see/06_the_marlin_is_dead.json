@@ -1,0 +1,303 @@
+{
+  "title": "The Marlin Is Dead",
+  "story": [
+    "The harpoon went into the fish, high on its side, near the heart. Santiago [leaned|oparł się] on it with all his [weight|ciężar].",
+    "Then the fish came alive. It rose out of the water, showing all its great [length|długość] and [width|szerokość], all its [power|siła] and beauty. It seemed to [hang|wisieć] in the air above the old man and the boat. Then it fell into the sea with a [crash|trzask], and white water [covered|zalała] Santiago and the whole boat.",
+    "The old man felt [weak|słaby] and sick, and he could not see well. The harpoon line ran out slowly through his hands. When he could see again, the great fish was lying on its back, with its silver [belly|brzuch] up.",
+    "“I am a tired old man,” he said. “But I have killed this fish, my brother. Now I must do the hard work.”",
+    "First he [prepared|przygotował] the [ropes|liny]. Then he pulled the fish close to the boat. He passed a rope through its mouth and [tied|przywiązał] its head to the front of the boat. He tied its tail to the back. The marlin was longer than the boat. It made the old [skiff|łódka] look very small.",
+    "He put up the mast and the old [patched|połatany] sail. Then he sat in the back of the boat and looked at the fish. It was beautiful, silver and purple in the sun, and its eye was big and [calm|spokojne].",
+    "“How much does he [weigh|ważyć]?” the old man asked himself. “More than fifteen hundred [pounds|funtów], I think. Maybe much more. If I sell him at the [market|targ], I will get a lot of money.”",
+    "A light wind blew from the north-east. It was a good wind, and it took him toward home. The old man put his hand in the water. It was bleeding no more, and it was not as [stiff|sztywna] as before. He drank a little water and ate some small [shrimp|krewetki] that he found in the [weed|wodorosty] on the sea.",
+    "“I feel good,” he said. “Fish, I am taking you home. We are going together.”",
+    "For a time, he was happy. Flying fish jumped near the boat. The sea was blue, and the sun was warm. He thought about the boy, and he thought about the big town of Havana far away. He thought about how the people at the market would look at the fish.",
+    "But the blood from the marlin moved in the water behind the boat. The old man looked at it for a long time. He knew that blood [travels|podróżuje] far in the sea.",
+    "“It is too good to [last|trwać],” he said quietly."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where did the harpoon go into the fish?",
+      "options": [
+        "High on its side, near the heart",
+        "Into its eye",
+        "Into its tail"
+      ],
+      "answer": "High on its side, near the heart",
+      "explanation": "Harpun wszedł wysoko w bok ryby, blisko serca."
+    },
+    {
+      "type": "choice",
+      "question": "What did the fish do before it died?",
+      "options": [
+        "It rose out of the water and fell back with a crash.",
+        "It swam away.",
+        "It hid under the boat."
+      ],
+      "answer": "It rose out of the water and fell back with a crash.",
+      "explanation": "Ryba wyskoczyła z wody, zawisła w powietrzu i z hukiem opadła."
+    },
+    {
+      "type": "choice",
+      "question": "What covered Santiago and the whole boat?",
+      "options": [
+        "White water",
+        "Black smoke",
+        "Sand"
+      ],
+      "answer": "White water",
+      "explanation": "Biała woda zalała Santiago i całą łódź."
+    },
+    {
+      "type": "choice",
+      "question": "How was the fish lying when the old man could see again?",
+      "options": [
+        "On its back, with its silver belly up",
+        "On its side",
+        "Under the boat"
+      ],
+      "answer": "On its back, with its silver belly up",
+      "explanation": "Ryba leżała na grzbiecie, brzuchem do góry."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago call the fish?",
+      "options": [
+        "My brother",
+        "My enemy",
+        "My boat"
+      ],
+      "answer": "My brother",
+      "explanation": "Santiago nazwał rybę swoim bratem."
+    },
+    {
+      "type": "choice",
+      "question": "How did he tie the marlin to the boat?",
+      "options": [
+        "Head to the front, tail to the back",
+        "Both ends to the mast",
+        "Only by the tail"
+      ],
+      "answer": "Head to the front, tail to the back",
+      "explanation": "Głowę przywiązał z przodu łodzi, ogon z tyłu."
+    },
+    {
+      "type": "choice",
+      "question": "How long was the marlin compared with the boat?",
+      "options": [
+        "Longer than the boat",
+        "Shorter than the boat",
+        "The same as the boat"
+      ],
+      "answer": "Longer than the boat",
+      "explanation": "Marlin był dłuższy niż łódź."
+    },
+    {
+      "type": "choice",
+      "question": "What did the old man put up?",
+      "options": [
+        "The mast and the old patched sail",
+        "A new flag",
+        "A second line"
+      ],
+      "answer": "The mast and the old patched sail",
+      "explanation": "Postawił maszt i stary, połatany żagiel."
+    },
+    {
+      "type": "choice",
+      "question": "How much did Santiago think the fish weighed?",
+      "options": [
+        "More than fifteen hundred pounds",
+        "About fifty pounds",
+        "Exactly one hundred pounds"
+      ],
+      "answer": "More than fifteen hundred pounds",
+      "explanation": "Myślał, że ryba waży ponad tysiąc pięćset funtów."
+    },
+    {
+      "type": "choice",
+      "question": "Why did he want to sell the fish at the market?",
+      "options": [
+        "To get a lot of money",
+        "To give it to the sharks",
+        "To show it to the tourists"
+      ],
+      "answer": "To get a lot of money",
+      "explanation": "Liczył, że dostanie dużo pieniędzy."
+    },
+    {
+      "type": "choice",
+      "question": "From which direction did the light wind blow?",
+      "options": [
+        "From the north-east",
+        "From the south",
+        "From the west"
+      ],
+      "answer": "From the north-east",
+      "explanation": "Lekki wiatr wiał z północnego wschodu i niósł go do domu."
+    },
+    {
+      "type": "choice",
+      "question": "What did he eat?",
+      "options": [
+        "Small shrimp from the weed",
+        "A sandwich",
+        "The marlin"
+      ],
+      "answer": "Small shrimp from the weed",
+      "explanation": "Zjadł małe krewetki znalezione w wodorostach."
+    },
+    {
+      "type": "choice",
+      "question": "What did he think about when he was happy?",
+      "options": [
+        "The boy, Havana and the market",
+        "The sharks",
+        "His dream of lions"
+      ],
+      "answer": "The boy, Havana and the market",
+      "explanation": "Myślał o chłopcu, Hawanie i ludziach na targu."
+    },
+    {
+      "type": "choice",
+      "question": "Why was the old man worried at the end?",
+      "options": [
+        "The marlin's blood moved in the water behind the boat.",
+        "The wind stopped.",
+        "The sail was torn."
+      ],
+      "answer": "The marlin's blood moved in the water behind the boat.",
+      "explanation": "Krew niesie się daleko w morzu i może przyciągnąć rekiny."
+    },
+    {
+      "type": "choice",
+      "question": "The marlin was ___ than the boat.",
+      "options": [
+        "longer",
+        "long",
+        "longest"
+      ],
+      "answer": "longer",
+      "explanation": "Stopień wyższy od „long” to „longer”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a thick, strong string. What is it?",
+      "options": [
+        "a rope",
+        "a sail",
+        "a shrimp"
+      ],
+      "answer": "a rope",
+      "explanation": "Lina to „a rope”."
+    },
+    {
+      "type": "input",
+      "question": "He put up the ___ and the old patched sail.",
+      "hint": "m___ (maszt)",
+      "answer": "mast",
+      "explanation": "Maszt to „mast”."
+    },
+    {
+      "type": "input",
+      "question": "He tied the marlin with a ___.",
+      "hint": "r___ (lina)",
+      "answer": "rope",
+      "explanation": "Lina to „rope”."
+    },
+    {
+      "type": "input",
+      "question": "He ate some small ___ from the weed.",
+      "hint": "s_____ (krewetki)",
+      "answer": "shrimp",
+      "explanation": "Krewetki to „shrimp”."
+    },
+    {
+      "type": "input",
+      "question": "If I sell him at the ___, I will get a lot of money.",
+      "hint": "m_____ (targ)",
+      "answer": "market",
+      "explanation": "Targ to „market”."
+    },
+    {
+      "type": "input",
+      "question": "A light ___ blew from the north-east.",
+      "hint": "w___ (wiatr)",
+      "answer": "wind",
+      "explanation": "Wiatr to „wind”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Santiago oparł się na harpunie.",
+      "words": [
+        "Santiago",
+        "leaned",
+        "on",
+        "the",
+        "harpoon."
+      ],
+      "answer": "Santiago leaned on the harpoon.",
+      "explanation": "„Lean on” znaczy „opierać się na”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zabieram cię do domu.",
+      "words": [
+        "I",
+        "am",
+        "taking",
+        "you",
+        "home."
+      ],
+      "answer": "I am taking you home.",
+      "explanation": "Present Continuous: „am taking”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Morze było niebieskie, a słońce ciepłe.",
+      "words": [
+        "The",
+        "sea",
+        "was",
+        "blue",
+        "and",
+        "the",
+        "sun",
+        "was",
+        "warm."
+      ],
+      "answer": "The sea was blue and the sun was warm.",
+      "explanation": "„Was” to Past Simple od „to be”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Usiadł z tyłu łodzi.",
+      "words": [
+        "He",
+        "sat",
+        "in",
+        "the",
+        "back",
+        "of",
+        "the",
+        "boat."
+      ],
+      "answer": "He sat in the back of the boat.",
+      "explanation": "„Sit – sat – sat” to czasownik nieregularny."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: To jest zbyt piękne, by trwało.",
+      "words": [
+        "It",
+        "is",
+        "too",
+        "good",
+        "to",
+        "last."
+      ],
+      "answer": "It is too good to last.",
+      "explanation": "„Too … to” znaczy „zbyt … żeby”."
+    }
+  ]
+}

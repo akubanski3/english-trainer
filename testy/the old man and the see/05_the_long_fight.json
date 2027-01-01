@@ -1,0 +1,293 @@
+{
+  "title": "The Long Fight",
+  "story": [
+    "The third morning came, and the fish began to swim in a [circle|okrąg]. Santiago felt the change in the line at once. It was no longer pulling the boat [straight ahead|prosto przed siebie].",
+    "“He is turning,” said the old man. “Now I can pull a little.”",
+    "He pulled the line in slowly, as the fish swam in its big circle. But the work was [terrible|straszna]. His head felt light. Black [spots|plamy] danced in front of his eyes, and [sweat|pot] ran into them.",
+    "“I am [dizzy|zawroty głowy],” he said. “I cannot lose him now. Be calm, old man. Learn to [suffer|cierpieć] like a man.”",
+    "He was afraid he would [faint|zemdleć]. He [prayed|modlił się] ten Our Fathers and ten Hail Marys. “If I catch him,” he said, “I [promise|obiecuję] to make a trip to the Virgin of Cobre. This is a promise.” He did not pray with feeling, but the words helped him.",
+    "The circle was long, and each time the fish came back a little closer. At last, the old man saw a dark [shadow|cień] under the water. It passed under the boat, and it was so long that he could not believe it.",
+    "“No,” he said. “He cannot be so big.”",
+    "He pulled again. His hands were [bleeding|krwawiły], his back hurt, and every part of his body was tired. He drank the last of the water in the [bottle|butelka]. The sun was hot. Once more, the fish went away in a circle, and the old man held the line and waited.",
+    "He thought about the boy. “I wish the boy was here,” he said. “He would put water on my head. He would see this fish.”",
+    "The circles became smaller. Now the fish was only a few meters away. The old man could see the purple stripes and the great [tail|ogon], which was higher than a man's hand could [reach|sięgnąć]. The fish was swimming slowly, close to the [surface|powierzchnia], and its long sword was [pointing|wskazywał] forward.",
+    "Santiago spoke to the fish.",
+    "“Fish,” he said, “you are killing me. But you have a [right|prawo] to. I have never seen a [greater|większą] fish, or a more beautiful one, or a more calm and [noble|szlachetną] one. Come and kill me, brother. It does not [matter|mieć znaczenie] who kills whom.”",
+    "Then he told himself, “Now think [clearly|jasno]. Think like a man who has work to do.”",
+    "The fish came around again. The old man pulled hard with both hands, and with his [whole|całe] body, and with his whole heart. The fish turned slowly and came up [beside|obok] the boat. It lay on its side, long and silver in the sun, and looked at him with its great eye.",
+    "Santiago dropped the line. He [lifted|podniósł] the [harpoon|harpun] as high as he could. He used all the strength that he had, and the strength that he did not have."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "When did the fish begin to swim in a circle?",
+      "options": [
+        "On the third morning",
+        "On the first night",
+        "On the second evening"
+      ],
+      "answer": "On the third morning",
+      "explanation": "Ryba zaczęła krążyć trzeciego ranka."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago feel at once?",
+      "options": [
+        "The change in the line",
+        "A strong wind",
+        "Rain on his face"
+      ],
+      "answer": "The change in the line",
+      "explanation": "Od razu poczuł zmianę w żyłce – ryba nie ciągnęła już prosto."
+    },
+    {
+      "type": "choice",
+      "question": "What danced in front of his eyes?",
+      "options": [
+        "Black spots",
+        "Flying fish",
+        "Stars"
+      ],
+      "answer": "Black spots",
+      "explanation": "Przed oczami tańczyły mu czarne plamy."
+    },
+    {
+      "type": "choice",
+      "question": "What was Santiago afraid of?",
+      "options": [
+        "That he would faint",
+        "That the line would break",
+        "That the boy would leave"
+      ],
+      "answer": "That he would faint",
+      "explanation": "Bał się, że zemdleje."
+    },
+    {
+      "type": "choice",
+      "question": "What did he pray?",
+      "options": [
+        "Ten Our Fathers and ten Hail Marys",
+        "One long prayer",
+        "Nothing at all"
+      ],
+      "answer": "Ten Our Fathers and ten Hail Marys",
+      "explanation": "Odmówił dziesięć Ojcze nasz i dziesięć Zdrowaś Maryjo."
+    },
+    {
+      "type": "choice",
+      "question": "What did he promise if he caught the fish?",
+      "options": [
+        "A trip to the Virgin of Cobre",
+        "To sell the fish",
+        "To stop fishing"
+      ],
+      "answer": "A trip to the Virgin of Cobre",
+      "explanation": "Obiecał pielgrzymkę do Matki Boskiej z Cobre."
+    },
+    {
+      "type": "choice",
+      "question": "What did he see pass under the boat?",
+      "options": [
+        "A long, dark shadow",
+        "A shark",
+        "The boy's boat"
+      ],
+      "answer": "A long, dark shadow",
+      "explanation": "Pod łodzią przeszedł długi, ciemny cień."
+    },
+    {
+      "type": "choice",
+      "question": "What did he drink?",
+      "options": [
+        "The last of the water in the bottle",
+        "Hot coffee",
+        "Sea water"
+      ],
+      "answer": "The last of the water in the bottle",
+      "explanation": "Wypił resztkę wody z butelki."
+    },
+    {
+      "type": "choice",
+      "question": "What would the boy do if he was there?",
+      "options": [
+        "Put water on the old man's head",
+        "Cook supper",
+        "Row the boat"
+      ],
+      "answer": "Put water on the old man's head",
+      "explanation": "Chłopiec polałby mu głowę wodą i zobaczył rybę."
+    },
+    {
+      "type": "choice",
+      "question": "How far away was the fish when the circles became smaller?",
+      "options": [
+        "Only a few meters",
+        "Many kilometres",
+        "Exactly one hundred fathoms"
+      ],
+      "answer": "Only a few meters",
+      "explanation": "Ryba była zaledwie kilka metrów od łodzi."
+    },
+    {
+      "type": "choice",
+      "question": "What could the old man see?",
+      "options": [
+        "The purple stripes and the great tail",
+        "The fish's teeth",
+        "The fish's eyes only"
+      ],
+      "answer": "The purple stripes and the great tail",
+      "explanation": "Widział fioletowe paski i wielki ogon."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago call the fish?",
+      "options": [
+        "Brother",
+        "Enemy",
+        "Traitor"
+      ],
+      "answer": "Brother",
+      "explanation": "Powiedział: „Come and kill me, brother”."
+    },
+    {
+      "type": "choice",
+      "question": "What did he tell himself?",
+      "options": [
+        "Think clearly like a man who has work to do",
+        "Go home now",
+        "Sleep for an hour"
+      ],
+      "answer": "Think clearly like a man who has work to do",
+      "explanation": "Kazał sobie myśleć jasno, jak człowiek, który ma pracę do wykonania."
+    },
+    {
+      "type": "choice",
+      "question": "How did the fish lie beside the boat?",
+      "options": [
+        "On its side, long and silver",
+        "On its back",
+        "Under the water"
+      ],
+      "answer": "On its side, long and silver",
+      "explanation": "Leżała na boku, długa i srebrna w słońcu."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ the harpoon as high as he could.",
+      "options": [
+        "lifted",
+        "lift",
+        "lifts"
+      ],
+      "answer": "lifted",
+      "explanation": "Past Simple od „lift” to „lifted”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a dark shape made when something stops the light. What is it?",
+      "options": [
+        "a shadow",
+        "a circle",
+        "a bottle"
+      ],
+      "answer": "a shadow",
+      "explanation": "Cień to „a shadow”."
+    },
+    {
+      "type": "input",
+      "question": "The fish began to swim in a ___.",
+      "hint": "c_____ (okrąg)",
+      "answer": "circle",
+      "explanation": "Okrąg to „circle”."
+    },
+    {
+      "type": "input",
+      "question": "___ ran into his eyes.",
+      "hint": "s____ (pot)",
+      "answer": "sweat",
+      "explanation": "Pot to „sweat”."
+    },
+    {
+      "type": "input",
+      "question": "He drank the last of the water in the ___.",
+      "hint": "b_____ (butelka)",
+      "answer": "bottle",
+      "explanation": "Butelka to „bottle”."
+    },
+    {
+      "type": "input",
+      "question": "He could see the great ___ of the fish.",
+      "hint": "t___ (ogon)",
+      "answer": "tail",
+      "explanation": "Ogon to „tail”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago lifted the ___ as high as he could.",
+      "hint": "h______ (harpun)",
+      "answer": "harpoon",
+      "explanation": "Harpun to „harpoon”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: On się obraca.",
+      "words": [
+        "He",
+        "is",
+        "turning."
+      ],
+      "answer": "He is turning.",
+      "explanation": "Present Continuous: „is turning”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Kręci mi się w głowie.",
+      "words": [
+        "I",
+        "am",
+        "dizzy."
+      ],
+      "answer": "I am dizzy.",
+      "explanation": "„Dizzy” to „mający zawroty głowy”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Kręgi stały się mniejsze.",
+      "words": [
+        "The",
+        "circles",
+        "became",
+        "smaller."
+      ],
+      "answer": "The circles became smaller.",
+      "explanation": "„Smaller” to stopień wyższy od „small”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ryba leżała na boku.",
+      "words": [
+        "The",
+        "fish",
+        "lay",
+        "on",
+        "its",
+        "side."
+      ],
+      "answer": "The fish lay on its side.",
+      "explanation": "„Lie – lay – lain” to czasownik nieregularny."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Santiago puścił żyłkę.",
+      "words": [
+        "Santiago",
+        "dropped",
+        "the",
+        "line."
+      ],
+      "answer": "Santiago dropped the line.",
+      "explanation": "„Drop” w Past Simple: „dropped”."
+    }
+  ]
+}

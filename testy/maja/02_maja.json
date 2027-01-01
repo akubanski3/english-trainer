@@ -1,0 +1,293 @@
+{
+  "title": "Maja's School Trip & Photography Contest",
+  "story": [
+    "Last Friday Maja [went|poszła / pojechała] on a [school trip|wycieczka szkolna] to Kraków with her class and her [best friend|najlepsza przyjaciółka], Oliwia. They [left|wyjechali] early in the morning and [took|wzięli / pojechali] a fast [train|pociąg]. Maja [brought|przyniosła] her new [digital camera|aparat cyfrowy] in her [backpack|plecak] because she wanted to enter a [photography contest|konkurs fotograficzny].",
+    "First, they [visited|odwiedzili] an old [castle|zamek] on a hill. The [tour guide|przewodnik] [told|opowiedział] them amazing [legends|legendy] about dragons and kings. Maja [took photos|robiła zdjęcia] of the [courtyard|dziedziniec] and [recorded|nagrała] a short video of the [river|rzeka] below.",
+    "At noon everyone [felt|poczuł się] hungry, so they [stopped|zatrzymali się] at a [cosy café|przytulna kawiarnia] near the [main square|rynek główny]. Maja [ordered|zamówiła] warm [tomato soup|zupa pomidorowa] and [fresh juice|świeży sok], while Oliwia [ate|zjadła] a big [pancake|naleśnik] with [strawberries|truskawki].",
+    "In the afternoon they [walked|poszli] to a [science museum|muzeum nauki]. There was an [interactive exhibition|interaktywna wystawa] about [space|kosmos] and [robots|roboty]. Maja [tried|spróbowała] a [flight simulator|symulator lotu] and [learnt|nauczyła się] how to [control|sterować] a small [drone|dron].",
+    "On the way back to the [train station|dworzec kolejowy], they [saw|zobaczyli] a [street musician|muzyk uliczny] playing the [violin|skrzypce]. Maja [dropped|wrzuciła] a [coin|moneta] into his case and [caught|złapała] the perfect photo in the golden [sunset|zachód słońca].",
+    "When Maja [got home|wróciła do domu], she [edited|zredagowała / obrobiła] her best photo on her [laptop|laptop] and [sent|wysłała] it to the contest [organizers|organizatorzy]. She [fell asleep|zasnęła] quickly, smiling about her [unforgettable|niezapomniany] day!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "How did Maja and her class travel to Kraków?",
+      "options": [
+        "By coach",
+        "By train",
+        "By plane"
+      ],
+      "answer": "By train",
+      "explanation": "W pierwszym akapicie czytamy: 'they left early in the morning and took a fast train' (pojechali szybkim pociągiem)."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Maja bring her digital camera?",
+      "options": [
+        "To sell it at the market",
+        "To enter a photography contest",
+        "To lend it to her teacher"
+      ],
+      "answer": "To enter a photography contest",
+      "explanation": "Maja zabrała aparat cyfrowy, ponieważ chciała wziąć udział w konkursie fotograficznym ('wanted to enter a photography contest')."
+    },
+    {
+      "type": "choice",
+      "question": "What did the tour guide tell the students about?",
+      "options": [
+        "Space and robots",
+        "Dragons and kings",
+        "Street musicians"
+      ],
+      "answer": "Dragons and kings",
+      "explanation": "W drugim akapicie przewodnik opowiedział niesamowite legendy o smokach i królach ('legends about dragons and kings')."
+    },
+    {
+      "type": "choice",
+      "question": "What did Oliwia eat at the cosy café?",
+      "options": [
+        "Tomato soup",
+        "A big pancake with strawberries",
+        "A chocolate cake"
+      ],
+      "answer": "A big pancake with strawberries",
+      "explanation": "Maja zamówiła zupę pomidorową, a Oliwia zjadła dużego naleśnika z truskawkami ('ate a big pancake with strawberries')."
+    },
+    {
+      "type": "choice",
+      "question": "What did Maja try at the science museum?",
+      "options": [
+        "A flight simulator",
+        "A VR headset",
+        "A 3D printer"
+      ],
+      "answer": "A flight simulator",
+      "explanation": "W muzeum nauki Maja spróbowała symulatora lotu ('tried a flight simulator')."
+    },
+    {
+      "type": "choice",
+      "question": "Last Friday Maja ___ on a school trip to Kraków.",
+      "options": [
+        "went",
+        "goed",
+        "gone"
+      ],
+      "answer": "went",
+      "explanation": "Czasownik 'go' jest nieregularny – w czasie Past Simple ma formę 'went'."
+    },
+    {
+      "type": "choice",
+      "question": "Maja ___ her new digital camera in her backpack.",
+      "options": [
+        "bringed",
+        "brought",
+        "bought"
+      ],
+      "answer": "brought",
+      "explanation": "Przynieść to 'bring', a jego forma Past Simple to 'brought' (nie mylić z 'bought' od 'buy' – kupić)."
+    },
+    {
+      "type": "choice",
+      "question": "The tour guide ___ them amazing legends about dragons.",
+      "options": [
+        "telled",
+        "told",
+        "said"
+      ],
+      "answer": "told",
+      "explanation": "Opowiedzieć komuś to 'tell someone' – forma przeszła od 'tell' to 'told'."
+    },
+    {
+      "type": "choice",
+      "question": "At noon everyone ___ hungry.",
+      "options": [
+        "felt",
+        "falled",
+        "feeled"
+      ],
+      "answer": "felt",
+      "explanation": "Czasownik 'feel' (czuć się) w czasie Past Simple ma formę 'felt'."
+    },
+    {
+      "type": "choice",
+      "question": "Maja ___ the perfect photo in the golden sunset.",
+      "options": [
+        "catched",
+        "caught",
+        "cut"
+      ],
+      "answer": "caught",
+      "explanation": "Forma Past Simple od nieregularnego czasownika 'catch' (złapać / uchwycić) to 'caught'."
+    },
+    {
+      "type": "choice",
+      "question": "When Maja got home, she ___ her best photo on her laptop.",
+      "options": [
+        "edited",
+        "recorded",
+        "ordered"
+      ],
+      "answer": "edited",
+      "explanation": "Zredagować / obrobić zdjęcie to po angielsku 'edit' (w Past Simple: 'edited')."
+    },
+    {
+      "type": "choice",
+      "question": "She ___ her photo to the contest organizers.",
+      "options": [
+        "sended",
+        "sent",
+        "left"
+      ],
+      "answer": "sent",
+      "explanation": "Forma przeszła od nieregularnego czasownika 'send' (wysłać) to 'sent'."
+    },
+    {
+      "type": "choice",
+      "question": "This person shows tourists around a castle or a museum. Who is it?",
+      "options": [
+        "a tour guide",
+        "a street musician",
+        "a lifeguard"
+      ],
+      "answer": "a tour guide",
+      "explanation": "Przewodnik turystyczny to po angielsku 'a tour guide'."
+    },
+    {
+      "type": "choice",
+      "question": "You put your books, camera and water bottle inside this bag. What is it?",
+      "options": [
+        "a courtyard",
+        "a backpack",
+        "a coin"
+      ],
+      "answer": "a backpack",
+      "explanation": "Plecak to po angielsku 'a backpack'."
+    },
+    {
+      "type": "choice",
+      "question": "This small flying machine can be controlled from the ground. What is it?",
+      "options": [
+        "a drone",
+        "a violin",
+        "a pancake"
+      ],
+      "answer": "a drone",
+      "explanation": "Dron to po angielsku 'a drone'."
+    },
+    {
+      "type": "choice",
+      "question": "You see this colorful light in the sky when the sun goes down. What is it?",
+      "options": [
+        "a sunset",
+        "a legend",
+        "a train station"
+      ],
+      "answer": "a sunset",
+      "explanation": "Zachód słońca to po angielsku 'a sunset'."
+    },
+    {
+      "type": "input",
+      "question": "They ___ early in the morning to catch the train.",
+      "hint": "l___ (wyjechali – czas przeszły od leave)",
+      "answer": "left",
+      "explanation": "Forma Past Simple od czasownika 'leave' (wyjechać, opuścić) to 'left'."
+    },
+    {
+      "type": "input",
+      "question": "Maja took photos of the old ___.",
+      "hint": "c________ (dziedziniec)",
+      "answer": "courtyard",
+      "explanation": "Dziedziniec to po angielsku 'courtyard'."
+    },
+    {
+      "type": "input",
+      "question": "At the café, Maja ordered warm tomato ___.",
+      "hint": "s___ (zupa)",
+      "answer": "soup",
+      "explanation": "Zupa pomidorowa to 'tomato soup'."
+    },
+    {
+      "type": "input",
+      "question": "They saw a street musician playing the ___.",
+      "hint": "v_____ (skrzypce)",
+      "answer": "violin",
+      "explanation": "Skrzypce to po angielsku 'violin'."
+    },
+    {
+      "type": "input",
+      "question": "She dropped a ___ into the musician's case.",
+      "hint": "c___ (moneta)",
+      "answer": "coin",
+      "explanation": "Moneta to po angielsku 'coin'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W zeszły piątek Maja pojechała na wycieczkę szkolną do Krakowa.",
+      "words": [
+        "Last",
+        "Friday",
+        "Maja",
+        "went",
+        "on",
+        "a",
+        "school",
+        "trip",
+        "to",
+        "Kraków."
+      ],
+      "answer": "Last Friday Maja went on a school trip to Kraków.",
+      "explanation": "Poprawny szyk zdania: Last Friday + Maja + went + on a school trip to Kraków."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Najpierw odwiedzili stary zamek na wzgórzu.",
+      "words": [
+        "First,",
+        "they",
+        "visited",
+        "an",
+        "old",
+        "castle",
+        "on",
+        "a",
+        "hill."
+      ],
+      "answer": "First, they visited an old castle on a hill.",
+      "explanation": "Poprawna kolejność wyrazów: First, they visited an old castle on a hill."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: W muzeum nauki Maja spróbowała symulatora lotu.",
+      "words": [
+        "At",
+        "the",
+        "science",
+        "museum",
+        "Maja",
+        "tried",
+        "a",
+        "flight",
+        "simulator."
+      ],
+      "answer": "At the science museum Maja tried a flight simulator.",
+      "explanation": "Poprawny szyk zdania: At the science museum Maja tried a flight simulator."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Maja wysłała swoje najlepsze zdjęcie do organizatorów konkursu.",
+      "words": [
+        "Maja",
+        "sent",
+        "her",
+        "best",
+        "photo",
+        "to",
+        "the",
+        "contest",
+        "organizers."
+      ],
+      "answer": "Maja sent her best photo to the contest organizers.",
+      "explanation": "Czasownik 'send' w czasie Past Simple ma formę 'sent'."
+    }
+  ]
+}
