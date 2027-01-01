@@ -1,0 +1,363 @@
+{
+  "title": "Zosia and the Lost Kite",
+  "story": [
+    "On Saturday morning Zosia, her aunt and Leo [go hiking|idą na wędrówkę] in the [mountains|góry]. Leo’s [little sister|młodsza siostra] Mia comes too. She is six and she has got a red [kite|latawiec].",
+    "They walk [past|obok] a big [forest|las] and [turn left|skręcają w lewo] at a small [lake|jezioro]. Then they [go straight on|idą prosto] up the hill. The air is cold, so they wear warm [jackets|kurtki].",
+    "At the top Mia [flies|puszcza] her kite. [Suddenly|nagle] a strong [wind|wiatr] comes and the kite goes away! “Oh no!” says Mia. She is very [sad|smutna].",
+    "“Don’t worry,” says Zosia. “I can see it! It is in a [tree|drzewo] near the lake.” They [run|biegną] down the hill. Her aunt has got a long [stick|kij] and takes the kite from the tree.",
+    "Mia smiles and says, “Thank you!” They make a [fire|ognisko] and have a [picnic|piknik]. Leo takes [photos|zdjęcia] of the mountains.",
+    "On the way home Mia says, “Zosia, you are my best friend!” Zosia laughs. “Next time,” says Leo, “let’s go [fishing|łowić ryby] at the lake!” At night Zosia is [tired|zmęczona] but happy."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where do they go on Saturday?",
+      "options": [
+        "To the beach",
+        "To the mountains",
+        "To the city"
+      ],
+      "answer": "To the mountains",
+      "explanation": "Na początku czytamy: 'go hiking in the mountains' (idą na wędrówkę w góry)."
+    },
+    {
+      "type": "choice",
+      "question": "Who is Mia?",
+      "options": [
+        "Leo’s little sister",
+        "Zosia’s aunt",
+        "A lifeguard"
+      ],
+      "answer": "Leo’s little sister",
+      "explanation": "'Leo’s little sister Mia' to młodsza siostra Leo. Ma sześć lat."
+    },
+    {
+      "type": "choice",
+      "question": "What does Mia lose?",
+      "options": [
+        "Her jacket",
+        "Her kite",
+        "Her stick"
+      ],
+      "answer": "Her kite",
+      "explanation": "Silny wiatr porywa latawiec Mii: 'the kite goes away'."
+    },
+    {
+      "type": "choice",
+      "question": "Where is the kite?",
+      "options": [
+        "In a tree",
+        "In the lake",
+        "On the hill"
+      ],
+      "answer": "In a tree",
+      "explanation": "Zosia mówi: 'It is in a tree near the lake.' (Jest na drzewie nad jeziorem)."
+    },
+    {
+      "type": "choice",
+      "question": "Who takes the kite from the tree?",
+      "options": [
+        "Leo",
+        "Zosia’s aunt",
+        "Mia"
+      ],
+      "answer": "Zosia’s aunt",
+      "explanation": "Ciocia ma długi kij: 'Her aunt has got a long stick and takes the kite from the tree.'"
+    },
+    {
+      "type": "choice",
+      "question": "They go ___ in the mountains.",
+      "options": [
+        "hiking",
+        "fishing",
+        "snorkelling"
+      ],
+      "answer": "hiking",
+      "explanation": "'Go hiking' znaczy 'iść na wędrówkę'. Rybaki łowią ryby ('fishing'), a nurkować z rurką to 'snorkelling'."
+    },
+    {
+      "type": "choice",
+      "question": "Mia has got a red ___.",
+      "options": [
+        "kite",
+        "tail",
+        "flag"
+      ],
+      "answer": "kite",
+      "explanation": "Latawiec po angielsku to 'kite'. Mia go puszcza: 'flies her kite'."
+    },
+    {
+      "type": "choice",
+      "question": "They turn ___ at the lake.",
+      "options": [
+        "left",
+        "high",
+        "slowly"
+      ],
+      "answer": "left",
+      "explanation": "'Turn left' znaczy 'skręć w lewo'."
+    },
+    {
+      "type": "choice",
+      "question": "They go straight ___ up the hill.",
+      "options": [
+        "on",
+        "past",
+        "alone"
+      ],
+      "answer": "on",
+      "explanation": "'Go straight on' znaczy 'idź prosto'."
+    },
+    {
+      "type": "choice",
+      "question": "The air is cold, so they wear warm ___.",
+      "options": [
+        "jackets",
+        "sunscreen",
+        "shells"
+      ],
+      "answer": "jackets",
+      "explanation": "W górach jest zimno, więc zakładają ciepłe kurtki – 'jackets'."
+    },
+    {
+      "type": "choice",
+      "question": "Her aunt has got a long ___.",
+      "options": [
+        "stick",
+        "whale",
+        "towel"
+      ],
+      "answer": "stick",
+      "explanation": "Kij po angielsku to 'stick'. Ciocia używa go, żeby zdjąć latawiec z drzewa."
+    },
+    {
+      "type": "choice",
+      "question": "They make a ___ and have a picnic.",
+      "options": [
+        "fire",
+        "shower",
+        "sandcastle"
+      ],
+      "answer": "fire",
+      "explanation": "'Make a fire' znaczy 'rozpalić ognisko'."
+    },
+    {
+      "type": "choice",
+      "question": "I am very high. I have snow at the top. Who am I?",
+      "options": [
+        "a mountain",
+        "a lake",
+        "a village"
+      ],
+      "answer": "a mountain",
+      "explanation": "Góra ('a mountain') jest bardzo wysoka i na szczycie często leży śnieg."
+    },
+    {
+      "type": "choice",
+      "question": "I am a big place with many trees. Animals live in me. Who am I?",
+      "options": [
+        "a forest",
+        "a city",
+        "a beach"
+      ],
+      "answer": "a forest",
+      "explanation": "Las ('a forest') ma dużo drzew i mieszkają w nim zwierzęta."
+    },
+    {
+      "type": "choice",
+      "question": "I am big and blue. Fish live in me. People go fishing in me. Who am I?",
+      "options": [
+        "a desert",
+        "a lake",
+        "a train station"
+      ],
+      "answer": "a lake",
+      "explanation": "Jezioro ('a lake') to woda, w której żyją ryby i w której można łowić ryby."
+    },
+    {
+      "type": "choice",
+      "question": "I fly in the sky. I have a long tail and many colours. A child holds my string. Who am I?",
+      "options": [
+        "a kite",
+        "a parrot",
+        "a boat"
+      ],
+      "answer": "a kite",
+      "explanation": "Latawiec ('a kite') lata na sznurku i ma długi ogon."
+    },
+    {
+      "type": "choice",
+      "question": "I am a girl. I am Leo’s little sister. I have got a red kite. Who am I?",
+      "options": [
+        "Mia",
+        "Zosia",
+        "the aunt"
+      ],
+      "answer": "Mia",
+      "explanation": "Mia jest młodszą siostrą Leo i ma czerwony latawiec."
+    },
+    {
+      "type": "choice",
+      "question": "Mia ___ six.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "Dla 'she' (Mia) używamy 'is': Mia is six."
+    },
+    {
+      "type": "choice",
+      "question": "Leo and Mia ___ brother and sister.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Podmiot w liczbie mnogiej (Leo and Mia = they) wymaga 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "“I ___ tired,” says Zosia.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem 'I' używamy 'am': I am tired."
+    },
+    {
+      "type": "choice",
+      "question": "Mia ___ got a red kite.",
+      "options": [
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": "has",
+      "explanation": "Dla 'she' (Mia) używamy 'has got': Mia has got a red kite."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia and Leo ___ got warm jackets.",
+      "options": [
+        "has",
+        "have",
+        "are"
+      ],
+      "answer": "have",
+      "explanation": "Podmiot w liczbie mnogiej (they) wymaga 'have got': Zosia and Leo have got warm jackets."
+    },
+    {
+      "type": "input",
+      "question": "They walk past a big ___.",
+      "hint": "f_____ (las)",
+      "answer": "forest",
+      "explanation": "Las po angielsku to 'forest'."
+    },
+    {
+      "type": "input",
+      "question": "Mia has got a red ___.",
+      "hint": "k___ (latawiec)",
+      "answer": "kite",
+      "explanation": "Latawiec po angielsku to 'kite'."
+    },
+    {
+      "type": "input",
+      "question": "The kite is in a ___.",
+      "hint": "t___ (drzewo)",
+      "answer": "tree",
+      "explanation": "Drzewo po angielsku to 'tree'."
+    },
+    {
+      "type": "input",
+      "question": "They make a ___ and have a picnic.",
+      "hint": "f___ (ognisko)",
+      "answer": "fire",
+      "explanation": "Ognisko po angielsku to 'fire' (a fire)."
+    },
+    {
+      "type": "input",
+      "question": "They turn left at the ___.",
+      "hint": "l___ (jezioro)",
+      "answer": "lake",
+      "explanation": "Jezioro po angielsku to 'lake'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Idą na wędrówkę w góry.",
+      "words": [
+        "They",
+        "go",
+        "hiking",
+        "in",
+        "the",
+        "mountains."
+      ],
+      "answer": "They go hiking in the mountains.",
+      "explanation": "'Go hiking' to 'iść na wędrówkę'. Miejsce ('in the mountains') stawiamy na końcu zdania."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Nagle nadchodzi silny wiatr.",
+      "words": [
+        "Suddenly",
+        "a",
+        "strong",
+        "wind",
+        "comes."
+      ],
+      "answer": "Suddenly a strong wind comes.",
+      "explanation": "'Suddenly' (nagle) stoi na początku zdania. Dla 'wind' (it) czasownik ma końcówkę -s: 'comes'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Ciocia zdejmuje latawiec z drzewa.",
+      "words": [
+        "Her",
+        "aunt",
+        "takes",
+        "the",
+        "kite",
+        "from",
+        "the",
+        "tree."
+      ],
+      "answer": "Her aunt takes the kite from the tree.",
+      "explanation": "Dla 'she' (her aunt) czasownik ma końcówkę -s: 'takes'. 'From the tree' znaczy 'z drzewa'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Rozpalają ognisko i jedzą piknik.",
+      "words": [
+        "They",
+        "make",
+        "a",
+        "fire",
+        "and",
+        "have",
+        "a",
+        "picnic."
+      ],
+      "answer": "They make a fire and have a picnic.",
+      "explanation": "Zdanie złożone połączone spójnikiem 'and'. 'Have a picnic' znaczy 'urządzić piknik'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Leo robi zdjęcia gór.",
+      "words": [
+        "Leo",
+        "takes",
+        "photos",
+        "of",
+        "the",
+        "mountains."
+      ],
+      "answer": "Leo takes photos of the mountains.",
+      "explanation": "'Take photos' znaczy 'robić zdjęcia'. Dla 'he' (Leo) czasownik ma końcówkę -s: 'takes'."
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "title": "The Old Man and the Boy",
+  "story": [
+    "Santiago was an old [fisherman|rybak]. He lived in a small house near the sea in Cuba, and he [fished|łowił ryby] alone in a small boat. For eighty-four days he did not [catch|złowić] one fish.",
+    "In the first forty days, a boy was with him. The boy's name was Manolin. But after forty days without a fish, the boy's [parents|rodzice] said, “The old man is very [unlucky|pechowy].” They told Manolin to go to another boat. The boy was sad, but he had to [obey|słuchać] his father. In the first week on the new boat, he caught three good fish.",
+    "Santiago was thin, and he had deep [lines|zmarszczki] on his [neck|szyja]. His face was brown from the sun, and his hands had many old [scars|blizny] from big fish. Everything about him was old, except his eyes. They were blue, the same [colour|kolor] as the sea, and they were happy and strong.",
+    "Every evening, the boy waited for the old man at the [beach|plaża]. He helped him carry the [fishing lines|żyłki wędkarskie], the [hook|haczyk] and the [harpoon|harpun]. He carried the [sail|żagiel], too. It was very old. It had many [patches|łaty] made from [flour bags|worki po mące], and it looked like the [flag|flaga] of a man who always [loses|przegrywa].",
+    "“Santiago,” the boy said, “I can go with you again. I have made some money on the other boat.”",
+    "“No,” said the old man. “You are in a [lucky|szczęśliwa] boat now. Stay there.”",
+    "“But do you [remember|pamiętać]? Once you did not catch a fish for eighty-seven days. Then we caught big fish every day for three weeks.”",
+    "“I remember,” said the old man. “I know you did not leave me because you [doubted|wątpić] me.”",
+    "“My father sent me away. I am a boy, and I must obey him.”",
+    "“I know,” said Santiago. “That is right.” “He has no [faith|wiara],” said the boy. “No,” said the old man. “But we have faith. Don't we?”",
+    "They went to a small [café|kawiarnia] called the Terrace. The younger fishermen laughed at Santiago. The older ones looked sad, but they said nothing. Santiago was not angry. The boy brought him [supper|kolacja]: black [beans|fasola], [rice|ryż], fried [bananas|banany] and some meat.",
+    "After supper, they talked about [baseball|baseball]. Santiago loved the Yankees and the great DiMaggio. “His father was a poor fisherman,” he said. “[Maybe|może] he was like us.”",
+    "“Tomorrow I will go out very far,” said the old man. “I think a big fish is waiting for me.” “I will get [sardines|sardynki] for [bait|przynęta] before [dawn|świt],” said the boy.",
+    "The old man went home and slept. He [dreamed of|śnił o] Africa: the long golden beaches, the white [sand|piasek] and the [lions|lwy]. In the evening the lions played on the beach like young [cats|koty], and he loved them."
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where did Santiago live?",
+      "options": [
+        "In a small house near the sea in Cuba",
+        "In a big city in Spain",
+        "On a boat in Africa"
+      ],
+      "answer": "In a small house near the sea in Cuba",
+      "explanation": "Santiago mieszkał w małym domku nad morzem na Kubie."
+    },
+    {
+      "type": "choice",
+      "question": "How many days had Santiago not caught a fish?",
+      "options": [
+        "Eighty-four",
+        "Forty",
+        "Eighty-seven"
+      ],
+      "answer": "Eighty-four",
+      "explanation": "Przez osiemdziesiąt cztery dni nie złowił ani jednej ryby. Osiemdziesiąt siedem dni to tamta dawna seria pecha."
+    },
+    {
+      "type": "choice",
+      "question": "Why did Manolin go to another boat?",
+      "options": [
+        "His parents said the old man was very unlucky.",
+        "He did not like fishing.",
+        "He wanted more money."
+      ],
+      "answer": "His parents said the old man was very unlucky.",
+      "explanation": "Po czterdziestu dniach bez ryby rodzice uznali, że starzec ma pecha."
+    },
+    {
+      "type": "choice",
+      "question": "What was young about Santiago?",
+      "options": [
+        "His eyes",
+        "His hands",
+        "His boat"
+      ],
+      "answer": "His eyes",
+      "explanation": "Wszystko w nim było stare oprócz oczu: niebieskich, wesołych i silnych."
+    },
+    {
+      "type": "choice",
+      "question": "What did the sail look like?",
+      "options": [
+        "The flag of a man who always loses",
+        "A white cloud",
+        "A new blanket"
+      ],
+      "answer": "The flag of a man who always loses",
+      "explanation": "Żagiel był połatany workami po mące i wyglądał jak flaga człowieka, który zawsze przegrywa."
+    },
+    {
+      "type": "choice",
+      "question": "What did the boy bring Santiago for supper?",
+      "options": [
+        "Black beans, rice, fried bananas and some meat",
+        "Fish and bread",
+        "Soup and apples"
+      ],
+      "answer": "Black beans, rice, fried bananas and some meat",
+      "explanation": "Chłopiec przyniósł fasolę, ryż, smażone banany i trochę mięsa."
+    },
+    {
+      "type": "choice",
+      "question": "Why did the boy leave Santiago's boat?",
+      "options": [
+        "His father sent him away.",
+        "Santiago was angry.",
+        "He wanted to learn baseball."
+      ],
+      "answer": "His father sent him away.",
+      "explanation": "Chłopiec musiał posłuchać ojca. Santiago wiedział, że to nie z braku wiary."
+    },
+    {
+      "type": "choice",
+      "question": "Which baseball team did Santiago love?",
+      "options": [
+        "The Yankees",
+        "The Lions",
+        "The Terrace"
+      ],
+      "answer": "The Yankees",
+      "explanation": "Santiago kochał Yankees i wielkiego DiMaggio."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago think would happen tomorrow?",
+      "options": [
+        "A big fish was waiting for him.",
+        "It would rain.",
+        "The boy would come back."
+      ],
+      "answer": "A big fish was waiting for him.",
+      "explanation": "Powiedział, że wypłynie bardzo daleko, bo czeka tam duża ryba."
+    },
+    {
+      "type": "choice",
+      "question": "What did Santiago dream about?",
+      "options": [
+        "Africa and the lions on the beach",
+        "His father",
+        "A storm"
+      ],
+      "answer": "Africa and the lions on the beach",
+      "explanation": "Śnił o złotych plażach Afryki i lwach bawiących się jak młode koty."
+    },
+    {
+      "type": "choice",
+      "question": "The boy ___ to obey his father.",
+      "options": [
+        "had",
+        "has",
+        "was"
+      ],
+      "answer": "had",
+      "explanation": "„Had to” znaczy „musiał”."
+    },
+    {
+      "type": "choice",
+      "question": "For eighty-four days he ___ catch one fish.",
+      "options": [
+        "did not",
+        "does not",
+        "was not"
+      ],
+      "answer": "did not",
+      "explanation": "Past Simple przeczenie: „did not catch”."
+    },
+    {
+      "type": "choice",
+      "question": "The younger fishermen laughed ___ Santiago.",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "answer": "at",
+      "explanation": "„Laugh at someone” znaczy „śmiać się z kogoś”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a thing fishermen put on a hook to catch a fish. What is it?",
+      "options": [
+        "bait",
+        "a sail",
+        "a scar"
+      ],
+      "answer": "bait",
+      "explanation": "Przynęta to „bait”."
+    },
+    {
+      "type": "choice",
+      "question": "This is a mark on the skin from an old wound. What is it?",
+      "options": [
+        "a scar",
+        "a patch",
+        "a flag"
+      ],
+      "answer": "a scar",
+      "explanation": "Blizna to „a scar”."
+    },
+    {
+      "type": "input",
+      "question": "The boy carried the old ___, made from flour bags.",
+      "hint": "s___ (żagiel)",
+      "answer": "sail",
+      "explanation": "Żagiel to „sail”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago was an old ___.",
+      "hint": "f________ (rybak)",
+      "answer": "fisherman",
+      "explanation": "Rybak to „fisherman”."
+    },
+    {
+      "type": "input",
+      "question": "They went to a small ___ called the Terrace.",
+      "hint": "c___ (kawiarnia)",
+      "answer": "café",
+      "explanation": "Kawiarnia to „café”."
+    },
+    {
+      "type": "input",
+      "question": "“But we have ___. Don't we?”",
+      "hint": "f____ (wiara)",
+      "answer": "faith",
+      "explanation": "Wiara to „faith”."
+    },
+    {
+      "type": "input",
+      "question": "Santiago's face was brown from the ___.",
+      "hint": "s__ (słońce)",
+      "answer": "sun",
+      "explanation": "Słońce to „sun”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Stary człowiek łowił ryby sam.",
+      "words": [
+        "The",
+        "old",
+        "man",
+        "fished",
+        "alone",
+        "in",
+        "a",
+        "small",
+        "boat."
+      ],
+      "answer": "The old man fished alone in a small boat.",
+      "explanation": "„Alone” znaczy „sam”. „In a small boat” stoi na końcu."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec czekał na starca na plaży.",
+      "words": [
+        "The",
+        "boy",
+        "waited",
+        "for",
+        "the",
+        "old",
+        "man",
+        "at",
+        "the",
+        "beach."
+      ],
+      "answer": "The boy waited for the old man at the beach.",
+      "explanation": "„Wait for” znaczy „czekać na”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Santiago nie był zły.",
+      "words": [
+        "Santiago",
+        "was",
+        "not",
+        "angry."
+      ],
+      "answer": "Santiago was not angry.",
+      "explanation": "Przeczenie z „to be”: „was not”."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Jutro wypłynę bardzo daleko.",
+      "words": [
+        "Tomorrow",
+        "I",
+        "will",
+        "go",
+        "out",
+        "very",
+        "far."
+      ],
+      "answer": "Tomorrow I will go out very far.",
+      "explanation": "„Will” wyraża przyszłość."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Chłopiec przyniósł mu kolację.",
+      "words": [
+        "The",
+        "boy",
+        "brought",
+        "him",
+        "supper."
+      ],
+      "answer": "The boy brought him supper.",
+      "explanation": "„Bring – brought – brought”."
+    }
+  ]
+}

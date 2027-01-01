@@ -1,0 +1,363 @@
+{
+  "title": "Zosia and the Whale",
+  "story": [
+    "The next day Zosia and her aunt are at the [beach|plaża]. The sun is very hot. Zosia wears a [sun hat|kapelusz przeciwsłoneczny] and puts on [sunscreen|krem z filtrem].",
+    "A boy is on the sand. He is [building|buduje] a [sandcastle|zamek z piasku]. “Hello! I am Leo,” he says. “I am from the UK.” “I am Zosia,” says Zosia. “Can I help you?”",
+    "They make two big towers and a long wall. Then they go [collecting shells|zbierać muszelki] near the water. Zosia finds a small pink shell.",
+    "Suddenly Leo looks at the [flag|flaga]. It is [red|czerwona]. “Don’t swim!” says the [lifeguard|ratownik]. “The [waves|fale] are too big.” Zosia’s aunt says, “Listen to the lifeguard. Stay on the sand.”",
+    "Far away in the sea, Zosia sees a [whale|wieloryb]. “Look!” she says. She takes [photos|zdjęcia] and Leo laughs. “It is a big one!”",
+    "At lunch they have a [picnic|piknik] and share sandwiches. In the evening Leo says goodbye. “See you in the jungle!” says Zosia. “Bye, Leo!” Then she goes to bed. She is [tired|zmęczona] but happy. Good night, dear Zosia!"
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Where are Zosia and her aunt?",
+      "options": [
+        "In the jungle",
+        "At the beach",
+        "In a hotel"
+      ],
+      "answer": "At the beach",
+      "explanation": "Na początku czytamy: 'Zosia and her aunt are at the beach.' (Zosia i ciocia są na plaży)."
+    },
+    {
+      "type": "choice",
+      "question": "What is Leo building?",
+      "options": [
+        "A boat",
+        "A sandcastle",
+        "A fire"
+      ],
+      "answer": "A sandcastle",
+      "explanation": "Leo buduje zamek z piasku: 'He is building a sandcastle.'"
+    },
+    {
+      "type": "choice",
+      "question": "What colour is the flag?",
+      "options": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "answer": "Red",
+      "explanation": "W tekście: 'It is red.' Czerwona flaga na plaży oznacza, że nie wolno pływać."
+    },
+    {
+      "type": "choice",
+      "question": "What does the lifeguard say?",
+      "options": [
+        "Don’t swim!",
+        "Go fishing!",
+        "Have lunch!"
+      ],
+      "answer": "Don’t swim!",
+      "explanation": "Ratownik mówi: 'Don’t swim!' (Nie pływajcie!), bo fale są za duże."
+    },
+    {
+      "type": "choice",
+      "question": "What does Zosia see far away in the sea?",
+      "options": [
+        "A shark",
+        "A whale",
+        "A crocodile"
+      ],
+      "answer": "A whale",
+      "explanation": "Zosia widzi wieloryba: 'Zosia sees a whale.'"
+    },
+    {
+      "type": "choice",
+      "question": "Zosia wears a sun ___.",
+      "options": [
+        "hat",
+        "tail",
+        "wing"
+      ],
+      "answer": "hat",
+      "explanation": "'Sun hat' to kapelusz przeciwsłoneczny. Ogon ('tail') i skrzydło ('wing') należą do zwierząt."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia puts on ___.",
+      "options": [
+        "sunscreen",
+        "a sandcastle",
+        "shells"
+      ],
+      "answer": "sunscreen",
+      "explanation": "'Put on sunscreen' znaczy 'posmarować się kremem z filtrem'. Chroni skórę przed słońcem."
+    },
+    {
+      "type": "choice",
+      "question": "Leo is ___ a sandcastle.",
+      "options": [
+        "building",
+        "flying",
+        "fishing"
+      ],
+      "answer": "building",
+      "explanation": "'Build a sandcastle' to 'budować zamek z piasku'. Latamy latawcem ('flying a kite'), a łowimy ryby ('fishing')."
+    },
+    {
+      "type": "choice",
+      "question": "They go ___ shells near the water.",
+      "options": [
+        "collecting",
+        "making",
+        "having"
+      ],
+      "answer": "collecting",
+      "explanation": "'Collect shells' znaczy 'zbierać muszelki'."
+    },
+    {
+      "type": "choice",
+      "question": "The flag is ___.",
+      "options": [
+        "red",
+        "short",
+        "loud"
+      ],
+      "answer": "red",
+      "explanation": "Flaga ma kolor, więc pasuje 'red' (czerwona). 'Short' i 'loud' opisują coś innego."
+    },
+    {
+      "type": "choice",
+      "question": "Listen to the ___.",
+      "options": [
+        "lifeguard",
+        "sunscreen",
+        "lizard"
+      ],
+      "answer": "lifeguard",
+      "explanation": "Na plaży słuchamy ratownika: 'Listen to the lifeguard.'"
+    },
+    {
+      "type": "choice",
+      "question": "Zosia takes ___ of the whale.",
+      "options": [
+        "photos",
+        "teeth",
+        "paws"
+      ],
+      "answer": "photos",
+      "explanation": "'Take photos' znaczy 'robić zdjęcia'."
+    },
+    {
+      "type": "choice",
+      "question": "I sit on a tall chair at the beach. I help people in the water. Who am I?",
+      "options": [
+        "a lifeguard",
+        "a teacher",
+        "a vet"
+      ],
+      "answer": "a lifeguard",
+      "explanation": "Ratownik ('a lifeguard') siedzi na wysokim krześle i pomaga ludziom w wodzie."
+    },
+    {
+      "type": "choice",
+      "question": "I am yellow and very hot. I am in the sky in the daytime. Who am I?",
+      "options": [
+        "the sun",
+        "a kite",
+        "a whale"
+      ],
+      "answer": "the sun",
+      "explanation": "Słońce ('the sun') jest żółte, gorące i świeci na niebie w ciągu dnia."
+    },
+    {
+      "type": "choice",
+      "question": "I live in the sea. I have very sharp teeth. Who am I?",
+      "options": [
+        "a shark",
+        "a gorilla",
+        "a cheetah"
+      ],
+      "answer": "a shark",
+      "explanation": "Rekin ('a shark') mieszka w morzu i ma bardzo ostre zęby."
+    },
+    {
+      "type": "choice",
+      "question": "You wear me on a boat. I keep you safe in the water. Who am I?",
+      "options": [
+        "a sun hat",
+        "a lifejacket",
+        "a flag"
+      ],
+      "answer": "a lifejacket",
+      "explanation": "Na łodzi zakładamy kamizelkę ratunkową – 'a lifejacket'."
+    },
+    {
+      "type": "choice",
+      "question": "I am made of sand. I have towers and a wall. Who am I?",
+      "options": [
+        "a sandcastle",
+        "a picnic",
+        "a forest"
+      ],
+      "answer": "a sandcastle",
+      "explanation": "Zamek z piasku ('a sandcastle') ma wieże i mur."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia and her aunt ___ at the beach.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Podmiot jest w liczbie mnogiej (Zosia and her aunt = they), więc używamy 'are'."
+    },
+    {
+      "type": "choice",
+      "question": "“I ___ Leo,” says the boy.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanation": "Z zaimkiem 'I' używamy 'am': I am Leo."
+    },
+    {
+      "type": "choice",
+      "question": "Leo ___ from the UK.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "explanation": "Dla 'he' (Leo) używamy 'is': Leo is from the UK."
+    },
+    {
+      "type": "choice",
+      "question": "The sandcastle ___ got two big towers.",
+      "options": [
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": "has",
+      "explanation": "Dla 'it' (the sandcastle) używamy 'has got': The sandcastle has got two big towers."
+    },
+    {
+      "type": "choice",
+      "question": "Zosia and Leo ___ got shells.",
+      "options": [
+        "has",
+        "have",
+        "are"
+      ],
+      "answer": "have",
+      "explanation": "Podmiot w liczbie mnogiej (they) wymaga 'have got': Zosia and Leo have got shells."
+    },
+    {
+      "type": "input",
+      "question": "Zosia and her aunt are at the ___.",
+      "hint": "b____ (plaża)",
+      "answer": "beach",
+      "explanation": "Plaża po angielsku to 'beach'."
+    },
+    {
+      "type": "input",
+      "question": "Zosia and Leo are collecting ___.",
+      "hint": "s_____ (muszelki)",
+      "answer": "shells",
+      "explanation": "Muszelki po angielsku to 'shells'."
+    },
+    {
+      "type": "input",
+      "question": "The ___ is red.",
+      "hint": "f___ (flaga)",
+      "answer": "flag",
+      "explanation": "Flaga po angielsku to 'flag'."
+    },
+    {
+      "type": "input",
+      "question": "Far away in the sea, Zosia sees a ___.",
+      "hint": "w____ (wieloryb)",
+      "answer": "whale",
+      "explanation": "Wieloryb po angielsku to 'whale'."
+    },
+    {
+      "type": "input",
+      "question": "A boy is on the ___.",
+      "hint": "s___ (piasek)",
+      "answer": "sand",
+      "explanation": "Piasek po angielsku to 'sand'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zosia i ciocia są na plaży.",
+      "words": [
+        "Zosia",
+        "and",
+        "her",
+        "aunt",
+        "are",
+        "at",
+        "the",
+        "beach."
+      ],
+      "answer": "Zosia and her aunt are at the beach.",
+      "explanation": "Przy podmiocie w liczbie mnogiej używamy 'are'. Miejsce ('at the beach') stawiamy na końcu."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Leo buduje zamek z piasku.",
+      "words": [
+        "Leo",
+        "is",
+        "building",
+        "a",
+        "sandcastle."
+      ],
+      "answer": "Leo is building a sandcastle.",
+      "explanation": "Czas teraźniejszy ciągły: is + czasownik z końcówką -ing ('is building')."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Zosia znajduje małą różową muszelkę.",
+      "words": [
+        "Zosia",
+        "finds",
+        "a",
+        "small",
+        "pink",
+        "shell."
+      ],
+      "answer": "Zosia finds a small pink shell.",
+      "explanation": "Przymiotniki stoją przed rzeczownikiem: a small pink shell. Dla 'she' czasownik ma końcówkę -s: 'finds'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Fale są za duże.",
+      "words": [
+        "The",
+        "waves",
+        "are",
+        "too",
+        "big."
+      ],
+      "answer": "The waves are too big.",
+      "explanation": "'Waves' to liczba mnoga, więc używamy 'are'. 'Too big' znaczy 'za duże'."
+    },
+    {
+      "type": "scramble",
+      "question": "Ułóż zdanie: Daleko w morzu Zosia widzi wieloryba.",
+      "words": [
+        "Far",
+        "away",
+        "in",
+        "the",
+        "sea,",
+        "Zosia",
+        "sees",
+        "a",
+        "whale."
+      ],
+      "answer": "Far away in the sea, Zosia sees a whale.",
+      "explanation": "Okolicznik miejsca ('Far away in the sea') stawiamy na początku zdania i oddzielamy przecinkiem."
+    }
+  ]
+}
